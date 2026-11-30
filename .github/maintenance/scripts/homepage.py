@@ -24,8 +24,8 @@ FRONTEND_INDEXES = (
     ("react", "React", "react"),
     ("pyside6", "PySide6", "qt"),
 )
-SEARCH_INDEX_PATH = "docs/技术栈与难度索引.md"
-COMBINATION_INDEX_PATH = "docs/技术栈与难度组合索引.md"
+SEARCH_INDEX_PATH = ".github/resources/docs/技术栈与难度索引.md"
+COMBINATION_INDEX_PATH = ".github/resources/docs/技术栈与难度组合索引.md"
 
 
 def build_index_groups(topics: list[Topic], config: dict, levels: dict[int, str]) -> list[dict]:
@@ -58,12 +58,12 @@ def render_quick_index(groups: list[dict]) -> str:
 
 def render_search_index(groups: list[dict], render_table: Callable[[list[Topic]], str]) -> str:
     navigation = " · ".join(f"[{group['label']}（{len(group['topics'])}）](#{group['key']})" for group in groups)
-    lines = ["# 技术栈与难度索引", "", "[返回仓库首页](../README.md)", "",
+    lines = ["# 技术栈与难度索引", "", "[返回仓库首页](../../../README.md)", "",
              "按每题当前推荐技术与难度查找。一个选题可同时出现在后端、前端和难度索引中，数量分别统计；候选和辅助技术见对应报告。", "",
              "Java包含若依Plus；Python包含对应的Web、桌面和仿真路线。Vue和React按当前推荐界面归类，PySide6为Python原生桌面界面。", "",
              "预计开发周期为单人核心功能估算，另留测试、论文与答辩时间，完整14周计划见报告。", "", navigation, ""]
     lines.append(render_index_sections(groups, render_table))
-    lines.extend(("[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
+    lines.extend(("[返回仓库首页](../../../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
     return "\n".join(lines)
 
 
@@ -145,7 +145,7 @@ def render_combination_index(
     count = sum(len(group["topics"]) for group in active_groups)
     conditions = "后端、界面与难度" if typed_groups is None else "选题类型、后端、界面与难度"
     lines = ["# 选题类型、技术栈与难度组合索引", "",
-             "[返回仓库首页](../README.md) · [单项技术栈与难度索引](技术栈与难度索引.md)", "",
+             "[返回仓库首页](../../../README.md) · [单项技术栈与难度索引](技术栈与难度索引.md)", "",
              f"按当前{conditions}同时匹配，共{len(active_groups)}种有效组合，覆盖{count}个选题，每题对应一个组合。", "",
              "Java包含若依Plus；Python包含对应Web、桌面与仿真路线。桌面选题按本地核心与界面技术归类。开发周期为单人核心功能估算，完整14周计划见报告。", "",
              render_combination_navigation(active_groups, levels, target=""),
@@ -154,7 +154,7 @@ def render_combination_index(
         lines.extend(("## 不限选题类型的组合", "", "原三条件入口和章节地址保留，可按技术搭配与难度查看全部类型。", "",
                       render_combination_navigation(groups, levels, target=""),
                       render_index_sections(groups, render_table)))
-    lines.extend(("[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
+    lines.extend(("[返回仓库首页](../../../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
     return "\n".join(lines)
 
 

@@ -10,6 +10,7 @@ import tempfile
 import unittest
 from dataclasses import replace
 from pathlib import Path
+from urllib.parse import quote, unquote, urlsplit
 
 MAINTENANCE_ROOT = Path(__file__).resolve().parents[1]
 if str(MAINTENANCE_ROOT) not in sys.path:
@@ -30,6 +31,7 @@ from scripts.check_repository import (
     check_function_traceability, check_generation, check_target, heading_anchors, visible_markdown,
 )
 from scripts.package_repository import package_files
+from scripts.document_routes import RESOURCE_INDEX_PATH, load_document_routes, validate_document_route
 
 
 class CatalogTests(unittest.TestCase):
@@ -41,16 +43,60 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, text):
             validate_catalog(self.config, self.sources, topics)
 
+    def assert_index_row_links(self, topic, row: str) -> None:
+        directory = ROOT / Path(COMBINATION_INDEX_PATH).parent
+        links = re.findall(r"\]\(([^)]+)\)", row)
+        targets = {(directory / unquote(urlsplit(link).path)).resolve() for link in links}
+        self.assertEqual(targets, {(ROOT / report_path(topic, self.config)).resolve(),
+                                  (ROOT / function_path(topic, self.config)).resolve()})
+
     def test_has_exactly_one_report_per_topic(self) -> None:
         outputs = expected_outputs(ROOT)
         reports = [path for path in outputs if path.parts[0] == "开题报告"
                    and path.name != "目录.md"]
         self.assertEqual(len(reports), 100)
-        self.assertEqual(len(outputs), 216)
+        self.assertEqual(len(outputs), 239)
         self.assertEqual(len([path for path in outputs if path.parts[0] == "功能清单"]), 100)
 
     def test_missing_id_is_rejected(self) -> None:
         self.assert_invalid(self.topics[:-1], "连续")
+
+    def test_legacy_documents_preserve_all_published_anchors(self) -> None:
+        routes = load_document_routes(ROOT)
+        outputs = expected_outputs(ROOT)
+        self.assertEqual(len(routes), 22)
+        self.assertEqual(sum(len(route["headings"]) for route in routes), 276)
+        for route in routes:
+            with self.subTest(path=route["legacy_path"]):
+                legacy = outputs[Path(route["legacy_path"])]
+                canonical_path = Path(route["canonical_path"])
+                canonical = outputs.get(canonical_path)
+                if canonical is None:
+                    canonical = (ROOT / canonical_path).read_text("utf-8")
+                expected = {heading["anchor"] for heading in route["headings"]}
+                self.assertTrue(expected.issubset(heading_anchors(legacy)))
+                self.assertTrue(expected.issubset(heading_anchors(canonical)))
+                self.assertIn("打开完整资料", legacy)
+
+    def test_resource_index_includes_all_documents_and_template(self) -> None:
+        routes = load_document_routes(ROOT)
+        portal = expected_outputs(ROOT)[RESOURCE_INDEX_PATH]
+        for route in routes:
+            relative = Path(route["canonical_path"]).relative_to(RESOURCE_INDEX_PATH.parent).as_posix()
+            self.assertIn(f"[打开资料]({relative})", portal)
+        self.assertEqual(portal.count("[打开资料]"), len(routes))
+
+    def test_document_routes_reject_repository_escape(self) -> None:
+        route = copy.deepcopy(load_document_routes(ROOT)[0])
+        route["canonical_path"] = "../../outside.md"
+        with self.assertRaisesRegex(ValueError, "仓库内"):
+            validate_document_route(route)
+
+    def test_encoded_legacy_links_resolve_to_existing_sections(self) -> None:
+        for route in load_document_routes(ROOT):
+            for heading in (route["headings"][0], route["headings"][-1]):
+                target = quote(route["legacy_path"] + "#" + heading["anchor"], safe="/#")
+                self.assertIsNone(check_target(ROOT / "README.md", target, ROOT))
 
     def test_maintenance_entry_points_work_outside_repository(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -400,8 +446,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual([int(identifier) for identifier, _ in rows],
                                  [topic.id for topic in group["topics"]])
                 for topic, (_, row) in zip(group["topics"], rows):
-                    self.assertIn(f"[开题报告](../{report_path(topic, self.config).as_posix()})", row)
-                    self.assertIn(f"[完整功能清单](../{function_path(topic, self.config).as_posix()})", row)
+                    self.assert_index_row_links(topic, row)
 
     def test_combination_index_matches_all_three_conditions(self) -> None:
         groups = {group["key"]: group for group in build_combination_groups(
@@ -458,8 +503,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual([int(identifier) for identifier, _ in rows],
                                  [topic.id for topic in group["topics"]])
                 for topic, (_, row) in zip(group["topics"], rows):
-                    self.assertIn(f"[开题报告](../{report_path(topic, self.config).as_posix()})", row)
-                    self.assertIn(f"[完整功能清单](../{function_path(topic, self.config).as_posix()})", row)
+                    self.assert_index_row_links(topic, row)
 
     def test_typed_combination_matches_all_four_conditions(self) -> None:
         combinations = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
@@ -536,8 +580,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual([int(identifier) for identifier, _ in rows],
                                  [topic.id for topic in group["topics"]])
                 for topic, (_, row) in zip(group["topics"], rows):
-                    self.assertIn(f"[开题报告](../{report_path(topic, self.config).as_posix()})", row)
-                    self.assertIn(f"[完整功能清单](../{function_path(topic, self.config).as_posix()})", row)
+                    self.assert_index_row_links(topic, row)
 
     def test_direction_table_links_resolve_to_report_and_function_sheet(self) -> None:
         topic = self.topics[0]

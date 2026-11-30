@@ -22,6 +22,7 @@ from scripts.content_options import (
     render_technology_options, scope_statistics,
     validate_complete_scope, validate_functional_modules, validate_options,
 )
+from scripts.document_routes import document_resource_outputs
 from scripts.homepage import (
     COMBINATION_INDEX_PATH, SEARCH_INDEX_PATH, build_combination_groups, build_index_groups,
     build_typed_combination_groups,
@@ -192,7 +193,7 @@ def report_header(topic: Topic, config: dict) -> str:
 | 核心实现估算 | {CORE_WEEKS[topic.level]}，另留文档、测试与答辩时间 |
 | 完整计划 | 14周，单人实施；需依基础与学校日程调整 |
 
-[返回分类目录](目录.md) · [查看全部选题](../../README.md) · [报告修改说明](../../docs/学术使用与报告修改说明.md)
+[返回分类目录](目录.md) · [查看全部选题](../../README.md) · [报告修改说明](../../.github/resources/docs/学术使用与报告修改说明.md)
 
 [打开本题完整功能清单](../../{function_path(topic, config).as_posix()})
 """
@@ -274,7 +275,7 @@ def render_interface(topic: Topic, stack: dict) -> str:
             api_text = api_text.rsplit("\n\n", 1)[0] + (
                 "\n\n业务路径按选定框架版本的请求封装落地，沿用R响应的code、msg、data字段和框架分页对象；"
                 "统一处理认证、权限与业务异常，身份和租户归属从服务端取得。"
-                "详见[若依Plus开发约定](../../docs/若依Plus开发约定.md)。")
+                "详见[若依Plus开发约定](../../.github/resources/docs/若依Plus开发约定.md)。")
     return api_text
 
 
@@ -409,7 +410,7 @@ def render_readme_intro(topics: list[Topic], config: dict) -> str:
     lines = ["# 软件工程毕设：100个选题与开题报告", "",
              "100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。", "",
              f"版本 **{config['version']}** · 更新 **{config['updated_at']}** · [使用许可](LICENSE.md) · [最新版下载]({config['repository_url']}/releases/latest)", "",
-             "[选题指南](docs/选题指南.md) · [技术栈选择](docs/技术栈选择指南.md) · [全部功能总览](docs/功能模块总览.md) · [报告修改说明](docs/学术使用与报告修改说明.md)", "",
+             "[选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)", "",
              f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。", "",
              "表格列出推荐的前端、后端、难度与预计开发周期，候选组合见对应报告。周期为单人完成核心功能的估算，另留测试、论文和答辩时间，完整14周计划见报告。桌面选题按界面与本地核心技术展示。", "",
              "> 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。", ""]
@@ -422,22 +423,29 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
              "结合单人可完成性、可复现性和答辩展示空间选择，具体范围仍需导师确认。", "",
              topic_table(selected, config), "", "</details>", "",
              "<details>", "<summary>按原有10个业务方向浏览</summary>", "",
-             render_direction_index(topics, config), "", "</details>", "",
-             "<details>", "<summary>技术路线与资料范围</summary>", "",
-             "通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](docs/若依Plus开发约定.md)。", "",
+             render_direction_index(topics, config), "", "</details>", ""]
+    return "\n".join(lines)
+
+
+def render_readme_resources() -> str:
+    lines = ["## 补充资料", "", "<details>", "<summary>展开选题指南、模板与维护说明</summary>", "",
+             "[补充资料总目录](.github/resources/资料目录.md) · [开题报告模板](.github/resources/templates/开题报告模板.md)", "",
+             "[选题指南](.github/resources/docs/选题指南.md) · [技术栈选择](.github/resources/docs/技术栈选择指南.md) · [全部功能总览](.github/resources/docs/功能模块总览.md) · [报告修改说明](.github/resources/docs/学术使用与报告修改说明.md)", "",
+             "资料正文与模板集中在`.github/resources/`，旧docs和templates路径保留兼容入口及原章节锚点。", "",
+             "通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](.github/resources/docs/若依Plus开发约定.md)。", "",
              "基础、进阶、挑战的核心实现估算分别为6—8周、8—10周、10—12周，另留测试、论文和答辩时间。报告保留14周完整计划、参考资料与已知边界。", "",
-             "</details>", "", "## 维护与上传", "",
+             "## 维护与上传", "",
              "<details>", "<summary>维护者：生成、检查与发布</summary>", "",
              "脚本、测试与内部素材集中在`.github/maintenance/`，按下面的命令维护资料。", "",
              "直接在GitHub或本地Markdown阅读器打开文档即可。重新生成和检查只需Python 3.10及以上，无第三方包；以下命令在仓库根目录执行：", "",
              "```powershell", "python .github/maintenance/scripts/build_catalog.py", "python -m unittest discover -s .github/maintenance/tests -v",
              "python .github/maintenance/scripts/check_repository.py", "```", "",
              "修改选题时编辑`.github/maintenance/catalog/topics.json`，首页分组维护`.github/maintenance/catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python .github/maintenance/scripts/package_repository.py`生成不含Git记录和缓存的ZIP。", "",
-             "- [GitHub上传与仓库介绍设置](docs/部署说明文档.md)",
-             "- [参考资料与核查记录](docs/参考资料与核查记录.md)",
-             "- [测试用例与测试报告](docs/测试用例与测试报告.md)",
-             "- [贡献指南](docs/贡献指南.md)", "", "</details>", "",
-             "[更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)", "",
+             "- [GitHub上传与仓库介绍设置](.github/resources/docs/部署说明文档.md)",
+             "- [参考资料与核查记录](.github/resources/docs/参考资料与核查记录.md)",
+             "- [测试用例与测试报告](.github/resources/docs/测试用例与测试报告.md)",
+             "- [贡献指南](.github/resources/docs/贡献指南.md)", "", "</details>", "",
+             "[更新日志](.github/resources/docs/更新日志.md) · [使用许可](LICENSE.md)", "", "</details>", "",
              "文档维护备注：maorongkang@gmail.com。", ""]
     return "\n".join(lines)
 
@@ -453,7 +461,7 @@ def render_readme(topics: list[Topic], config: dict) -> str:
         render_combination_navigation(combinations, LEVELS), "</details>\n",
         render_type_navigation(topics, config),
         render_grouped_catalog(topics, config, partial(topic_table, config=config)),
-        render_readme_extras(topics, config),
+        render_readme_extras(topics, config), render_readme_resources(),
     ))
 
 
@@ -476,18 +484,18 @@ def expected_outputs(root: Path = ROOT) -> dict[Path, str]:
     config, source_file, topics = load_catalog(root)
     combinations = build_combination_groups(build_index_groups(topics, config, LEVELS))
     outputs = {Path("README.md"): render_readme(topics, config),
-               Path("docs/参考资料与核查记录.md"): render_source_index(source_file),
-               Path("docs/技术栈选择指南.md"): render_technology_guide(config, source_file)}
+               Path(".github/resources/docs/参考资料与核查记录.md"): render_source_index(source_file),
+               Path(".github/resources/docs/技术栈选择指南.md"): render_technology_guide(config, source_file)}
     outputs[Path(SEARCH_INDEX_PATH)] = render_search_index(
         build_index_groups(topics, config, LEVELS),
-        partial(topic_table, config=config, relative_to=Path("docs")))
+        partial(topic_table, config=config, relative_to=Path(".github/resources/docs")))
     outputs[Path(COMBINATION_INDEX_PATH)] = render_combination_index(
-        combinations, LEVELS, partial(topic_table, config=config, relative_to=Path("docs")),
+        combinations, LEVELS, partial(topic_table, config=config, relative_to=Path(".github/resources/docs")),
         typed_groups=build_typed_combination_groups(topics, config, combinations))
-    function_rows = [(f"{topic.id:03d} {topic.title}", "../" + report_path(topic, config).as_posix(),
-                      "../" + function_path(topic, config).as_posix(),
+    function_rows = [(f"{topic.id:03d} {topic.title}", "../../../" + report_path(topic, config).as_posix(),
+                      "../../../" + function_path(topic, config).as_posix(),
                       functional_modules_for(topic, config)) for topic in topics]
-    outputs[Path("docs/功能模块总览.md")] = render_function_overview(function_rows)
+    outputs[Path(".github/resources/docs/功能模块总览.md")] = render_function_overview(function_rows)
     for topic in topics:
         outputs[report_path(topic, config)] = render_report(topic, config, source_file)
         outputs[function_path(topic, config)] = render_full_function_sheet(
@@ -501,6 +509,7 @@ def expected_outputs(root: Path = ROOT) -> dict[Path, str]:
             f"{topic_table(chosen, config, folder)}\n\n"
             "每份报告均为开题阶段草案；周期为核心实现估算，完整进度与修改要求见报告正文。\n"
         )
+    outputs.update(document_resource_outputs(root))
     return outputs
 
 

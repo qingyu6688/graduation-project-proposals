@@ -2,9 +2,9 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.3.7** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.3.8** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
-[选题指南](docs/选题指南.md) · [技术栈选择](docs/技术栈选择指南.md) · [全部功能总览](docs/功能模块总览.md) · [报告修改说明](docs/学术使用与报告修改说明.md)
+[选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)
 
 每题包含10—12个模块、46—58个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。
 
@@ -18,9 +18,9 @@
 
 | 查找方式 | 快速入口（题数） |
 | --- | --- |
-| 后端 / 核心技术 | [Java（40）](docs/技术栈与难度索引.md#java) · [Python（39）](docs/技术栈与难度索引.md#python) · [Node.js（4）](docs/技术栈与难度索引.md#nodejs) · [Go（8）](docs/技术栈与难度索引.md#go) · [Rust（9）](docs/技术栈与难度索引.md#rust) |
-| 前端 / 界面 | [Vue（61）](docs/技术栈与难度索引.md#vue) · [React（35）](docs/技术栈与难度索引.md#react) · [PySide6（4）](docs/技术栈与难度索引.md#pyside6) |
-| 难度 | [基础（18）](docs/技术栈与难度索引.md#基础) · [进阶（68）](docs/技术栈与难度索引.md#进阶) · [挑战（14）](docs/技术栈与难度索引.md#挑战) |
+| 后端 / 核心技术 | [Java（40）](.github/resources/docs/技术栈与难度索引.md#java) · [Python（39）](.github/resources/docs/技术栈与难度索引.md#python) · [Node.js（4）](.github/resources/docs/技术栈与难度索引.md#nodejs) · [Go（8）](.github/resources/docs/技术栈与难度索引.md#go) · [Rust（9）](.github/resources/docs/技术栈与难度索引.md#rust) |
+| 前端 / 界面 | [Vue（61）](.github/resources/docs/技术栈与难度索引.md#vue) · [React（35）](.github/resources/docs/技术栈与难度索引.md#react) · [PySide6（4）](.github/resources/docs/技术栈与难度索引.md#pyside6) |
+| 难度 | [基础（18）](.github/resources/docs/技术栈与难度索引.md#基础) · [进阶（68）](.github/resources/docs/技术栈与难度索引.md#进阶) · [挑战（14）](.github/resources/docs/技术栈与难度索引.md#挑战) |
 
 ## 按选题类型、技术栈和难度组合查找
 
@@ -28,29 +28,29 @@
 
 | 选题类型 | 后端 / 核心 | 前端 / 界面 | 基础 | 进阶 | 挑战 |
 | --- | --- | --- | --- | --- | --- |
-| 管理系统 | Java | Vue | [13题](docs/技术栈与难度组合索引.md#管理系统javavue基础) | [23题](docs/技术栈与难度组合索引.md#管理系统javavue进阶) | 0题 |
-| 分析系统 | Python | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#分析系统pythonvue进阶) | 0题 |
-| 分析系统 | Python | React | 0题 | [5题](docs/技术栈与难度组合索引.md#分析系统pythonreact进阶) | [1题](docs/技术栈与难度组合索引.md#分析系统pythonreact挑战) |
-| 平台 | Java | Vue | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#平台javavue挑战) |
-| 平台 | Java | React | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#平台javareact挑战) |
-| 平台 | Python | Vue | 0题 | [2题](docs/技术栈与难度组合索引.md#平台pythonvue进阶) | 0题 |
-| 平台 | Python | React | 0题 | [3题](docs/技术栈与难度组合索引.md#平台pythonreact进阶) | [4题](docs/技术栈与难度组合索引.md#平台pythonreact挑战) |
-| 平台 | Node.js | React | 0题 | [2题](docs/技术栈与难度组合索引.md#平台nodejsreact进阶) | 0题 |
-| 平台 | Go | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#平台govue进阶) | 0题 |
-| 平台 | Go | React | 0题 | [3题](docs/技术栈与难度组合索引.md#平台goreact进阶) | [1题](docs/技术栈与难度组合索引.md#平台goreact挑战) |
-| 工具 | Python | Vue | 0题 | [2题](docs/技术栈与难度组合索引.md#工具pythonvue进阶) | 0题 |
-| 工具 | Python | React | 0题 | [1题](docs/技术栈与难度组合索引.md#工具pythonreact进阶) | [1题](docs/技术栈与难度组合索引.md#工具pythonreact挑战) |
-| 工具 | Python | PySide6 | [2题](docs/技术栈与难度组合索引.md#工具pythonpyside6基础) | [2题](docs/技术栈与难度组合索引.md#工具pythonpyside6进阶) | 0题 |
-| 工具 | Node.js | React | 0题 | [2题](docs/技术栈与难度组合索引.md#工具nodejsreact进阶) | 0题 |
-| 工具 | Rust | Vue | [2题](docs/技术栈与难度组合索引.md#工具rustvue基础) | [6题](docs/技术栈与难度组合索引.md#工具rustvue进阶) | [1题](docs/技术栈与难度组合索引.md#工具rustvue挑战) |
-| 助手 | Python | React | 0题 | [2题](docs/技术栈与难度组合索引.md#助手pythonreact进阶) | 0题 |
-| 应用系统 | Java | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#应用系统javavue进阶) | [1题](docs/技术栈与难度组合索引.md#应用系统javavue挑战) |
-| 应用系统 | Python | Vue | 0题 | [3题](docs/技术栈与难度组合索引.md#应用系统pythonvue进阶) | 0题 |
-| 应用系统 | Python | React | [1题](docs/技术栈与难度组合索引.md#应用系统pythonreact基础) | [6题](docs/技术栈与难度组合索引.md#应用系统pythonreact进阶) | [1题](docs/技术栈与难度组合索引.md#应用系统pythonreact挑战) |
-| 仿真系统 | Python | Vue | 0题 | [2题](docs/技术栈与难度组合索引.md#仿真系统pythonvue进阶) | 0题 |
-| 仿真系统 | Go | Vue | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#仿真系统govue挑战) |
-| 网关 | Go | Vue | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#网关govue挑战) |
-| 服务 | Go | React | 0题 | [1题](docs/技术栈与难度组合索引.md#服务goreact进阶) | 0题 |
+| 管理系统 | Java | Vue | [13题](.github/resources/docs/技术栈与难度组合索引.md#管理系统javavue基础) | [23题](.github/resources/docs/技术栈与难度组合索引.md#管理系统javavue进阶) | 0题 |
+| 分析系统 | Python | Vue | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#分析系统pythonvue进阶) | 0题 |
+| 分析系统 | Python | React | 0题 | [5题](.github/resources/docs/技术栈与难度组合索引.md#分析系统pythonreact进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#分析系统pythonreact挑战) |
+| 平台 | Java | Vue | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#平台javavue挑战) |
+| 平台 | Java | React | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#平台javareact挑战) |
+| 平台 | Python | Vue | 0题 | [2题](.github/resources/docs/技术栈与难度组合索引.md#平台pythonvue进阶) | 0题 |
+| 平台 | Python | React | 0题 | [3题](.github/resources/docs/技术栈与难度组合索引.md#平台pythonreact进阶) | [4题](.github/resources/docs/技术栈与难度组合索引.md#平台pythonreact挑战) |
+| 平台 | Node.js | React | 0题 | [2题](.github/resources/docs/技术栈与难度组合索引.md#平台nodejsreact进阶) | 0题 |
+| 平台 | Go | Vue | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#平台govue进阶) | 0题 |
+| 平台 | Go | React | 0题 | [3题](.github/resources/docs/技术栈与难度组合索引.md#平台goreact进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#平台goreact挑战) |
+| 工具 | Python | Vue | 0题 | [2题](.github/resources/docs/技术栈与难度组合索引.md#工具pythonvue进阶) | 0题 |
+| 工具 | Python | React | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#工具pythonreact进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#工具pythonreact挑战) |
+| 工具 | Python | PySide6 | [2题](.github/resources/docs/技术栈与难度组合索引.md#工具pythonpyside6基础) | [2题](.github/resources/docs/技术栈与难度组合索引.md#工具pythonpyside6进阶) | 0题 |
+| 工具 | Node.js | React | 0题 | [2题](.github/resources/docs/技术栈与难度组合索引.md#工具nodejsreact进阶) | 0题 |
+| 工具 | Rust | Vue | [2题](.github/resources/docs/技术栈与难度组合索引.md#工具rustvue基础) | [6题](.github/resources/docs/技术栈与难度组合索引.md#工具rustvue进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#工具rustvue挑战) |
+| 助手 | Python | React | 0题 | [2题](.github/resources/docs/技术栈与难度组合索引.md#助手pythonreact进阶) | 0题 |
+| 应用系统 | Java | Vue | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#应用系统javavue进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#应用系统javavue挑战) |
+| 应用系统 | Python | Vue | 0题 | [3题](.github/resources/docs/技术栈与难度组合索引.md#应用系统pythonvue进阶) | 0题 |
+| 应用系统 | Python | React | [1题](.github/resources/docs/技术栈与难度组合索引.md#应用系统pythonreact基础) | [6题](.github/resources/docs/技术栈与难度组合索引.md#应用系统pythonreact进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#应用系统pythonreact挑战) |
+| 仿真系统 | Python | Vue | 0题 | [2题](.github/resources/docs/技术栈与难度组合索引.md#仿真系统pythonvue进阶) | 0题 |
+| 仿真系统 | Go | Vue | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#仿真系统govue挑战) |
+| 网关 | Go | Vue | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#网关govue挑战) |
+| 服务 | Go | React | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#服务goreact进阶) | 0题 |
 
 <details>
 <summary>不限选题类型，按技术栈和难度查找</summary>
@@ -61,15 +61,15 @@
 
 | 后端 / 核心 | 前端 / 界面 | 基础 | 进阶 | 挑战 |
 | --- | --- | --- | --- | --- |
-| Java | Vue | [13题](docs/技术栈与难度组合索引.md#javavue基础) | [24题](docs/技术栈与难度组合索引.md#javavue进阶) | [2题](docs/技术栈与难度组合索引.md#javavue挑战) |
-| Java | React | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#javareact挑战) |
-| Python | Vue | 0题 | [10题](docs/技术栈与难度组合索引.md#pythonvue进阶) | 0题 |
-| Python | React | [1题](docs/技术栈与难度组合索引.md#pythonreact基础) | [17题](docs/技术栈与难度组合索引.md#pythonreact进阶) | [7题](docs/技术栈与难度组合索引.md#pythonreact挑战) |
-| Python | PySide6 | [2题](docs/技术栈与难度组合索引.md#pythonpyside6基础) | [2题](docs/技术栈与难度组合索引.md#pythonpyside6进阶) | 0题 |
-| Node.js | React | 0题 | [4题](docs/技术栈与难度组合索引.md#nodejsreact进阶) | 0题 |
-| Go | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#govue进阶) | [2题](docs/技术栈与难度组合索引.md#govue挑战) |
-| Go | React | 0题 | [4题](docs/技术栈与难度组合索引.md#goreact进阶) | [1题](docs/技术栈与难度组合索引.md#goreact挑战) |
-| Rust | Vue | [2题](docs/技术栈与难度组合索引.md#rustvue基础) | [6题](docs/技术栈与难度组合索引.md#rustvue进阶) | [1题](docs/技术栈与难度组合索引.md#rustvue挑战) |
+| Java | Vue | [13题](.github/resources/docs/技术栈与难度组合索引.md#javavue基础) | [24题](.github/resources/docs/技术栈与难度组合索引.md#javavue进阶) | [2题](.github/resources/docs/技术栈与难度组合索引.md#javavue挑战) |
+| Java | React | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#javareact挑战) |
+| Python | Vue | 0题 | [10题](.github/resources/docs/技术栈与难度组合索引.md#pythonvue进阶) | 0题 |
+| Python | React | [1题](.github/resources/docs/技术栈与难度组合索引.md#pythonreact基础) | [17题](.github/resources/docs/技术栈与难度组合索引.md#pythonreact进阶) | [7题](.github/resources/docs/技术栈与难度组合索引.md#pythonreact挑战) |
+| Python | PySide6 | [2题](.github/resources/docs/技术栈与难度组合索引.md#pythonpyside6基础) | [2题](.github/resources/docs/技术栈与难度组合索引.md#pythonpyside6进阶) | 0题 |
+| Node.js | React | 0题 | [4题](.github/resources/docs/技术栈与难度组合索引.md#nodejsreact进阶) | 0题 |
+| Go | Vue | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#govue进阶) | [2题](.github/resources/docs/技术栈与难度组合索引.md#govue挑战) |
+| Go | React | 0题 | [4题](.github/resources/docs/技术栈与难度组合索引.md#goreact进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#goreact挑战) |
+| Rust | Vue | [2题](.github/resources/docs/技术栈与难度组合索引.md#rustvue基础) | [6题](.github/resources/docs/技术栈与难度组合索引.md#rustvue进阶) | [1题](.github/resources/docs/技术栈与难度组合索引.md#rustvue挑战) |
 
 </details>
 
@@ -292,14 +292,20 @@
 
 </details>
 
-<details>
-<summary>技术路线与资料范围</summary>
+## 补充资料
 
-通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](docs/若依Plus开发约定.md)。
+<details>
+<summary>展开选题指南、模板与维护说明</summary>
+
+[补充资料总目录](.github/resources/资料目录.md) · [开题报告模板](.github/resources/templates/开题报告模板.md)
+
+[选题指南](.github/resources/docs/选题指南.md) · [技术栈选择](.github/resources/docs/技术栈选择指南.md) · [全部功能总览](.github/resources/docs/功能模块总览.md) · [报告修改说明](.github/resources/docs/学术使用与报告修改说明.md)
+
+资料正文与模板集中在`.github/resources/`，旧docs和templates路径保留兼容入口及原章节锚点。
+
+通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](.github/resources/docs/若依Plus开发约定.md)。
 
 基础、进阶、挑战的核心实现估算分别为6—8周、8—10周、10—12周，另留测试、论文和答辩时间。报告保留14周完整计划、参考资料与已知边界。
-
-</details>
 
 ## 维护与上传
 
@@ -318,13 +324,15 @@ python .github/maintenance/scripts/check_repository.py
 
 修改选题时编辑`.github/maintenance/catalog/topics.json`，首页分组维护`.github/maintenance/catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python .github/maintenance/scripts/package_repository.py`生成不含Git记录和缓存的ZIP。
 
-- [GitHub上传与仓库介绍设置](docs/部署说明文档.md)
-- [参考资料与核查记录](docs/参考资料与核查记录.md)
-- [测试用例与测试报告](docs/测试用例与测试报告.md)
-- [贡献指南](docs/贡献指南.md)
+- [GitHub上传与仓库介绍设置](.github/resources/docs/部署说明文档.md)
+- [参考资料与核查记录](.github/resources/docs/参考资料与核查记录.md)
+- [测试用例与测试报告](.github/resources/docs/测试用例与测试报告.md)
+- [贡献指南](.github/resources/docs/贡献指南.md)
 
 </details>
 
-[更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)
+[更新日志](.github/resources/docs/更新日志.md) · [使用许可](LICENSE.md)
+
+</details>
 
 文档维护备注：maorongkang@gmail.com。

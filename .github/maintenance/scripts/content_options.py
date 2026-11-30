@@ -263,7 +263,7 @@ def render_full_function_sheet(topic: Topic, config: dict, report_link: str) -> 
 
 范围约定：{topic.scope}可选扩展不作为基本版本验收的前置条件。
 
-[查看对应开题报告]({report_link}) · [返回100题目录](../../README.md) · [查看功能总览](../../docs/功能模块总览.md)
+[查看对应开题报告]({report_link}) · [返回100题目录](../../README.md) · [查看功能总览](../../.github/resources/docs/功能模块总览.md)
 
 {render_function_scope(topic, config, standalone=True)}
 
@@ -299,9 +299,9 @@ def render_technology_options(topic: Topic, config: dict) -> str:
         library = config["component_libraries"][frontend["library"]]
         lines.append(f"| {frontend['label']} | {frontend['language']} | {library['label']} |")
     lines.extend(("", "TypeScript是开发语言，可搭配Vue或React。Element Plus、Ant Design Vue和Naive UI用于Vue；Ant Design用于React。Python原生桌面路线使用PySide6组件。切换运行形态时应同时调整界面与调用方式。", "",
-                  "技术选择详见[技术栈选择指南](../../docs/技术栈选择指南.md)。框架更换后仍需保留本题的业务约束、数据口径和评价方法。", ""))
+                  "技术选择详见[技术栈选择指南](../../.github/resources/docs/技术栈选择指南.md)。框架更换后仍需保留本题的业务约束、数据口径和评价方法。", ""))
     if topic.framework == "ruoyi_plus":
-        lines.extend(("本题的框架复用、业务二开和配套前端约定见[若依Plus开发约定](../../docs/若依Plus开发约定.md)。", ""))
+        lines.extend(("本题的框架复用、业务二开和配套前端约定见[若依Plus开发约定](../../.github/resources/docs/若依Plus开发约定.md)。", ""))
     if topic.auxiliary_stack:
         lines.extend((f"辅助计算可采用{config['stacks'][topic.auxiliary_stack]['label']}，独立负责算法或分析，管理底座仍为若依Plus。", ""))
     if 31 <= topic.id <= 50 or topic.id >= 91:
@@ -334,7 +334,7 @@ def render_technology_guide(config: dict, source_file: dict) -> str:
                   "- 安装时核对所选版本的兼容性并锁定依赖；合集提供技术方案，没有安装或运行所有候选框架。", "",
                   "## 依照功能选择组件", "",
                   "表格、分页和筛选用于业务列表；Form用于输入与校验；Steps或Timeline展示流程；Upload只负责选择与进度，后端仍负责文件校验。长任务需要进度、取消和失败状态；空数据与无权限应分别展示。", "",
-                  "[返回100题目录](../README.md) · [查看功能模块总览](功能模块总览.md)", "",
+                  "[返回100题目录](../../../README.md) · [查看功能模块总览](功能模块总览.md)", "",
                   "文档维护备注：maorongkang@gmail.com。", ""))
     return "\n".join(lines)
 
@@ -342,7 +342,7 @@ def render_technology_guide(config: dict, source_file: dict) -> str:
 def render_function_overview(rows: list[tuple[str, str, str, list[dict]]]) -> str:
     lines = ["# 100题功能模块总览", "",
              "本页列出100题的完整功能范围。每题按业务需要展开核心业务、补充业务与公共支撑，区分必做及可选扩展；页面、角色、输入输出、验收条件和可追踪功能编号见独立清单。", "",
-             "[返回选题目录](../README.md) · [选择技术栈](技术栈选择指南.md)", ""]
+             "[返回选题目录](../../../README.md) · [选择技术栈](技术栈选择指南.md)", ""]
     for title, path, full_path, modules in rows:
         required = sum(item["priority"] == "必做" for item in modules)
         lines.extend((f"## {title}", "", f"[打开完整功能清单]({full_path}) · [查看开题报告]({path})", "",

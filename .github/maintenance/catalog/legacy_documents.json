@@ -1,0 +1,1263 @@
+{
+  "format_version": 1,
+  "documents": [
+    {
+      "legacy_path": "docs/功能模块总览.md",
+      "canonical_path": ".github/resources/docs/功能模块总览.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 100题功能模块总览",
+          "anchor": "100题功能模块总览"
+        },
+        {
+          "text": "## 001 校园报修管理系统",
+          "anchor": "001-校园报修管理系统"
+        },
+        {
+          "text": "## 002 实验设备管理系统",
+          "anchor": "002-实验设备管理系统"
+        },
+        {
+          "text": "## 003 毕业设计管理系统",
+          "anchor": "003-毕业设计管理系统"
+        },
+        {
+          "text": "## 004 社团活动管理系统",
+          "anchor": "004-社团活动管理系统"
+        },
+        {
+          "text": "## 005 宿舍床位管理系统",
+          "anchor": "005-宿舍床位管理系统"
+        },
+        {
+          "text": "## 006 失物招领管理系统",
+          "anchor": "006-失物招领管理系统"
+        },
+        {
+          "text": "## 007 校园场地管理系统",
+          "anchor": "007-校园场地管理系统"
+        },
+        {
+          "text": "## 008 学业预警管理系统",
+          "anchor": "008-学业预警管理系统"
+        },
+        {
+          "text": "## 009 学生实习管理系统",
+          "anchor": "009-学生实习管理系统"
+        },
+        {
+          "text": "## 010 二手教材管理系统",
+          "anchor": "010-二手教材管理系统"
+        },
+        {
+          "text": "## 011 售后工单管理系统",
+          "anchor": "011-售后工单管理系统"
+        },
+        {
+          "text": "## 012 审批流程管理系统",
+          "anchor": "012-审批流程管理系统"
+        },
+        {
+          "text": "## 013 项目工时管理系统",
+          "anchor": "013-项目工时管理系统"
+        },
+        {
+          "text": "## 014 采购入库管理系统",
+          "anchor": "014-采购入库管理系统"
+        },
+        {
+          "text": "## 015 仓储库存管理系统",
+          "anchor": "015-仓储库存管理系统"
+        },
+        {
+          "text": "## 016 合同履约管理系统",
+          "anchor": "016-合同履约管理系统"
+        },
+        {
+          "text": "## 017 设备巡检管理系统",
+          "anchor": "017-设备巡检管理系统"
+        },
+        {
+          "text": "## 018 会议任务管理系统",
+          "anchor": "018-会议任务管理系统"
+        },
+        {
+          "text": "## 019 企业培训管理系统",
+          "anchor": "019-企业培训管理系统"
+        },
+        {
+          "text": "## 020 志愿服务管理系统",
+          "anchor": "020-志愿服务管理系统"
+        },
+        {
+          "text": "## 021 门店预约管理系统",
+          "anchor": "021-门店预约管理系统"
+        },
+        {
+          "text": "## 022 食堂订餐管理系统",
+          "anchor": "022-食堂订餐管理系统"
+        },
+        {
+          "text": "## 023 自提柜管理系统",
+          "anchor": "023-自提柜管理系统"
+        },
+        {
+          "text": "## 024 停车预约管理系统",
+          "anchor": "024-停车预约管理系统"
+        },
+        {
+          "text": "## 025 物品租赁管理系统",
+          "anchor": "025-物品租赁管理系统"
+        },
+        {
+          "text": "## 026 活动票务管理系统",
+          "anchor": "026-活动票务管理系统"
+        },
+        {
+          "text": "## 027 团购核销管理系统",
+          "anchor": "027-团购核销管理系统"
+        },
+        {
+          "text": "## 028 积分兑换管理系统",
+          "anchor": "028-积分兑换管理系统"
+        },
+        {
+          "text": "## 029 订阅权益管理系统",
+          "anchor": "029-订阅权益管理系统"
+        },
+        {
+          "text": "## 030 团餐配送管理系统",
+          "anchor": "030-团餐配送管理系统"
+        },
+        {
+          "text": "## 031 表格数据质量校验系统",
+          "anchor": "031-表格数据质量校验系统"
+        },
+        {
+          "text": "## 032 数据清洗与任务编排平台",
+          "anchor": "032-数据清洗与任务编排平台"
+        },
+        {
+          "text": "## 033 软件缺陷管理系统",
+          "anchor": "033-软件缺陷管理系统"
+        },
+        {
+          "text": "## 034 校园能耗分析系统",
+          "anchor": "034-校园能耗分析系统"
+        },
+        {
+          "text": "## 035 招聘技能需求分析系统",
+          "anchor": "035-招聘技能需求分析系统"
+        },
+        {
+          "text": "## 036 开放数据管理系统",
+          "anchor": "036-开放数据管理系统"
+        },
+        {
+          "text": "## 037 食堂销量预测系统",
+          "anchor": "037-食堂销量预测系统"
+        },
+        {
+          "text": "## 038 公交到站与换乘分析系统",
+          "anchor": "038-公交到站与换乘分析系统"
+        },
+        {
+          "text": "## 039 课程评价管理系统",
+          "anchor": "039-课程评价管理系统"
+        },
+        {
+          "text": "## 040 数据血缘分析平台",
+          "anchor": "040-数据血缘分析平台"
+        },
+        {
+          "text": "## 041 校园知识库问答系统",
+          "anchor": "041-校园知识库问答系统"
+        },
+        {
+          "text": "## 042 课程资源检索系统",
+          "anchor": "042-课程资源检索系统"
+        },
+        {
+          "text": "## 043 相似问题归并系统",
+          "anchor": "043-相似问题归并系统"
+        },
+        {
+          "text": "## 044 论文阅读与引用定位助手",
+          "anchor": "044-论文阅读与引用定位助手"
+        },
+        {
+          "text": "## 045 合同条款差异复核系统",
+          "anchor": "045-合同条款差异复核系统"
+        },
+        {
+          "text": "## 046 扫描表单识别与校验系统",
+          "anchor": "046-扫描表单识别与校验系统"
+        },
+        {
+          "text": "## 047 学习资源推荐系统",
+          "anchor": "047-学习资源推荐系统"
+        },
+        {
+          "text": "## 048 产品反馈管理系统",
+          "anchor": "048-产品反馈管理系统"
+        },
+        {
+          "text": "## 049 新闻出处核对助手",
+          "anchor": "049-新闻出处核对助手"
+        },
+        {
+          "text": "## 050 图片近重复检索系统",
+          "anchor": "050-图片近重复检索系统"
+        },
+        {
+          "text": "## 051 OpenAPI契约测试平台",
+          "anchor": "051-openapi契约测试平台"
+        },
+        {
+          "text": "## 052 浏览器回归测试平台",
+          "anchor": "052-浏览器回归测试平台"
+        },
+        {
+          "text": "## 053 接口录制与回放工具",
+          "anchor": "053-接口录制与回放工具"
+        },
+        {
+          "text": "## 054 测试用例优先级分析系统",
+          "anchor": "054-测试用例优先级分析系统"
+        },
+        {
+          "text": "## 055 环境诊断工具",
+          "anchor": "055-环境诊断工具"
+        },
+        {
+          "text": "## 056 测试覆盖率门禁平台",
+          "anchor": "056-测试覆盖率门禁平台"
+        },
+        {
+          "text": "## 057 前端性能回归工具",
+          "anchor": "057-前端性能回归工具"
+        },
+        {
+          "text": "## 058 数据库迁移验证平台",
+          "anchor": "058-数据库迁移验证平台"
+        },
+        {
+          "text": "## 059 无障碍检查工具",
+          "anchor": "059-无障碍检查工具"
+        },
+        {
+          "text": "## 060 并发故障验证平台",
+          "anchor": "060-并发故障验证平台"
+        },
+        {
+          "text": "## 061 多租户权限验证平台",
+          "anchor": "061-多租户权限验证平台"
+        },
+        {
+          "text": "## 062 文档脱敏工具",
+          "anchor": "062-文档脱敏工具"
+        },
+        {
+          "text": "## 063 数据授权管理系统",
+          "anchor": "063-数据授权管理系统"
+        },
+        {
+          "text": "## 064 软件依赖与许可证检查工具",
+          "anchor": "064-软件依赖与许可证检查工具"
+        },
+        {
+          "text": "## 065 提交密钥检测工具",
+          "anchor": "065-提交密钥检测工具"
+        },
+        {
+          "text": "## 066 文件上传与安全预览系统",
+          "anchor": "066-文件上传与安全预览系统"
+        },
+        {
+          "text": "## 067 账号会话安全系统",
+          "anchor": "067-账号会话安全系统"
+        },
+        {
+          "text": "## 068 数据导出管理系统",
+          "anchor": "068-数据导出管理系统"
+        },
+        {
+          "text": "## 069 审计摘要与篡改验证工具",
+          "anchor": "069-审计摘要与篡改验证工具"
+        },
+        {
+          "text": "## 070 接口配额与限流网关",
+          "anchor": "070-接口配额与限流网关"
+        },
+        {
+          "text": "## 071 容器应用发布与回滚平台",
+          "anchor": "071-容器应用发布与回滚平台"
+        },
+        {
+          "text": "## 072 应用日志检索平台",
+          "anchor": "072-应用日志检索平台"
+        },
+        {
+          "text": "## 073 接口链路分析系统",
+          "anchor": "073-接口链路分析系统"
+        },
+        {
+          "text": "## 074 服务探测与告警平台",
+          "anchor": "074-服务探测与告警平台"
+        },
+        {
+          "text": "## 075 定时任务调度平台",
+          "anchor": "075-定时任务调度平台"
+        },
+        {
+          "text": "## 076 数据库备份恢复工具",
+          "anchor": "076-数据库备份恢复工具"
+        },
+        {
+          "text": "## 077 配置灰度验证平台",
+          "anchor": "077-配置灰度验证平台"
+        },
+        {
+          "text": "## 078 缓存一致性实验平台",
+          "anchor": "078-缓存一致性实验平台"
+        },
+        {
+          "text": "## 079 文件断点续传服务",
+          "anchor": "079-文件断点续传服务"
+        },
+        {
+          "text": "## 080 异步任务处理平台",
+          "anchor": "080-异步任务处理平台"
+        },
+        {
+          "text": "## 081 本地文件搜索工具",
+          "anchor": "081-本地文件搜索工具"
+        },
+        {
+          "text": "## 082 重复文件整理工具",
+          "anchor": "082-重复文件整理工具"
+        },
+        {
+          "text": "## 083 项目环境检查工具",
+          "anchor": "083-项目环境检查工具"
+        },
+        {
+          "text": "## 084 数据库结构比较工具",
+          "anchor": "084-数据库结构比较工具"
+        },
+        {
+          "text": "## 085 API调试桌面工具",
+          "anchor": "085-api调试桌面工具"
+        },
+        {
+          "text": "## 086 Markdown链接检查工具",
+          "anchor": "086-markdown链接检查工具"
+        },
+        {
+          "text": "## 087 离线图片批处理工具",
+          "anchor": "087-离线图片批处理工具"
+        },
+        {
+          "text": "## 088 本地加密备份工具",
+          "anchor": "088-本地加密备份工具"
+        },
+        {
+          "text": "## 089 Git提交辅助工具",
+          "anchor": "089-git提交辅助工具"
+        },
+        {
+          "text": "## 090 日志脱敏打包工具",
+          "anchor": "090-日志脱敏打包工具"
+        },
+        {
+          "text": "## 091 设备接入与离线告警平台",
+          "anchor": "091-设备接入与离线告警平台"
+        },
+        {
+          "text": "## 092 单车停放分析系统",
+          "anchor": "092-单车停放分析系统"
+        },
+        {
+          "text": "## 093 冷链温度监测平台",
+          "anchor": "093-冷链温度监测平台"
+        },
+        {
+          "text": "## 094 灌溉用水仿真平台",
+          "anchor": "094-灌溉用水仿真平台"
+        },
+        {
+          "text": "## 095 教室环境监测系统",
+          "anchor": "095-教室环境监测系统"
+        },
+        {
+          "text": "## 096 校园无障碍路径规划系统",
+          "anchor": "096-校园无障碍路径规划系统"
+        },
+        {
+          "text": "## 097 应急物资调拨仿真系统",
+          "anchor": "097-应急物资调拨仿真系统"
+        },
+        {
+          "text": "## 098 垃圾收运路线仿真系统",
+          "anchor": "098-垃圾收运路线仿真系统"
+        },
+        {
+          "text": "## 099 展馆导览与路线规划系统",
+          "anchor": "099-展馆导览与路线规划系统"
+        },
+        {
+          "text": "## 100 设备状态回放与仿真系统",
+          "anchor": "100-设备状态回放与仿真系统"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/参考资料与核查记录.md",
+      "canonical_path": ".github/resources/docs/参考资料与核查记录.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 参考资料与核查记录",
+          "anchor": "参考资料与核查记录"
+        },
+        {
+          "text": "## 当前选题判断",
+          "anchor": "当前选题判断"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/学术使用与报告修改说明.md",
+      "canonical_path": ".github/resources/docs/学术使用与报告修改说明.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 学术使用与报告修改说明",
+          "anchor": "学术使用与报告修改说明"
+        },
+        {
+          "text": "## 草案能帮助做什么",
+          "anchor": "草案能帮助做什么"
+        },
+        {
+          "text": "## 修改顺序",
+          "anchor": "修改顺序"
+        },
+        {
+          "text": "## 关于参考资料",
+          "anchor": "关于参考资料"
+        },
+        {
+          "text": "## 工具辅助与个人责任",
+          "anchor": "工具辅助与个人责任"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/完整功能清单使用说明.md",
+      "canonical_path": ".github/resources/docs/完整功能清单使用说明.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 完整功能清单使用说明",
+          "anchor": "完整功能清单使用说明"
+        },
+        {
+          "text": "## 查看全部模块",
+          "anchor": "查看全部模块"
+        },
+        {
+          "text": "## 区分必做与扩展",
+          "anchor": "区分必做与扩展"
+        },
+        {
+          "text": "## 用功能编号跟踪实现",
+          "anchor": "用功能编号跟踪实现"
+        },
+        {
+          "text": "## 从功能进入详细设计",
+          "anchor": "从功能进入详细设计"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/技术栈与难度索引.md",
+      "canonical_path": ".github/resources/docs/技术栈与难度索引.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 技术栈与难度索引",
+          "anchor": "技术栈与难度索引"
+        },
+        {
+          "text": "## Java",
+          "anchor": "java"
+        },
+        {
+          "text": "## Python",
+          "anchor": "python"
+        },
+        {
+          "text": "## Node.js",
+          "anchor": "nodejs"
+        },
+        {
+          "text": "## Go",
+          "anchor": "go"
+        },
+        {
+          "text": "## Rust",
+          "anchor": "rust"
+        },
+        {
+          "text": "## Vue",
+          "anchor": "vue"
+        },
+        {
+          "text": "## React",
+          "anchor": "react"
+        },
+        {
+          "text": "## PySide6",
+          "anchor": "pyside6"
+        },
+        {
+          "text": "## 基础",
+          "anchor": "基础"
+        },
+        {
+          "text": "## 进阶",
+          "anchor": "进阶"
+        },
+        {
+          "text": "## 挑战",
+          "anchor": "挑战"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/技术栈与难度组合索引.md",
+      "canonical_path": ".github/resources/docs/技术栈与难度组合索引.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 选题类型、技术栈与难度组合索引",
+          "anchor": "选题类型技术栈与难度组合索引"
+        },
+        {
+          "text": "## 按选题类型、技术栈和难度组合查找",
+          "anchor": "按选题类型技术栈和难度组合查找"
+        },
+        {
+          "text": "## 管理系统＋Java＋Vue＋基础",
+          "anchor": "管理系统javavue基础"
+        },
+        {
+          "text": "## 管理系统＋Java＋Vue＋进阶",
+          "anchor": "管理系统javavue进阶"
+        },
+        {
+          "text": "## 分析系统＋Python＋Vue＋进阶",
+          "anchor": "分析系统pythonvue进阶"
+        },
+        {
+          "text": "## 分析系统＋Python＋React＋进阶",
+          "anchor": "分析系统pythonreact进阶"
+        },
+        {
+          "text": "## 分析系统＋Python＋React＋挑战",
+          "anchor": "分析系统pythonreact挑战"
+        },
+        {
+          "text": "## 平台＋Java＋Vue＋挑战",
+          "anchor": "平台javavue挑战"
+        },
+        {
+          "text": "## 平台＋Java＋React＋挑战",
+          "anchor": "平台javareact挑战"
+        },
+        {
+          "text": "## 平台＋Python＋Vue＋进阶",
+          "anchor": "平台pythonvue进阶"
+        },
+        {
+          "text": "## 平台＋Python＋React＋进阶",
+          "anchor": "平台pythonreact进阶"
+        },
+        {
+          "text": "## 平台＋Python＋React＋挑战",
+          "anchor": "平台pythonreact挑战"
+        },
+        {
+          "text": "## 平台＋Node.js＋React＋进阶",
+          "anchor": "平台nodejsreact进阶"
+        },
+        {
+          "text": "## 平台＋Go＋Vue＋进阶",
+          "anchor": "平台govue进阶"
+        },
+        {
+          "text": "## 平台＋Go＋React＋进阶",
+          "anchor": "平台goreact进阶"
+        },
+        {
+          "text": "## 平台＋Go＋React＋挑战",
+          "anchor": "平台goreact挑战"
+        },
+        {
+          "text": "## 工具＋Python＋Vue＋进阶",
+          "anchor": "工具pythonvue进阶"
+        },
+        {
+          "text": "## 工具＋Python＋React＋进阶",
+          "anchor": "工具pythonreact进阶"
+        },
+        {
+          "text": "## 工具＋Python＋React＋挑战",
+          "anchor": "工具pythonreact挑战"
+        },
+        {
+          "text": "## 工具＋Python＋PySide6＋基础",
+          "anchor": "工具pythonpyside6基础"
+        },
+        {
+          "text": "## 工具＋Python＋PySide6＋进阶",
+          "anchor": "工具pythonpyside6进阶"
+        },
+        {
+          "text": "## 工具＋Node.js＋React＋进阶",
+          "anchor": "工具nodejsreact进阶"
+        },
+        {
+          "text": "## 工具＋Rust＋Vue＋基础",
+          "anchor": "工具rustvue基础"
+        },
+        {
+          "text": "## 工具＋Rust＋Vue＋进阶",
+          "anchor": "工具rustvue进阶"
+        },
+        {
+          "text": "## 工具＋Rust＋Vue＋挑战",
+          "anchor": "工具rustvue挑战"
+        },
+        {
+          "text": "## 助手＋Python＋React＋进阶",
+          "anchor": "助手pythonreact进阶"
+        },
+        {
+          "text": "## 应用系统＋Java＋Vue＋进阶",
+          "anchor": "应用系统javavue进阶"
+        },
+        {
+          "text": "## 应用系统＋Java＋Vue＋挑战",
+          "anchor": "应用系统javavue挑战"
+        },
+        {
+          "text": "## 应用系统＋Python＋Vue＋进阶",
+          "anchor": "应用系统pythonvue进阶"
+        },
+        {
+          "text": "## 应用系统＋Python＋React＋基础",
+          "anchor": "应用系统pythonreact基础"
+        },
+        {
+          "text": "## 应用系统＋Python＋React＋进阶",
+          "anchor": "应用系统pythonreact进阶"
+        },
+        {
+          "text": "## 应用系统＋Python＋React＋挑战",
+          "anchor": "应用系统pythonreact挑战"
+        },
+        {
+          "text": "## 仿真系统＋Python＋Vue＋进阶",
+          "anchor": "仿真系统pythonvue进阶"
+        },
+        {
+          "text": "## 仿真系统＋Go＋Vue＋挑战",
+          "anchor": "仿真系统govue挑战"
+        },
+        {
+          "text": "## 网关＋Go＋Vue＋挑战",
+          "anchor": "网关govue挑战"
+        },
+        {
+          "text": "## 服务＋Go＋React＋进阶",
+          "anchor": "服务goreact进阶"
+        },
+        {
+          "text": "## 不限选题类型的组合",
+          "anchor": "不限选题类型的组合"
+        },
+        {
+          "text": "## 按技术栈和难度组合查找",
+          "anchor": "按技术栈和难度组合查找"
+        },
+        {
+          "text": "## Java＋Vue＋基础",
+          "anchor": "javavue基础"
+        },
+        {
+          "text": "## Java＋Vue＋进阶",
+          "anchor": "javavue进阶"
+        },
+        {
+          "text": "## Java＋Vue＋挑战",
+          "anchor": "javavue挑战"
+        },
+        {
+          "text": "## Java＋React＋挑战",
+          "anchor": "javareact挑战"
+        },
+        {
+          "text": "## Python＋Vue＋进阶",
+          "anchor": "pythonvue进阶"
+        },
+        {
+          "text": "## Python＋React＋基础",
+          "anchor": "pythonreact基础"
+        },
+        {
+          "text": "## Python＋React＋进阶",
+          "anchor": "pythonreact进阶"
+        },
+        {
+          "text": "## Python＋React＋挑战",
+          "anchor": "pythonreact挑战"
+        },
+        {
+          "text": "## Python＋PySide6＋基础",
+          "anchor": "pythonpyside6基础"
+        },
+        {
+          "text": "## Python＋PySide6＋进阶",
+          "anchor": "pythonpyside6进阶"
+        },
+        {
+          "text": "## Node.js＋React＋进阶",
+          "anchor": "nodejsreact进阶"
+        },
+        {
+          "text": "## Go＋Vue＋进阶",
+          "anchor": "govue进阶"
+        },
+        {
+          "text": "## Go＋Vue＋挑战",
+          "anchor": "govue挑战"
+        },
+        {
+          "text": "## Go＋React＋进阶",
+          "anchor": "goreact进阶"
+        },
+        {
+          "text": "## Go＋React＋挑战",
+          "anchor": "goreact挑战"
+        },
+        {
+          "text": "## Rust＋Vue＋基础",
+          "anchor": "rustvue基础"
+        },
+        {
+          "text": "## Rust＋Vue＋进阶",
+          "anchor": "rustvue进阶"
+        },
+        {
+          "text": "## Rust＋Vue＋挑战",
+          "anchor": "rustvue挑战"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/技术栈选择指南.md",
+      "canonical_path": ".github/resources/docs/技术栈选择指南.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 技术栈选择指南",
+          "anchor": "技术栈选择指南"
+        },
+        {
+          "text": "## 后端与桌面路线",
+          "anchor": "后端与桌面路线"
+        },
+        {
+          "text": "## 前端与组件库搭配",
+          "anchor": "前端与组件库搭配"
+        },
+        {
+          "text": "## 选择与替换原则",
+          "anchor": "选择与替换原则"
+        },
+        {
+          "text": "## 依照功能选择组件",
+          "anchor": "依照功能选择组件"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/接口设计文档.md",
+      "canonical_path": ".github/resources/docs/接口设计文档.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 接口设计文档",
+          "anchor": "接口设计文档"
+        },
+        {
+          "text": "## 仓库工具接口",
+          "anchor": "仓库工具接口"
+        },
+        {
+          "text": "## 报告中的业务接口",
+          "anchor": "报告中的业务接口"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/数据库设计文档.md",
+      "canonical_path": ".github/resources/docs/数据库设计文档.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 数据库设计文档",
+          "anchor": "数据库设计文档"
+        },
+        {
+          "text": "## 仓库自身的数据模型",
+          "anchor": "仓库自身的数据模型"
+        },
+        {
+          "text": "## 实际项目的数据库约定",
+          "anchor": "实际项目的数据库约定"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/更新日志.md",
+      "canonical_path": ".github/resources/docs/更新日志.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 更新日志",
+          "anchor": "更新日志"
+        },
+        {
+          "text": "## 1.3.7 — 2026-12-01",
+          "anchor": "137--2026-12-01"
+        },
+        {
+          "text": "## 1.3.6 — 2026-12-01",
+          "anchor": "136--2026-12-01"
+        },
+        {
+          "text": "## 1.3.5 — 2026-12-01",
+          "anchor": "135--2026-12-01"
+        },
+        {
+          "text": "## 1.3.4 — 2026-12-01",
+          "anchor": "134--2026-12-01"
+        },
+        {
+          "text": "## 1.3.3 — 2026-12-01",
+          "anchor": "133--2026-12-01"
+        },
+        {
+          "text": "## 1.3.2 — 2026-12-01",
+          "anchor": "132--2026-12-01"
+        },
+        {
+          "text": "## 1.3.1 — 2026-12-01",
+          "anchor": "131--2026-12-01"
+        },
+        {
+          "text": "## 1.3.0 — 2026-12-01",
+          "anchor": "130--2026-12-01"
+        },
+        {
+          "text": "## 1.2.0 — 2026-12-01",
+          "anchor": "120--2026-12-01"
+        },
+        {
+          "text": "## 1.1.0 — 2026-12-01",
+          "anchor": "110--2026-12-01"
+        },
+        {
+          "text": "## 1.0.0 — 2026-11-30",
+          "anchor": "100--2026-11-30"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/概要设计说明书.md",
+      "canonical_path": ".github/resources/docs/概要设计说明书.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 概要设计说明书",
+          "anchor": "概要设计说明书"
+        },
+        {
+          "text": "## 技术选型",
+          "anchor": "技术选型"
+        },
+        {
+          "text": "## 目录设计",
+          "anchor": "目录设计"
+        },
+        {
+          "text": "## 内容生成流程",
+          "anchor": "内容生成流程"
+        },
+        {
+          "text": "## 质量控制",
+          "anchor": "质量控制"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/测试用例与测试报告.md",
+      "canonical_path": ".github/resources/docs/测试用例与测试报告.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 测试用例与测试报告",
+          "anchor": "测试用例与测试报告"
+        },
+        {
+          "text": "## 检查范围",
+          "anchor": "检查范围"
+        },
+        {
+          "text": "## 执行方法",
+          "anchor": "执行方法"
+        },
+        {
+          "text": "## 1.3.7执行记录（2026-12-01）",
+          "anchor": "137执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.6执行记录（2026-12-01）",
+          "anchor": "136执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.5执行记录（2026-12-01）",
+          "anchor": "135执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.4执行记录（2026-12-01）",
+          "anchor": "134执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.3执行记录（2026-12-01）",
+          "anchor": "133执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.2执行记录（2026-12-01）",
+          "anchor": "132执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.1执行记录（2026-12-01）",
+          "anchor": "131执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.3.0执行记录（2026-12-01）",
+          "anchor": "130执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.2.0执行记录（2026-12-01）",
+          "anchor": "120执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.1.0执行记录（2026-12-01）",
+          "anchor": "110执行记录2026-12-01"
+        },
+        {
+          "text": "## 1.0.0执行记录（2026-11-30）",
+          "anchor": "100执行记录2026-11-30"
+        },
+        {
+          "text": "## 限制",
+          "anchor": "限制"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/环境说明.md",
+      "canonical_path": ".github/resources/docs/环境说明.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 环境说明",
+          "anchor": "环境说明"
+        },
+        {
+          "text": "## 运行要求",
+          "anchor": "运行要求"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/用户使用手册.md",
+      "canonical_path": ".github/resources/docs/用户使用手册.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 用户使用手册",
+          "anchor": "用户使用手册"
+        },
+        {
+          "text": "## 阅读和选择",
+          "anchor": "阅读和选择"
+        },
+        {
+          "text": "## 修改个人报告",
+          "anchor": "修改个人报告"
+        },
+        {
+          "text": "## 维护本合集",
+          "anchor": "维护本合集"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/若依Plus开发约定.md",
+      "canonical_path": ".github/resources/docs/若依Plus开发约定.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 若依Plus开发约定",
+          "anchor": "若依plus开发约定"
+        },
+        {
+          "text": "## 采用范围",
+          "anchor": "采用范围"
+        },
+        {
+          "text": "## 版本与配套前端",
+          "anchor": "版本与配套前端"
+        },
+        {
+          "text": "## 框架复用与业务开发",
+          "anchor": "框架复用与业务开发"
+        },
+        {
+          "text": "## 后端、接口与数据约定",
+          "anchor": "后端接口与数据约定"
+        },
+        {
+          "text": "## 当前交付状态",
+          "anchor": "当前交付状态"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/详细设计说明书.md",
+      "canonical_path": ".github/resources/docs/详细设计说明书.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 详细设计说明书",
+          "anchor": "详细设计说明书"
+        },
+        {
+          "text": "## 素材与配置",
+          "anchor": "素材与配置"
+        },
+        {
+          "text": "## 生成规则",
+          "anchor": "生成规则"
+        },
+        {
+          "text": "## 检查规则",
+          "anchor": "检查规则"
+        },
+        {
+          "text": "## 维护与打包",
+          "anchor": "维护与打包"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/贡献指南.md",
+      "canonical_path": ".github/resources/docs/贡献指南.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 贡献指南",
+          "anchor": "贡献指南"
+        },
+        {
+          "text": "## 内容要求",
+          "anchor": "内容要求"
+        },
+        {
+          "text": "## 提交流程",
+          "anchor": "提交流程"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/选题指南.md",
+      "canonical_path": ".github/resources/docs/选题指南.md",
+      "category": "选题与使用",
+      "headings": [
+        {
+          "text": "# 选题指南",
+          "anchor": "选题指南"
+        },
+        {
+          "text": "## 当前怎么选",
+          "anchor": "当前怎么选"
+        },
+        {
+          "text": "## 缩小到三题的方法",
+          "anchor": "缩小到三题的方法"
+        },
+        {
+          "text": "## 做到什么程度",
+          "anchor": "做到什么程度"
+        },
+        {
+          "text": "## GitHub展示重点",
+          "anchor": "github展示重点"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/部署说明文档.md",
+      "canonical_path": ".github/resources/docs/部署说明文档.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# GitHub上传与维护说明",
+          "anchor": "github上传与维护说明"
+        },
+        {
+          "text": "## 上传前",
+          "anchor": "上传前"
+        },
+        {
+          "text": "## 创建本地提交",
+          "anchor": "创建本地提交"
+        },
+        {
+          "text": "## 新建GitHub仓库并推送",
+          "anchor": "新建github仓库并推送"
+        },
+        {
+          "text": "## 上传后与后续更新",
+          "anchor": "上传后与后续更新"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/需求规格说明书.md",
+      "canonical_path": ".github/resources/docs/需求规格说明书.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 需求规格说明书",
+          "anchor": "需求规格说明书"
+        },
+        {
+          "text": "## 项目定位",
+          "anchor": "项目定位"
+        },
+        {
+          "text": "## 使用者与功能",
+          "anchor": "使用者与功能"
+        },
+        {
+          "text": "## 内容边界",
+          "anchor": "内容边界"
+        },
+        {
+          "text": "## 验收条件",
+          "anchor": "验收条件"
+        }
+      ]
+    },
+    {
+      "legacy_path": "docs/项目总结文档.md",
+      "canonical_path": ".github/resources/docs/项目总结文档.md",
+      "category": "项目维护",
+      "headings": [
+        {
+          "text": "# 项目总结文档",
+          "anchor": "项目总结文档"
+        },
+        {
+          "text": "## 已交付范围",
+          "anchor": "已交付范围"
+        },
+        {
+          "text": "## 关键取舍",
+          "anchor": "关键取舍"
+        },
+        {
+          "text": "## 尚需个人完成",
+          "anchor": "尚需个人完成"
+        },
+        {
+          "text": "## 后续优化方向",
+          "anchor": "后续优化方向"
+        }
+      ]
+    },
+    {
+      "legacy_path": "templates/开题报告模板.md",
+      "canonical_path": ".github/resources/templates/开题报告模板.md",
+      "category": "模板",
+      "headings": [
+        {
+          "text": "# 开题报告模板",
+          "anchor": "开题报告模板"
+        },
+        {
+          "text": "## 基本信息",
+          "anchor": "基本信息"
+        },
+        {
+          "text": "## 一、选题背景与意义",
+          "anchor": "一选题背景与意义"
+        },
+        {
+          "text": "## 二、国内外相关研究与现有方案",
+          "anchor": "二国内外相关研究与现有方案"
+        },
+        {
+          "text": "## 三、研究目标与主要内容",
+          "anchor": "三研究目标与主要内容"
+        },
+        {
+          "text": "## 四、研究方法与技术路线",
+          "anchor": "四研究方法与技术路线"
+        },
+        {
+          "text": "## 五、数据库与接口初步设计",
+          "anchor": "五数据库与接口初步设计"
+        },
+        {
+          "text": "## 六、重点难点与拟解决方法",
+          "anchor": "六重点难点与拟解决方法"
+        },
+        {
+          "text": "## 七、测试与评价方案",
+          "anchor": "七测试与评价方案"
+        },
+        {
+          "text": "## 八、进度安排",
+          "anchor": "八进度安排"
+        },
+        {
+          "text": "## 九、预期成果",
+          "anchor": "九预期成果"
+        },
+        {
+          "text": "## 十、参考文献",
+          "anchor": "十参考文献"
+        }
+      ]
+    }
+  ]
+}
