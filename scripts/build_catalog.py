@@ -57,11 +57,22 @@ class Topic:
     capabilities: list[str] = field(default_factory=list)
     framework: str = ""
     auxiliary_stack: str = ""
+    project_kind: str = ""
 
 
 def read_json(path: Path) -> object:
     with path.open(encoding="utf-8") as stream:
         return json.load(stream)
+
+
+def validate_project_name(topic: Topic, config: dict) -> None:
+    kind = config["project_kinds"].get(topic.project_kind)
+    if kind is None:
+        raise ValueError(f"选题{topic.id}引用了未知选题形态。")
+    if not topic.title.endswith(kind["suffix"]):
+        raise ValueError(f"选题{topic.id}名称与选题形态（{kind['label']}）不一致。")
+    if topic.project_kind != "management" and topic.title.endswith("管理系统"):
+        raise ValueError(f"选题{topic.id}的非管理形态不能命名为管理系统。")
 
 
 def load_catalog(root: Path = ROOT) -> tuple[dict, dict, list[Topic]]:
@@ -100,8 +111,7 @@ def validate_topic(topic: Topic, config: dict, sources: dict) -> None:
         raise ValueError(f"选题{topic.id}存在缺失的文字字段。")
     if any(char in topic.title for char in '/\\:*?"<>|'):
         raise ValueError(f"选题{topic.id}题名不能安全用作文件名。")
-    if not topic.title.endswith("管理系统"):
-        raise ValueError(f"选题{topic.id}名称必须以管理系统结尾。")
+    validate_project_name(topic, config)
     if topic.level not in LEVELS or len(topic.modules) != 3:
         raise ValueError(f"选题{topic.id}的难度或研究模块不符合约定。")
     tables = parse_tables(topic)
@@ -164,6 +174,7 @@ def report_header(topic: Topic, config: dict) -> str:
 | --- | --- |
 | 选题编号 | {topic.id:03d} |
 | 所属方向 | {category['name']} |
+| 选题形态 | {config['project_kinds'][topic.project_kind]['label']} |
 | 预计难度 | {LEVELS[topic.level]} |
 | 推荐后端或桌面实现 | {stack_for(topic, config)['label']} |
 | 推荐前端或界面 | {frontend_for(topic, config)['label']} |
@@ -381,8 +392,8 @@ def topic_table(topics: list[Topic], config: dict, relative_to: Path = Path()) -
 
 def render_readme(topics: list[Topic], config: dict) -> str:
     stats = scope_statistics(topics, config)
-    lines = ["# 软件工程毕设：100个管理系统选题与开题报告", "",
-             "面向软件工程本科的选题与方案合集。100个选题分为10个方向，每题附一份独立的中文开题报告，写清业务问题、核心功能、实施边界和验证方法。", "",
+    lines = ["# 软件工程毕设：100个选题与开题报告", "",
+             f"面向软件工程本科的选题与方案合集。收录{len(config['ruoyi_general_ids'])}个业务管理系统和{len(topics)-len(config['ruoyi_general_ids'])}个应用、分析、平台、工具、助手等专项选题，分为10个方向，每题附独立开题报告与完整功能清单。", "",
              f"版本 **{config['version']}** · 内容核查日期 **{config['updated_at']}** · 文档采用 **CC BY 4.0** · [GitHub仓库]({config['repository_url']}) · [版本下载]({config['repository_url']}/releases)", "",
              "> 仓库交付的是选题方案与开题报告草案。各系统源码、用户调研和实验结果需选题者自行完成；提交学校前按本校模板、导师意见及实际研究修改。", "",
              "## 先从哪里看", "",

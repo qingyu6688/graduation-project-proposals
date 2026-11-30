@@ -6,4 +6,4 @@
 
 第三方论文、标准、开源项目和外部网页的权利归各自权利人，本仓库的引用不改变其原有许可。文档使用许可不替代学校的学术署名与成果提交要求。
 
-建议署名形式：软件工程毕设：100个管理系统选题与开题报告，本仓库贡献者；来源：[GitHub仓库](https://github.com/qingyu6688/graduation-project-proposals)。
+建议署名形式：软件工程毕设：100个选题与开题报告，本仓库贡献者；来源：[GitHub仓库](https://github.com/qingyu6688/graduation-project-proposals)。

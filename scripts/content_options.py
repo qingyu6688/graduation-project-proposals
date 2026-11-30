@@ -70,6 +70,8 @@ def validate_options(topic: Topic, config: dict, sources: dict) -> None:
 
 def validate_framework_choice(topic: Topic, config: dict) -> None:
     expected = topic.id in config["ruoyi_general_ids"]
+    if expected != (topic.project_kind == "management"):
+        raise ValueError(f"选题{topic.id}的管理系统命名分类与业务范围不一致。")
     if expected != (topic.framework == "ruoyi_plus"):
         raise ValueError(f"选题{topic.id}的通用管理分类与若依Plus约定不一致。")
     if topic.framework not in ("", "ruoyi_plus"):

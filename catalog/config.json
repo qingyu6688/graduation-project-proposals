@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "updated_at": "2026-12-01",
   "expected_count": 100,
   "recommended": [
@@ -664,5 +664,35 @@
     63,
     68
   ],
-  "repository_url": "https://github.com/qingyu6688/graduation-project-proposals"
+  "repository_url": "https://github.com/qingyu6688/graduation-project-proposals",
+  "project_kinds": {
+    "management": {
+      "label": "管理系统",
+      "suffix": "管理系统"
+    },
+    "system": {
+      "label": "分析或应用系统",
+      "suffix": "系统"
+    },
+    "platform": {
+      "label": "平台",
+      "suffix": "平台"
+    },
+    "tool": {
+      "label": "工具",
+      "suffix": "工具"
+    },
+    "assistant": {
+      "label": "助手",
+      "suffix": "助手"
+    },
+    "gateway": {
+      "label": "网关",
+      "suffix": "网关"
+    },
+    "service": {
+      "label": "服务",
+      "suffix": "服务"
+    }
+  }
 }

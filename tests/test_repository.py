@@ -100,14 +100,27 @@ class CatalogTests(unittest.TestCase):
                 languages = set(topic.stack_options)
                 self.assertTrue(languages.intersection({"python", "django", "python_desktop", "iot"}))
 
-    def test_all_project_names_use_management_system_suffix(self) -> None:
+    def test_project_names_match_actual_kind(self) -> None:
         self.assertEqual(len({topic.title for topic in self.topics}), 100)
-        self.assertTrue(all(topic.title.endswith("管理系统") for topic in self.topics))
+        for topic in self.topics:
+            with self.subTest(topic=topic.id):
+                self.assertTrue(topic.title.endswith(self.config["project_kinds"][topic.project_kind]["suffix"]))
+                self.assertEqual(topic.title.endswith("管理系统"), topic.project_kind == "management")
 
     def test_nonconforming_project_name_is_rejected(self) -> None:
         changed = list(self.topics)
         changed[0] = replace(changed[0], title="校园报修工具")
         self.assert_invalid(changed, "管理系统")
+
+    def test_tool_cannot_be_forced_into_management_system_name(self) -> None:
+        changed = list(self.topics)
+        changed[80] = replace(changed[80], title="本地文件管理系统")
+        self.assert_invalid(changed, "不一致")
+
+    def test_unknown_project_kind_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[80] = replace(changed[80], project_kind="unknown")
+        self.assert_invalid(changed, "未知选题形态")
 
     def test_general_management_projects_use_ruoyi_plus(self) -> None:
         actual = {topic.id for topic in self.topics if topic.framework == "ruoyi_plus"}

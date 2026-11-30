@@ -101,7 +101,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 2,
@@ -204,7 +205,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 3,
@@ -308,7 +310,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 4,
@@ -412,7 +415,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 5,
@@ -515,7 +519,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 6,
@@ -619,7 +624,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 7,
@@ -722,7 +728,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 8,
@@ -825,7 +832,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 9,
@@ -929,7 +937,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 10,
@@ -1032,7 +1041,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 11,
@@ -1135,7 +1145,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 12,
@@ -1238,7 +1249,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 13,
@@ -1342,7 +1354,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 14,
@@ -1446,7 +1459,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 15,
@@ -1549,7 +1563,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 16,
@@ -1653,7 +1668,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 17,
@@ -1757,7 +1773,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 18,
@@ -1861,7 +1878,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 19,
@@ -1965,7 +1983,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 20,
@@ -2068,7 +2087,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 21,
@@ -2171,7 +2191,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 22,
@@ -2274,7 +2295,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 23,
@@ -2377,7 +2399,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 24,
@@ -2480,7 +2503,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 25,
@@ -2584,7 +2608,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 26,
@@ -2687,7 +2712,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 27,
@@ -2790,7 +2816,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 28,
@@ -2893,7 +2920,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 29,
@@ -2996,7 +3024,8 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 30,
@@ -3100,11 +3129,12 @@
       }
     ],
     "framework": "ruoyi_plus",
-    "auxiliary_stack": "python"
+    "auxiliary_stack": "python",
+    "project_kind": "management"
   },
   {
     "id": 31,
-    "title": "数据质量管理系统",
+    "title": "表格数据质量校验系统",
     "level": 2,
     "problem": "表格汇总时字段类型、编码与主键规则不统一，错误常在导入后才暴露。",
     "roles": "数据提交人、数据审核人、规则维护人",
@@ -3204,11 +3234,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 32,
-    "title": "数据清洗管理系统",
+    "title": "数据清洗与任务编排平台",
     "level": 3,
     "problem": "清洗脚本手工串联后难以复现输入、规则版本与中间产物。",
     "roles": "数据分析员、任务维护人、审核人",
@@ -3308,7 +3339,8 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 33,
@@ -3411,11 +3443,12 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 34,
-    "title": "校园能耗管理系统",
+    "title": "校园能耗分析系统",
     "level": 3,
     "problem": "楼栋用电受作息和天气影响，固定阈值容易把正常高峰误报为异常。",
     "roles": "后勤分析员、楼栋管理员、数据维护人",
@@ -3514,11 +3547,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 35,
-    "title": "招聘数据管理系统",
+    "title": "招聘技能需求分析系统",
     "level": 3,
     "problem": "岗位技能别名多且重复职位影响统计，直接词频不能反映真实变化。",
     "roles": "求职者、课程研究者、数据维护人",
@@ -3617,7 +3651,8 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 36,
@@ -3721,11 +3756,12 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 37,
-    "title": "食堂备餐管理系统",
+    "title": "食堂销量预测系统",
     "level": 3,
     "problem": "仅按昨日销量备餐难以应对星期效应与节假日，预测误差对应不同浪费成本。",
     "roles": "档口负责人、食堂管理员、数据分析员",
@@ -3825,11 +3861,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 38,
-    "title": "公交换乘管理系统",
+    "title": "公交到站与换乘分析系统",
     "level": 3,
     "problem": "平均到站时间掩盖高峰波动，换乘方案缺少可靠性信息。",
     "roles": "出行者、交通研究者、数据维护人",
@@ -3931,7 +3968,8 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 39,
@@ -4034,11 +4072,12 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 40,
-    "title": "数据血缘管理系统",
+    "title": "数据血缘分析平台",
     "level": 4,
     "problem": "报表依赖多个表和任务，字段变更后难以定位受影响的下游资产。",
     "roles": "数据开发者、报表使用者、资产管理员",
@@ -4137,11 +4176,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 41,
-    "title": "校园知识库管理系统",
+    "title": "校园知识库问答系统",
     "level": 4,
     "problem": "通用问答难以核对校内规定的出处，检索时还可能暴露未授权文档。",
     "roles": "提问学生、资料维护人、权限管理员",
@@ -4246,11 +4286,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 42,
-    "title": "课程资源管理系统",
+    "title": "课程资源检索系统",
     "level": 3,
     "problem": "课程资料同时包含术语、缩写与自然语言问题，单一检索容易遗漏相关资源。",
     "roles": "学生、课程教师、评测维护人",
@@ -4353,11 +4394,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 43,
-    "title": "课程问答管理系统",
+    "title": "相似问题归并系统",
     "level": 3,
     "problem": "讨论区重复提问造成答疑负担，相似表述中又可能包含不同前提。",
     "roles": "提问者、答疑教师、问题审核人",
@@ -4459,11 +4501,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 44,
-    "title": "文献笔记管理系统",
+    "title": "论文阅读与引用定位助手",
     "level": 3,
     "problem": "阅读笔记中的观点难以回到原论文位置，后续写作容易混淆概括和原文。",
     "roles": "论文阅读者、笔记协作者",
@@ -4565,11 +4608,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "assistant"
   },
   {
     "id": 45,
-    "title": "合同条款管理系统",
+    "title": "合同条款差异复核系统",
     "level": 3,
     "problem": "合同修订包含段落移动和编号变化，逐字差异难突出真实内容调整。",
     "roles": "文档经办人、合同审核人",
@@ -4672,11 +4716,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 46,
-    "title": "表单识别管理系统",
+    "title": "扫描表单识别与校验系统",
     "level": 3,
     "problem": "扫描表单识别后字段错位或格式不符，单看识别文本难以发现错误。",
     "roles": "资料录入员、复核员、模板维护人",
@@ -4779,11 +4824,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 47,
-    "title": "学习推荐管理系统",
+    "title": "学习资源推荐系统",
     "level": 3,
     "problem": "热门资源推荐缺少课程相关性，新用户和新资源难获得合理曝光。",
     "roles": "学习者、资源维护人、评测人员",
@@ -4882,7 +4928,8 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 48,
@@ -4986,11 +5033,12 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 49,
-    "title": "新闻出处管理系统",
+    "title": "新闻出处核对助手",
     "level": 3,
     "problem": "新闻摘要和转述可能遗漏原文限定条件，读者难以核对表述出处。",
     "roles": "内容阅读者、编辑、复核人",
@@ -5092,11 +5140,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "assistant"
   },
   {
     "id": 50,
-    "title": "图片去重管理系统",
+    "title": "图片近重复检索系统",
     "level": 3,
     "problem": "同图压缩、裁剪与加边框使文件摘要不同，简单哈希无法发现近重复图片。",
     "roles": "素材管理员、商品编辑、复核人",
@@ -5195,11 +5244,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 51,
-    "title": "接口契约管理系统",
+    "title": "OpenAPI契约测试平台",
     "level": 3,
     "problem": "接口文档与实现逐渐偏离，字段删除和类型变化常在前端联调时才暴露。",
     "roles": "后端开发者、测试人员、接口维护人",
@@ -5302,11 +5352,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 52,
-    "title": "页面回归管理系统",
+    "title": "浏览器回归测试平台",
     "level": 3,
     "problem": "页面回归失败后缺少环境和操作证据，偶发失败与产品缺陷难区分。",
     "roles": "前端开发者、测试人员、质量负责人",
@@ -5409,11 +5460,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 53,
-    "title": "接口回放管理系统",
+    "title": "接口录制与回放工具",
     "level": 4,
     "problem": "接口录制含有令牌和动态字段，直接回放既泄露信息又难比较结果。",
     "roles": "测试人员、后端开发者、规则维护人",
@@ -5513,11 +5565,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 54,
-    "title": "测试用例管理系统",
+    "title": "测试用例优先级分析系统",
     "level": 3,
     "problem": "每次变更全量执行测试耗时较长，简单按文件名选择又容易漏掉关联缺陷。",
     "roles": "开发者、测试负责人、评测人员",
@@ -5617,11 +5670,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 55,
-    "title": "环境诊断管理系统",
+    "title": "环境诊断工具",
     "level": 2,
     "problem": "环境信息不完整使缺陷难以复现，直接收集全部系统信息又会暴露隐私。",
     "roles": "缺陷报告人、开发者、支持人员",
@@ -5717,11 +5771,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 56,
-    "title": "测试覆盖管理系统",
+    "title": "测试覆盖率门禁平台",
     "level": 3,
     "problem": "总体覆盖率可能很高，但新增核心代码没有测试，单一阈值难以暴露这一点。",
     "roles": "开发者、代码评审人、质量负责人",
@@ -5821,11 +5876,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 57,
-    "title": "前端性能管理系统",
+    "title": "前端性能回归工具",
     "level": 3,
     "problem": "页面更新可能增大资源与加载耗时，但单次测量受缓存和机器噪声影响。",
     "roles": "前端开发者、评审人、性能测试人员",
@@ -5928,11 +5984,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 58,
-    "title": "数据迁移管理系统",
+    "title": "数据库迁移验证平台",
     "level": 4,
     "problem": "表结构迁移可能在新旧应用并存时破坏读写，空库执行成功不足以证明兼容。",
     "roles": "后端开发者、数据库维护人、测试人员",
@@ -6035,11 +6092,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 59,
-    "title": "无障碍检查管理系统",
+    "title": "无障碍检查工具",
     "level": 3,
     "problem": "缺少标签、键盘焦点与对比度问题难通过普通功能测试发现。",
     "roles": "前端开发者、无障碍测试人员、评审人",
@@ -6143,11 +6201,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 60,
-    "title": "并发测试管理系统",
+    "title": "并发故障验证平台",
     "level": 4,
     "problem": "普通接口测试无法覆盖超时重试、并发修改和部分失败导致的业务不一致。",
     "roles": "后端开发者、测试人员、实验维护人",
@@ -6251,11 +6310,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 61,
-    "title": "多租户权限管理系统",
+    "title": "多租户权限验证平台",
     "level": 4,
     "problem": "角色增多后对象级权限容易遗漏，页面隐藏按钮不能证明接口安全。",
     "roles": "权限管理员、应用开发者、安全测试人员",
@@ -6352,11 +6412,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 62,
-    "title": "文档脱敏管理系统",
+    "title": "文档脱敏工具",
     "level": 3,
     "problem": "日志和文档公开前需要隐藏敏感字段，规则漏检与过度遮盖都会影响使用。",
     "roles": "资料提交人、脱敏复核员、规则管理员",
@@ -6459,7 +6520,8 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 63,
@@ -6562,11 +6624,12 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 64,
-    "title": "软件依赖管理系统",
+    "title": "软件依赖与许可证检查工具",
     "level": 3,
     "stack": "python",
     "problem": "依赖清单来源不一致，许可证缺失或名称变体使人工检查难以复现。",
@@ -6668,11 +6731,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 65,
-    "title": "密钥检测管理系统",
+    "title": "提交密钥检测工具",
     "level": 3,
     "stack": "rust",
     "problem": "提交中的测试令牌和真实凭据外观相近，粗糙规则会漏检或产生大量误报。",
@@ -6768,11 +6832,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 66,
-    "title": "文件安全管理系统",
+    "title": "文件上传与安全预览系统",
     "level": 4,
     "problem": "上传扩展名、真实类型与预览权限不一致，文件可能绕过限制或被他人访问。",
     "roles": "上传者、预览者、文件管理员",
@@ -6872,11 +6937,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 67,
-    "title": "登录会话管理系统",
+    "title": "账号会话安全系统",
     "level": 3,
     "problem": "退出或改密后旧会话可能继续有效，用户难以确认有哪些设备保持登录。",
     "roles": "账号用户、应用管理员、安全测试人员",
@@ -6975,7 +7041,8 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 68,
@@ -7079,11 +7146,12 @@
     "refs": [
       "ruoyi-plus",
       "ruoyi-plus-response"
-    ]
+    ],
+    "project_kind": "management"
   },
   {
     "id": 69,
-    "title": "审计日志管理系统",
+    "title": "审计摘要与篡改验证工具",
     "level": 3,
     "stack": "rust",
     "problem": "普通审计表可被修改，单条哈希无法发现删除或重排事件。",
@@ -7181,11 +7249,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 70,
-    "title": "接口配额管理系统",
+    "title": "接口配额与限流网关",
     "level": 4,
     "problem": "单一IP限流容易误伤共享网络用户，身份与接口成本差异未被考虑。",
     "roles": "应用用户、接口维护人、运维人员",
@@ -7288,11 +7357,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "gateway"
   },
   {
     "id": 71,
-    "title": "应用发布管理系统",
+    "title": "容器应用发布与回滚平台",
     "level": 3,
     "problem": "手工部署缺少版本记录，更新失败后难确认上一可用配置并可靠恢复。",
     "roles": "开发者、发布审批人、维护人",
@@ -7392,11 +7462,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 72,
-    "title": "应用日志管理系统",
+    "title": "应用日志检索平台",
     "level": 3,
     "problem": "多服务日志时间与请求标识不统一，定位一次失败需要逐个文件查找。",
     "roles": "开发者、运维人员、问题审核人",
@@ -7498,11 +7569,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 73,
-    "title": "链路追踪管理系统",
+    "title": "接口链路分析系统",
     "level": 4,
     "problem": "接口总耗时变长时难以区分数据库、下游服务和自身处理时间。",
     "roles": "后端开发者、运维人员、性能测试人员",
@@ -7604,11 +7676,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 74,
-    "title": "服务监测管理系统",
+    "title": "服务探测与告警平台",
     "level": 3,
     "problem": "短时网络抖动产生重复告警，维护窗口和恢复通知又容易遗漏。",
     "roles": "服务维护人、值班人员、告警管理员",
@@ -7710,11 +7783,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 75,
-    "title": "定时任务管理系统",
+    "title": "定时任务调度平台",
     "level": 4,
     "problem": "服务重启和任务超时可能造成漏跑、重复执行或并发补偿。",
     "roles": "任务开发者、调度维护人、值班人员",
@@ -7813,11 +7887,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 76,
-    "title": "数据备份管理系统",
+    "title": "数据库备份恢复工具",
     "level": 3,
     "problem": "备份文件存在不代表可以恢复，缺少演练时难发现结构、数据或权限遗漏。",
     "roles": "数据库维护人、开发者、审计员",
@@ -7920,11 +7995,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 77,
-    "title": "配置变更管理系统",
+    "title": "配置灰度验证平台",
     "level": 3,
     "problem": "配置直接修改后难追踪生效范围，错误配置可能同时影响全部请求。",
     "roles": "开发者、配置审批人、维护人",
@@ -8023,11 +8099,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 78,
-    "title": "缓存一致性管理系统",
+    "title": "缓存一致性实验平台",
     "level": 4,
     "problem": "数据库与缓存更新顺序遇到并发和故障后，读取可能长时间看到旧值。",
     "roles": "后端开发者、性能测试人员、实验维护人",
@@ -8130,11 +8207,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 79,
-    "title": "文件续传管理系统",
+    "title": "文件断点续传服务",
     "level": 3,
     "problem": "大文件上传中断后整文件重传浪费带宽，分片重试和合并容易错位。",
     "roles": "上传用户、文件维护人、测试人员",
@@ -8237,11 +8315,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "service"
   },
   {
     "id": 80,
-    "title": "异步任务管理系统",
+    "title": "异步任务处理平台",
     "level": 4,
     "problem": "消息重复投递和消费者崩溃容易引起重复业务处理，死信重放缺乏审核。",
     "roles": "任务生产者、消费者开发者、值班人员",
@@ -8345,11 +8424,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 81,
-    "title": "本地文档管理系统",
+    "title": "本地文件搜索工具",
     "level": 3,
     "problem": "目录中文档持续变化，每次全量扫描耗时且删除文件后索引容易过期。",
     "roles": "本地文档使用者",
@@ -8448,11 +8528,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 82,
-    "title": "重复文件管理系统",
+    "title": "重复文件整理工具",
     "level": 3,
     "problem": "大量同名和副本文件难区分，自动删除可能误伤不同内容或无法撤销。",
     "roles": "本地文件使用者",
@@ -8548,11 +8629,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 83,
-    "title": "项目环境管理系统",
+    "title": "项目环境检查工具",
     "level": 2,
     "problem": "拉取项目后缺少依赖或端口冲突，开发者难以确认当前环境是否符合启动要求。",
     "roles": "项目开发者、课程助教、仓库维护人",
@@ -8645,11 +8727,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 84,
-    "title": "数据库结构管理系统",
+    "title": "数据库结构比较工具",
     "level": 3,
     "problem": "两个环境的表结构不一致，手工比较容易遗漏索引或把重命名误判为删除。",
     "roles": "后端开发者、数据库维护人",
@@ -8748,11 +8831,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 85,
-    "title": "接口调试管理系统",
+    "title": "API调试桌面工具",
     "level": 3,
     "problem": "接口调试集合共享时容易混入凭据，环境切换后也可能误发到错误服务。",
     "roles": "接口开发者、测试人员",
@@ -8852,11 +8936,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 86,
-    "title": "Markdown文档管理系统",
+    "title": "Markdown链接检查工具",
     "level": 2,
     "problem": "文档移动后相对链接失效，不同渲染规则下标题锚点和图片路径难以发现问题。",
     "roles": "文档作者、课程项目维护人",
@@ -8952,11 +9037,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 87,
-    "title": "图片批处理管理系统",
+    "title": "离线图片批处理工具",
     "level": 3,
     "problem": "批量缩放和格式转换易覆盖原图，中断后难确认哪些文件已完成。",
     "roles": "素材编辑者、本地文件使用者",
@@ -9049,11 +9135,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 88,
-    "title": "加密备份管理系统",
+    "title": "本地加密备份工具",
     "level": 4,
     "problem": "文件备份只验证复制成功，密码遗失、内容损坏和恢复路径冲突常未被测试。",
     "roles": "本地文件使用者、备份审核人",
@@ -9149,11 +9236,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 89,
-    "title": "代码提交管理系统",
+    "title": "Git提交辅助工具",
     "level": 2,
     "problem": "提交信息缺少范围与验证说明，变更摘要依靠记忆容易漏掉重要修改。",
     "roles": "开发者、代码评审人、项目维护人",
@@ -9249,11 +9337,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 90,
-    "title": "日志采集管理系统",
+    "title": "日志脱敏打包工具",
     "level": 3,
     "problem": "用户反馈问题时日志位置不同，压缩全部目录容易携带凭据或无关个人文件。",
     "roles": "软件用户、支持人员、规则维护人",
@@ -9346,11 +9435,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "tool"
   },
   {
     "id": 91,
-    "title": "物联网设备管理系统",
+    "title": "设备接入与离线告警平台",
     "level": 3,
     "problem": "设备心跳存在延迟、重复和重连，单次超时判断容易产生离线误报。",
     "roles": "设备维护人、平台管理员、模拟器使用者",
@@ -9452,11 +9542,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 92,
-    "title": "单车停放管理系统",
+    "title": "单车停放分析系统",
     "level": 3,
     "problem": "区域边界与定位误差叠加时，简单点位判断可能把边界附近车辆误判为违停。",
     "roles": "校园出行管理者、区域维护人、分析员",
@@ -9553,11 +9644,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 93,
-    "title": "冷链温度管理系统",
+    "title": "冷链温度监测平台",
     "level": 3,
     "problem": "短暂尖峰与持续失温影响不同，断网补报会改变异常的时间判断。",
     "roles": "运输维护人、仓储人员、数据复核员",
@@ -9660,11 +9752,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 94,
-    "title": "灌溉用水管理系统",
+    "title": "灌溉用水仿真平台",
     "level": 3,
     "problem": "固定时刻浇灌忽略土壤水分与降雨，规则改变后缺少可重复比较。",
     "roles": "园区维护人、规则维护人、实验评测人",
@@ -9763,11 +9856,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "platform"
   },
   {
     "id": 95,
-    "title": "教室环境管理系统",
+    "title": "教室环境监测系统",
     "level": 3,
     "problem": "环境读数短时波动且设备可能离线，直接阈值提示容易反复出现矛盾建议。",
     "roles": "教室管理者、设备维护人、数据分析员",
@@ -9866,11 +9960,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 96,
-    "title": "无障碍出行管理系统",
+    "title": "校园无障碍路径规划系统",
     "level": 3,
     "problem": "最短路径可能包含台阶或临时封路，不同通行需求需要可解释的路线约束。",
     "roles": "校园出行者、道路维护人、地图审核人",
@@ -9971,11 +10066,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 97,
-    "title": "应急物资管理系统",
+    "title": "应急物资调拨仿真系统",
     "level": 3,
     "problem": "多点需求同时出现时，调拨需兼顾库存、优先级和运输时间，难以凭直觉比较方案。",
     "roles": "仓储人员、需求登记人、推演人员",
@@ -10079,11 +10175,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 98,
-    "title": "垃圾收运管理系统",
+    "title": "垃圾收运路线仿真系统",
     "level": 3,
     "problem": "固定路线可能空跑或超载，车辆容量与点位时间窗使简单最短路不够用。",
     "roles": "调度员、车辆模拟员、评测人员",
@@ -10187,11 +10284,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 99,
-    "title": "展馆导览管理系统",
+    "title": "展馆导览与路线规划系统",
     "level": 3,
     "problem": "展品分布与参观时长各异，简单最短路线不能满足兴趣和限时需求。",
     "roles": "参观者、展陈维护人、导览管理员",
@@ -10294,11 +10392,12 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   },
   {
     "id": 100,
-    "title": "设备仿真管理系统",
+    "title": "设备状态回放与仿真系统",
     "level": 4,
     "problem": "实时看板难还原设备故障前后的事件顺序，乱序事件还可能导致错误状态展示。",
     "roles": "设备维护人、场景编写者、实验评测人",
@@ -10398,6 +10497,7 @@
       }
     ],
     "framework": "",
-    "auxiliary_stack": ""
+    "auxiliary_stack": "",
+    "project_kind": "system"
   }
 ]
