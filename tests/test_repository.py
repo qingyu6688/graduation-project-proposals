@@ -298,6 +298,31 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn(41, groups["analysis"])
         self.assertEqual(len(groups["management"]), 36)
 
+    def test_homepage_comparison_metadata_matches_reports(self) -> None:
+        outputs = expected_outputs(ROOT)
+        catalog = render_grouped_catalog(
+            self.topics, self.config, lambda selected: topic_table(selected, self.config))
+        rows = {int(match[0]): match[1] for match in re.findall(
+            r"^\| (\d{3}) \| (.+)$", catalog, re.MULTILINE)}
+        for topic in self.topics:
+            with self.subTest(topic=topic.id):
+                cells = [cell.strip() for cell in rows[topic.id].strip("|").split("|")]
+                self.assertEqual(len(cells), 7)
+                self.assertTrue(all(cells))
+                report = outputs[report_path(topic, self.config)]
+                self.assertIn(f"| 推荐前端或界面 | {cells[1]} |", report)
+                self.assertIn(f"| 推荐后端或桌面实现 | {cells[2]} |", report)
+                self.assertIn(f"| 预计难度 | {cells[3]} |", report)
+                self.assertIn(f"| 核心实现估算 | {cells[4]}，另留", report)
+
+    def test_homepage_comparison_uses_selected_ruoyi_react_frontend(self) -> None:
+        topic = replace(self.topics[0], frontend="ruoyi_react")
+        table = topic_table([topic], self.config)
+        self.assertIn("React + TypeScript + Ant Design + Umi Max", table)
+        self.assertNotIn("Element Plus", table)
+        self.assertIn("若依 Plus / RuoYi-Vue-Plus", table)
+        self.assertIn("| 基础 | 6—8周 |", table)
+
     def test_direction_table_links_resolve_to_report_and_function_sheet(self) -> None:
         topic = self.topics[0]
         folder = report_path(topic, self.config).parent

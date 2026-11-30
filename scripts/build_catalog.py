@@ -386,14 +386,16 @@ def render_report(topic: Topic, config: dict, source_file: dict) -> str:
 
 
 def topic_table(topics: list[Topic], config: dict, relative_to: Path = Path()) -> str:
-    rows = ["| 编号 | 选题 | 推荐技术 | 开题报告 | 完整功能清单 |",
-            "| --- | --- | --- | --- | --- |"]
+    rows = ["| 编号 | 选题 | 前端 / 界面 | 后端 / 核心实现 | 难度 | 预计开发周期 | 开题报告 | 完整功能清单 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for topic in topics:
         # 方向目录与功能清单不在同一目录分支，需要按当前文档位置计算相对路径。
         report = Path(os.path.relpath(report_path(topic, config), relative_to)).as_posix()
         functions = Path(os.path.relpath(function_path(topic, config), relative_to)).as_posix()
-        technology = stack_for(topic, config)["short"]
-        rows.append(f"| {topic.id:03d} | {topic.title} | {technology} | "
+        frontend = frontend_for(topic, config)["label"]
+        backend = stack_for(topic, config)["label"]
+        rows.append(f"| {topic.id:03d} | {topic.title} | {frontend} | {backend} | "
+                    f"{LEVELS[topic.level]} | {CORE_WEEKS[topic.level]} | "
                     f"[开题报告]({report}) | [完整功能清单]({functions}) |")
     return "\n".join(rows)
 
@@ -404,7 +406,8 @@ def render_readme_intro(topics: list[Topic], config: dict) -> str:
              "100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。", "",
              f"版本 **{config['version']}** · 更新 **{config['updated_at']}** · [使用许可](LICENSE.md) · [最新版下载]({config['repository_url']}/releases/latest)", "",
              "[选题指南](docs/选题指南.md) · [技术栈选择](docs/技术栈选择指南.md) · [全部功能总览](docs/功能模块总览.md) · [报告修改说明](docs/学术使用与报告修改说明.md)", "",
-             f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。表内为推荐技术，候选组合、难度与周期详见报告。", "",
+             f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。", "",
+             "表格列出推荐的前端、后端、难度与预计开发周期，候选组合见对应报告。周期为单人完成核心功能的估算，另留测试、论文和答辩时间，完整14周计划见报告。桌面选题按界面与本地核心技术展示。", "",
              "> 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。", ""]
     return "\n".join(lines)
 
