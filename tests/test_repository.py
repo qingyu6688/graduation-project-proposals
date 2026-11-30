@@ -11,8 +11,9 @@ from pathlib import Path
 
 from scripts.build_catalog import (
     ROOT, expected_outputs, function_path, load_catalog, parse_tables,
-    render_interface, report_path, validate_catalog,
+    render_interface, report_path, topic_table, validate_catalog,
 )
+from scripts.homepage import render_grouped_catalog, topics_for_homepage_group
 from scripts.content_options import functional_modules_for, support_modules
 from scripts.check_repository import (
     check_function_traceability, check_generation, check_target, heading_anchors, visible_markdown,
@@ -276,6 +277,68 @@ class CatalogTests(unittest.TestCase):
         path = function_path(self.topics[0], self.config)
         outputs[path] = outputs[path].replace("001-M01-F01", "丢失编号", 1)
         self.assertTrue(check_function_traceability(outputs))
+
+    def test_homepage_has_one_row_and_two_direct_links_per_topic(self) -> None:
+        catalog = render_grouped_catalog(
+            self.topics, self.config, lambda selected: topic_table(selected, self.config))
+        rows = re.findall(r"^\| (\d{3}) \| (.+)$", catalog, re.MULTILINE)
+        self.assertEqual(len(rows), 100)
+        self.assertEqual({int(identifier) for identifier, _ in rows}, set(range(1, 101)))
+        by_id = {int(identifier): row for identifier, row in rows}
+        for topic in self.topics:
+            self.assertIn(f"[开题报告]({report_path(topic, self.config).as_posix()})", by_id[topic.id])
+            self.assertIn(f"[完整功能清单]({function_path(topic, self.config).as_posix()})", by_id[topic.id])
+
+    def test_homepage_separates_analysis_application_and_simulation(self) -> None:
+        groups = {group["key"]: {topic.id for topic in topics_for_homepage_group(self.topics, group)}
+                  for group in self.config["homepage_groups"]}
+        self.assertIn(34, groups["analysis"])
+        self.assertIn(41, groups["application"])
+        self.assertIn(97, groups["simulation"])
+        self.assertNotIn(41, groups["analysis"])
+        self.assertEqual(len(groups["management"]), 36)
+
+    def test_direction_table_links_resolve_to_report_and_function_sheet(self) -> None:
+        topic = self.topics[0]
+        folder = report_path(topic, self.config).parent
+        table = topic_table([topic], self.config, relative_to=folder)
+        links = re.findall(r"\]\(([^)]+)\)", table)
+        targets = {(ROOT / folder / link).resolve() for link in links}
+        self.assertEqual(targets, {(ROOT / report_path(topic, self.config)).resolve(),
+                                   (ROOT / function_path(topic, self.config)).resolve()})
+
+    def test_homepage_rejects_missing_topic(self) -> None:
+        changed = copy.deepcopy(self.config)
+        analysis = next(group for group in changed["homepage_groups"] if group["key"] == "analysis")
+        analysis["topic_ids"].remove(34)
+        with self.assertRaisesRegex(ValueError, "遗漏"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_homepage_rejects_overlapping_groups(self) -> None:
+        changed = copy.deepcopy(self.config)
+        analysis = next(group for group in changed["homepage_groups"] if group["key"] == "analysis")
+        analysis["topic_ids"].append(41)
+        with self.assertRaisesRegex(ValueError, "重复归类"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_homepage_rejects_unknown_topic(self) -> None:
+        changed = copy.deepcopy(self.config)
+        analysis = next(group for group in changed["homepage_groups"] if group["key"] == "analysis")
+        analysis["topic_ids"].append(101)
+        with self.assertRaisesRegex(ValueError, "未知选题编号"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_homepage_rejects_ambiguous_selector(self) -> None:
+        changed = copy.deepcopy(self.config)
+        changed["homepage_groups"][0]["topic_ids"] = [1]
+        with self.assertRaisesRegex(ValueError, "一种归类规则"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_homepage_rejects_duplicate_navigation_labels(self) -> None:
+        changed = copy.deepcopy(self.config)
+        changed["homepage_groups"][1]["label"] = changed["homepage_groups"][0]["label"]
+        with self.assertRaisesRegex(ValueError, "类型名称存在重复"):
+            validate_catalog(changed, self.sources, self.topics)
 
 
 class LinkTests(unittest.TestCase):

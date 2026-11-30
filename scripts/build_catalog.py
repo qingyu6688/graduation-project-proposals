@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from dataclasses import dataclass, field
+from functools import partial
 from pathlib import Path
 from typing import Iterable
 
@@ -16,8 +18,12 @@ if str(ROOT) not in sys.path:
 from scripts.content_options import (
     frontend_for, frontend_sources, functional_modules_for, render_function_overview,
     render_full_function_sheet, render_function_scope, render_technology_guide,
-    render_technology_options, scope_statistics, stack_keys_for,
+    render_technology_options, scope_statistics,
     validate_complete_scope, validate_functional_modules, validate_options,
+)
+from scripts.homepage import (
+    render_direction_index, render_grouped_catalog, render_type_navigation,
+    validate_homepage_groups,
 )
 
 LEVELS = {2: "基础", 3: "进阶", 4: "挑战"}
@@ -100,6 +106,7 @@ def validate_catalog(config: dict, source_file: dict, topics: list[Topic]) -> No
         raise ValueError("本版目录应为10类、100题。")
     for topic in topics:
         validate_topic(topic, config, source_file["sources"])
+    validate_homepage_groups(topics, config)
     if not set(config["recommended"]).issubset({topic.id for topic in topics}):
         raise ValueError("推荐清单引用了不存在的选题。")
 
@@ -379,51 +386,58 @@ def render_report(topic: Topic, config: dict, source_file: dict) -> str:
 
 
 def topic_table(topics: list[Topic], config: dict, relative_to: Path = Path()) -> str:
-    rows = ["| 编号 | 选题与开题报告 | 后端或桌面可选（首项推荐） | 难度 | 核心实现估算 |",
+    rows = ["| 编号 | 选题 | 推荐技术 | 开题报告 | 完整功能清单 |",
             "| --- | --- | --- | --- | --- |"]
     for topic in topics:
-        path = report_path(topic, config).relative_to(relative_to).as_posix()
-        choices = " / ".join(config["stacks"][key]["short"] for key in stack_keys_for(topic, config))
-        rows.append(f"| {topic.id:03d} | [{topic.title}]({path}) | "
-                    f"{choices} | {LEVELS[topic.level]} | "
-                    f"{CORE_WEEKS[topic.level]} |")
+        # 方向目录与功能清单不在同一目录分支，需要按当前文档位置计算相对路径。
+        report = Path(os.path.relpath(report_path(topic, config), relative_to)).as_posix()
+        functions = Path(os.path.relpath(function_path(topic, config), relative_to)).as_posix()
+        technology = stack_for(topic, config)["short"]
+        rows.append(f"| {topic.id:03d} | {topic.title} | {technology} | "
+                    f"[开题报告]({report}) | [完整功能清单]({functions}) |")
     return "\n".join(rows)
 
 
-def render_readme(topics: list[Topic], config: dict) -> str:
+def render_readme_intro(topics: list[Topic], config: dict) -> str:
     stats = scope_statistics(topics, config)
     lines = ["# 软件工程毕设：100个选题与开题报告", "",
-             f"面向软件工程本科的选题与方案合集。收录{len(config['ruoyi_general_ids'])}个业务管理系统和{len(topics)-len(config['ruoyi_general_ids'])}个应用、分析、平台、工具、助手等专项选题，分为10个方向，每题附独立开题报告与完整功能清单。", "",
-             f"版本 **{config['version']}** · 内容核查日期 **{config['updated_at']}** · 文档采用 **CC BY 4.0** · [GitHub仓库]({config['repository_url']}) · [版本下载]({config['repository_url']}/releases)", "",
-             "> 仓库交付的是选题方案与开题报告草案。各系统源码、用户调研和实验结果需选题者自行完成；提交学校前按本校模板、导师意见及实际研究修改。", "",
-             "## 先从哪里看", "",
-             "1. 阅读[选题指南](docs/选题指南.md)，按基础、时间和数据条件缩小范围。",
-             "2. 从下面的推荐表或完整分类目录打开报告。",
-             "3. 查看[具体功能模块](docs/功能模块总览.md)与[技术栈选择指南](docs/技术栈选择指南.md)，再按[修改说明](docs/学术使用与报告修改说明.md)完善个人报告。", "",
-             "专项Web课题可选择 **Vue 3 + TypeScript + Vite** 或 **React + TypeScript + Vite**。Vue组件库可选 **Element Plus / Ant Design Vue / Naive UI**，React可选 **Ant Design**；通用管理类采用下述若依配套方案。", "",
-             "通用业务管理类统一采用 **若依 Plus（RuoYi-Vue-Plus）**；配套Vue前端使用Vite，配套React前端使用Umi Max。算法、测试、桌面与仿真类保留专项路线，具体范围和二次开发方式见[若依Plus开发约定](docs/若依Plus开发约定.md)。", "",
-             f"每题列出 **{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点**，区分必做与可选扩展，附独立的完整功能清单，写明页面、参与角色、输入输出和验收条件。范围以各题说明为准。", "",
-             "## 优先考虑的10题", "",
-             "这份推荐综合了单人可完成性、可复现性和答辩展示空间，是编辑判断，不是学校评分或就业保证。", "",
-             topic_table([topic for topic in topics if topic.id in config['recommended']], config), "",
-             "难度：基础侧重完整业务闭环；进阶增加状态、并发或评测设计；挑战需要较扎实的系统或算法基础。周期只估计核心实现，完整计划均另留测试、论文和答辩时间。", "",
-             "## 100题完整目录", ""]
-    for category in config["categories"]:
-        chosen = [topic for topic in topics if category_for(topic, config) == category]
-        folder = f"开题报告/{category['id']}-{category['name']}/目录.md"
-        lines.extend((f"### {category['id']} · {category['name']}", "",
-                      f"[查看本类10题]({folder})", "", topic_table(chosen, config), ""))
-    lines.extend(("## 维护与上传", "",
-                  "直接在GitHub或本地Markdown阅读器打开文档即可。重新生成和检查只需Python 3.10及以上，无第三方包；以下命令在仓库根目录执行：", "",
-                  "```powershell", "python scripts/build_catalog.py", "python -m unittest discover -s tests -v",
-                  "python scripts/check_repository.py", "```", "",
-                  "修改选题时编辑`catalog/topics.json`，不要直接修改会被重建覆盖的报告。发布前可运行`python scripts/package_repository.py`生成不含Git记录和缓存的ZIP。", "",
-                  "- [GitHub上传与仓库介绍设置](docs/部署说明文档.md)",
-                  "- [参考资料与核查记录](docs/参考资料与核查记录.md)",
-                  "- [测试用例与测试报告](docs/测试用例与测试报告.md)",
-                  "- [贡献指南](docs/贡献指南.md) · [更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)", "",
-                  "文档维护备注：maorongkang@gmail.com。", ""))
+             "100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。", "",
+             f"版本 **{config['version']}** · 更新 **{config['updated_at']}** · [使用许可](LICENSE.md) · [最新版下载]({config['repository_url']}/releases/latest)", "",
+             "[选题指南](docs/选题指南.md) · [技术栈选择](docs/技术栈选择指南.md) · [全部功能总览](docs/功能模块总览.md) · [报告修改说明](docs/学术使用与报告修改说明.md)", "",
+             f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。表内为推荐技术，候选组合、难度与周期详见报告。", "",
+             "> 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。", ""]
     return "\n".join(lines)
+
+
+def render_readme_extras(topics: list[Topic], config: dict) -> str:
+    selected = [topic for topic in topics if topic.id in config["recommended"]]
+    lines = ["## 更多浏览方式", "", "<details>", "<summary>优先考虑的10题</summary>", "",
+             "结合单人可完成性、可复现性和答辩展示空间选择，具体范围仍需导师确认。", "",
+             topic_table(selected, config), "", "</details>", "",
+             "<details>", "<summary>按原有10个业务方向浏览</summary>", "",
+             render_direction_index(topics, config), "", "</details>", "",
+             "<details>", "<summary>技术路线与资料范围</summary>", "",
+             "通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](docs/若依Plus开发约定.md)。", "",
+             "基础、进阶、挑战的核心实现估算分别为6—8周、8—10周、10—12周，另留测试、论文和答辩时间。报告保留14周完整计划、参考资料与已知边界。", "",
+             "</details>", "", "## 维护与上传", "",
+             "直接在GitHub或本地Markdown阅读器打开文档即可。重新生成和检查只需Python 3.10及以上，无第三方包；以下命令在仓库根目录执行：", "",
+             "```powershell", "python scripts/build_catalog.py", "python -m unittest discover -s tests -v",
+             "python scripts/check_repository.py", "```", "",
+             "修改选题时编辑`catalog/topics.json`，首页分组维护`catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python scripts/package_repository.py`生成不含Git记录和缓存的ZIP。", "",
+             "- [GitHub上传与仓库介绍设置](docs/部署说明文档.md)",
+             "- [参考资料与核查记录](docs/参考资料与核查记录.md)",
+             "- [测试用例与测试报告](docs/测试用例与测试报告.md)",
+             "- [贡献指南](docs/贡献指南.md) · [更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)", "",
+             "文档维护备注：maorongkang@gmail.com。", ""]
+    return "\n".join(lines)
+
+
+def render_readme(topics: list[Topic], config: dict) -> str:
+    return "\n".join((
+        render_readme_intro(topics, config), render_type_navigation(topics, config),
+        render_grouped_catalog(topics, config, partial(topic_table, config=config)),
+        render_readme_extras(topics, config),
+    ))
 
 
 def render_source_index(source_file: dict) -> str:
