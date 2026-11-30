@@ -10,10 +10,13 @@ from dataclasses import replace
 from pathlib import Path
 
 from scripts.build_catalog import (
-    ROOT, expected_outputs, function_path, load_catalog, parse_tables,
+    LEVELS, ROOT, expected_outputs, function_path, load_catalog, parse_tables,
     render_interface, report_path, topic_table, validate_catalog,
 )
-from scripts.homepage import render_grouped_catalog, topics_for_homepage_group
+from scripts.homepage import (
+    SEARCH_INDEX_PATH, build_index_groups, render_grouped_catalog, render_quick_index,
+    topics_for_homepage_group,
+)
 from scripts.content_options import functional_modules_for, support_modules
 from scripts.check_repository import (
     check_function_traceability, check_generation, check_target, heading_anchors, visible_markdown,
@@ -35,7 +38,7 @@ class CatalogTests(unittest.TestCase):
         reports = [path for path in outputs if path.parts[0] == "开题报告"
                    and path.name != "目录.md"]
         self.assertEqual(len(reports), 100)
-        self.assertEqual(len(outputs), 214)
+        self.assertEqual(len(outputs), 215)
         self.assertEqual(len([path for path in outputs if path.parts[0] == "功能清单"]), 100)
 
     def test_missing_id_is_rejected(self) -> None:
@@ -322,6 +325,65 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn("Element Plus", table)
         self.assertIn("若依 Plus / RuoYi-Vue-Plus", table)
         self.assertIn("| 基础 | 6—8周 |", table)
+
+    def test_quick_index_classifies_recommended_technologies(self) -> None:
+        groups = {group["key"]: group for group in build_index_groups(self.topics, self.config, LEVELS)}
+        expected = {"java": 40, "python": 39, "nodejs": 4, "go": 8, "rust": 9,
+                    "vue": 61, "react": 35, "pyside6": 4}
+        for key, count in expected.items():
+            self.assertEqual(len(groups[key]["topics"]), count)
+        self.assertIn(self.topics[0], groups["java"]["topics"])
+        self.assertNotIn(self.topics[0], groups["python"]["topics"])
+        for topic in groups["pyside6"]["topics"]:
+            self.assertIn(topic, groups["python"]["topics"])
+
+    def test_quick_index_follows_recommended_frontend_changes(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], frontend="ruoyi_react")
+        groups = {group["key"]: group for group in build_index_groups(changed, self.config, LEVELS)}
+        self.assertIn(changed[0], groups["react"]["topics"])
+        self.assertNotIn(changed[0], groups["vue"]["topics"])
+        self.assertEqual(len(groups["react"]["topics"]), 36)
+        self.assertEqual(len(groups["vue"]["topics"]), 60)
+        self.assertEqual(len(groups["java"]["topics"]), 40)
+
+    def test_quick_index_technology_dimensions_cover_all_topics(self) -> None:
+        groups = build_index_groups(self.topics, self.config, LEVELS)
+        for dimension in ("后端 / 核心技术", "前端 / 界面"):
+            identifiers = [topic.id for group in groups if group["dimension"] == dimension
+                           for topic in group["topics"]]
+            self.assertEqual(len(identifiers), 100)
+            self.assertEqual(set(identifiers), set(range(1, 101)))
+
+    def test_quick_index_difficulties_partition_all_topics(self) -> None:
+        groups = [group for group in build_index_groups(self.topics, self.config, LEVELS)
+                  if group["dimension"] == "难度"]
+        self.assertEqual([(group["label"], len(group["topics"])) for group in groups],
+                         [("基础", 18), ("进阶", 68), ("挑战", 14)])
+        identifiers = [topic.id for group in groups for topic in group["topics"]]
+        self.assertEqual(len(identifiers), 100)
+        self.assertEqual(set(identifiers), set(range(1, 101)))
+        for group in groups:
+            self.assertTrue(all(LEVELS[topic.level] == group["label"] for topic in group["topics"]))
+
+    def test_quick_index_document_and_navigation_match_groups(self) -> None:
+        groups = build_index_groups(self.topics, self.config, LEVELS)
+        outputs = expected_outputs(ROOT)
+        document = outputs[Path(SEARCH_INDEX_PATH)]
+        navigation = render_quick_index(groups)
+        anchors = heading_anchors(document)
+        for group in groups:
+            with self.subTest(group=group["key"]):
+                target = f"{SEARCH_INDEX_PATH}#{group['key']}"
+                self.assertIn(f"[{group['label']}（{len(group['topics'])}）]({target})", navigation)
+                self.assertIn(group["key"], anchors)
+                section = document.split(f"## {group['label']}\n", 1)[1].split("\n## ", 1)[0]
+                rows = re.findall(r"^\| (\d{3}) \| (.+)$", section, re.MULTILINE)
+                self.assertEqual([int(identifier) for identifier, _ in rows],
+                                 [topic.id for topic in group["topics"]])
+                for topic, (_, row) in zip(group["topics"], rows):
+                    self.assertIn(f"[开题报告](../{report_path(topic, self.config).as_posix()})", row)
+                    self.assertIn(f"[完整功能清单](../{function_path(topic, self.config).as_posix()})", row)
 
     def test_direction_table_links_resolve_to_report_and_function_sheet(self) -> None:
         topic = self.topics[0]

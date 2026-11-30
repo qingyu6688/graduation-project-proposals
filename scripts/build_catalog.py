@@ -22,7 +22,8 @@ from scripts.content_options import (
     validate_complete_scope, validate_functional_modules, validate_options,
 )
 from scripts.homepage import (
-    render_direction_index, render_grouped_catalog, render_type_navigation,
+    SEARCH_INDEX_PATH, build_index_groups, render_direction_index, render_grouped_catalog,
+    render_quick_index, render_search_index, render_type_navigation,
     validate_homepage_groups,
 )
 
@@ -437,7 +438,9 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
 
 def render_readme(topics: list[Topic], config: dict) -> str:
     return "\n".join((
-        render_readme_intro(topics, config), render_type_navigation(topics, config),
+        render_readme_intro(topics, config),
+        render_quick_index(build_index_groups(topics, config, LEVELS)),
+        render_type_navigation(topics, config),
         render_grouped_catalog(topics, config, partial(topic_table, config=config)),
         render_readme_extras(topics, config),
     ))
@@ -463,6 +466,9 @@ def expected_outputs(root: Path = ROOT) -> dict[Path, str]:
     outputs = {Path("README.md"): render_readme(topics, config),
                Path("docs/参考资料与核查记录.md"): render_source_index(source_file),
                Path("docs/技术栈选择指南.md"): render_technology_guide(config, source_file)}
+    outputs[Path(SEARCH_INDEX_PATH)] = render_search_index(
+        build_index_groups(topics, config, LEVELS),
+        partial(topic_table, config=config, relative_to=Path("docs")))
     function_rows = [(f"{topic.id:03d} {topic.title}", "../" + report_path(topic, config).as_posix(),
                       "../" + function_path(topic, config).as_posix(),
                       functional_modules_for(topic, config)) for topic in topics]

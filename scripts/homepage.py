@@ -5,8 +5,68 @@ from __future__ import annotations
 from collections import Counter
 from typing import TYPE_CHECKING, Callable
 
+from scripts.content_options import frontend_for, stack_key_for
+
 if TYPE_CHECKING:
     from scripts.build_catalog import Topic
+
+
+BACKEND_INDEXES = (
+    ("java", "Java", {"java", "ruoyi_plus"}),
+    ("python", "Python", {"python", "django", "python_desktop", "iot"}),
+    ("nodejs", "Node.js", {"node"}),
+    ("go", "Go", {"go"}),
+    ("c", "C#", {"dotnet"}),
+    ("rust", "Rust", {"rust"}),
+)
+FRONTEND_INDEXES = (
+    ("vue", "Vue", "vue"),
+    ("react", "React", "react"),
+    ("pyside6", "PySide6", "qt"),
+)
+SEARCH_INDEX_PATH = "docs/技术栈与难度索引.md"
+
+
+def build_index_groups(topics: list[Topic], config: dict, levels: dict[int, str]) -> list[dict]:
+    groups = []
+    for key, label, stacks in BACKEND_INDEXES:
+        selected = [topic for topic in topics if stack_key_for(topic, config) in stacks]
+        if selected:
+            groups.append({"key": key, "label": label, "dimension": "后端 / 核心技术", "topics": selected})
+    for key, label, framework in FRONTEND_INDEXES:
+        selected = [topic for topic in topics if frontend_for(topic, config)["framework"] == framework]
+        if selected:
+            groups.append({"key": key, "label": label, "dimension": "前端 / 界面", "topics": selected})
+    for level, label in levels.items():
+        selected = [topic for topic in topics if topic.level == level]
+        if selected:
+            groups.append({"key": label, "label": label, "dimension": "难度", "topics": selected})
+    return groups
+
+
+def render_quick_index(groups: list[dict]) -> str:
+    lines = ["## 按技术栈和难度快速查找", "",
+             "按每题当前推荐方案统计；同一选题可出现在后端、前端和难度索引中。点击入口直接查看匹配选题及两份资料链接，候选和辅助技术见报告。", "",
+             "| 查找方式 | 快速入口（题数） |", "| --- | --- |"]
+    for dimension in dict.fromkeys(group["dimension"] for group in groups):
+        links = [f"[{group['label']}（{len(group['topics'])}）]({SEARCH_INDEX_PATH}#{group['key']})"
+                 for group in groups if group["dimension"] == dimension]
+        lines.append(f"| {dimension} | {' · '.join(links)} |")
+    return "\n".join(lines) + "\n"
+
+
+def render_search_index(groups: list[dict], render_table: Callable[[list[Topic]], str]) -> str:
+    navigation = " · ".join(f"[{group['label']}（{len(group['topics'])}）](#{group['key']})" for group in groups)
+    lines = ["# 技术栈与难度索引", "", "[返回仓库首页](../README.md)", "",
+             "按每题当前推荐技术与难度查找。一个选题可同时出现在后端、前端和难度索引中，数量分别统计；候选和辅助技术见对应报告。", "",
+             "Java包含若依Plus；Python包含对应的Web、桌面和仿真路线。Vue和React按当前推荐界面归类，PySide6为Python原生桌面界面。", "",
+             "预计开发周期为单人核心功能估算，另留测试、论文与答辩时间，完整14周计划见报告。", "", navigation, ""]
+    for group in groups:
+        lines.extend((f"## {group['label']}", "",
+                      f"{group['dimension']} · 共{len(group['topics'])}题。", "",
+                      render_table(group["topics"]), ""))
+    lines.extend(("[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
+    return "\n".join(lines)
 
 
 def topics_for_homepage_group(topics: list[Topic], group: dict) -> list[Topic]:
