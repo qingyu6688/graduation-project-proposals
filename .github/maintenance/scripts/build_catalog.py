@@ -450,15 +450,20 @@ def render_readme_resources() -> str:
     return "\n".join(lines)
 
 
-def render_readme(topics: list[Topic], config: dict) -> str:
+def render_readme_filters(topics: list[Topic], config: dict) -> str:
     index_groups = build_index_groups(topics, config, LEVELS)
     combinations = build_combination_groups(index_groups)
     return "\n".join((
-        render_readme_intro(topics, config),
+        "<details>\n<summary>按技术栈、难度或组合条件查找</summary>\n",
         render_quick_index(index_groups),
         render_combination_navigation(build_typed_combination_groups(topics, config, combinations), LEVELS),
-        "<details>\n<summary>不限选题类型，按技术栈和难度查找</summary>\n",
         render_combination_navigation(combinations, LEVELS), "</details>\n",
+    ))
+
+
+def render_readme(topics: list[Topic], config: dict) -> str:
+    return "\n".join((
+        render_readme_intro(topics, config), render_readme_filters(topics, config),
         render_type_navigation(topics, config),
         render_grouped_catalog(topics, config, partial(topic_table, config=config)),
         render_readme_extras(topics, config), render_readme_resources(),

@@ -2,7 +2,7 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.3.8** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.3.9** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
 [选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)
 
@@ -11,6 +11,9 @@
 表格列出推荐的前端、后端、难度与预计开发周期，候选组合见对应报告。周期为单人完成核心功能的估算，另留测试、论文和答辩时间，完整14周计划见报告。桌面选题按界面与本地核心技术展示。
 
 > 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。
+
+<details>
+<summary>按技术栈、难度或组合条件查找</summary>
 
 ## 按技术栈和难度快速查找
 
@@ -51,9 +54,6 @@
 | 仿真系统 | Go | Vue | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#仿真系统govue挑战) |
 | 网关 | Go | Vue | 0题 | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#网关govue挑战) |
 | 服务 | Go | React | 0题 | [1题](.github/resources/docs/技术栈与难度组合索引.md#服务goreact进阶) | 0题 |
-
-<details>
-<summary>不限选题类型，按技术栈和难度查找</summary>
 
 ## 按技术栈和难度组合查找
 
