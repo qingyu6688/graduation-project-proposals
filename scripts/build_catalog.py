@@ -23,6 +23,7 @@ from scripts.content_options import (
 )
 from scripts.homepage import (
     COMBINATION_INDEX_PATH, SEARCH_INDEX_PATH, build_combination_groups, build_index_groups,
+    build_typed_combination_groups,
     render_combination_index, render_combination_navigation, render_direction_index, render_grouped_catalog,
     render_quick_index, render_search_index, render_type_navigation,
     validate_homepage_groups,
@@ -439,10 +440,13 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
 
 def render_readme(topics: list[Topic], config: dict) -> str:
     index_groups = build_index_groups(topics, config, LEVELS)
+    combinations = build_combination_groups(index_groups)
     return "\n".join((
         render_readme_intro(topics, config),
         render_quick_index(index_groups),
-        render_combination_navigation(build_combination_groups(index_groups), LEVELS),
+        render_combination_navigation(build_typed_combination_groups(topics, config, combinations), LEVELS),
+        "<details>\n<summary>不限选题类型，按技术栈和难度查找</summary>\n",
+        render_combination_navigation(combinations, LEVELS), "</details>\n",
         render_type_navigation(topics, config),
         render_grouped_catalog(topics, config, partial(topic_table, config=config)),
         render_readme_extras(topics, config),
@@ -466,6 +470,7 @@ def render_source_index(source_file: dict) -> str:
 
 def expected_outputs(root: Path = ROOT) -> dict[Path, str]:
     config, source_file, topics = load_catalog(root)
+    combinations = build_combination_groups(build_index_groups(topics, config, LEVELS))
     outputs = {Path("README.md"): render_readme(topics, config),
                Path("docs/参考资料与核查记录.md"): render_source_index(source_file),
                Path("docs/技术栈选择指南.md"): render_technology_guide(config, source_file)}
@@ -473,8 +478,8 @@ def expected_outputs(root: Path = ROOT) -> dict[Path, str]:
         build_index_groups(topics, config, LEVELS),
         partial(topic_table, config=config, relative_to=Path("docs")))
     outputs[Path(COMBINATION_INDEX_PATH)] = render_combination_index(
-        build_combination_groups(build_index_groups(topics, config, LEVELS)), LEVELS,
-        partial(topic_table, config=config, relative_to=Path("docs")))
+        combinations, LEVELS, partial(topic_table, config=config, relative_to=Path("docs")),
+        typed_groups=build_typed_combination_groups(topics, config, combinations))
     function_rows = [(f"{topic.id:03d} {topic.title}", "../" + report_path(topic, config).as_posix(),
                       "../" + function_path(topic, config).as_posix(),
                       functional_modules_for(topic, config)) for topic in topics]

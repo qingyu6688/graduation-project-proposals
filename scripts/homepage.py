@@ -99,36 +99,62 @@ def build_combination_groups(index_groups: list[dict]) -> list[dict]:
     return groups
 
 
+def build_typed_combination_groups(topics: list[Topic], config: dict, combinations: list[dict]) -> list[dict]:
+    groups = []
+    for kind in config["homepage_groups"]:
+        identifiers = {topic.id for topic in topics_for_homepage_group(topics, kind)}
+        for combination in combinations:
+            selected = [topic for topic in combination["topics"] if topic.id in identifiers]
+            if selected:
+                groups.append({
+                    **combination, "key": kind["label"] + combination["key"],
+                    "label": f"{kind['label']}＋{combination['label']}",
+                    "topic_type": kind["label"], "dimension": "四个条件同时匹配", "topics": selected,
+                })
+    return groups
+
+
 def render_combination_navigation(
     groups: list[dict], levels: dict[int, str], target: str = COMBINATION_INDEX_PATH,
 ) -> str:
     labels = list(levels.values())
-    lines = ["## 按技术栈和难度组合查找", "",
-             "同时匹配推荐后端、前端与难度，点击题数直接查看对应选题。0题表示当前推荐方案暂无匹配项，其他候选方案见报告。", "",
-             "| 后端 / 核心 | 前端 / 界面 | " + " | ".join(labels) + " |",
-             "| --- | --- | " + " | ".join("---" for _ in labels) + " |"]
-    pairs = dict.fromkeys((group["backend"], group["frontend"]) for group in groups)
-    selections = {(group["backend"], group["frontend"], group["difficulty"]): group for group in groups}
-    for backend, frontend in pairs:
+    typed = bool(groups and "topic_type" in groups[0])
+    fields = ["topic_type", "backend", "frontend"] if typed else ["backend", "frontend"]
+    headers = (["选题类型"] if typed else []) + ["后端 / 核心", "前端 / 界面"] + labels
+    title = "按选题类型、技术栈和难度组合查找" if typed else "按技术栈和难度组合查找"
+    conditions = "选题类型、推荐后端、前端与难度" if typed else "推荐后端、前端与难度"
+    lines = [f"## {title}", "",
+             f"同时匹配{conditions}，点击题数直接查看对应选题。0题表示当前推荐方案暂无匹配项，其他候选方案见报告。", "",
+             "| " + " | ".join(headers) + " |", "| " + " | ".join("---" for _ in headers) + " |"]
+    rows = dict.fromkeys(tuple(group[field] for field in fields) for group in groups)
+    selections = {tuple(group[field] for field in fields) + (group["difficulty"],): group for group in groups}
+    for row in rows:
         cells = []
         for label in labels:
-            group = selections.get((backend, frontend, label))
+            group = selections.get(row + (label,))
             cells.append(f"[{len(group['topics'])}题]({target}#{group['key']})" if group else "0题")
-        lines.append(f"| {backend} | {frontend} | {' | '.join(cells)} |")
+        lines.append("| " + " | ".join((*row, *cells)) + " |")
     return "\n".join(lines) + "\n"
 
 
 def render_combination_index(
     groups: list[dict], levels: dict[int, str], render_table: Callable[[list[Topic]], str],
+    *, typed_groups: list[dict] | None = None,
 ) -> str:
-    count = sum(len(group["topics"]) for group in groups)
-    lines = ["# 技术栈与难度组合索引", "",
+    active_groups = groups if typed_groups is None else typed_groups
+    count = sum(len(group["topics"]) for group in active_groups)
+    conditions = "后端、界面与难度" if typed_groups is None else "选题类型、后端、界面与难度"
+    lines = ["# 选题类型、技术栈与难度组合索引", "",
              "[返回仓库首页](../README.md) · [单项技术栈与难度索引](技术栈与难度索引.md)", "",
-             f"按当前推荐的后端、界面与难度同时匹配，共{len(groups)}种有效组合，覆盖{count}个选题，每题对应一个组合。", "",
+             f"按当前{conditions}同时匹配，共{len(active_groups)}种有效组合，覆盖{count}个选题，每题对应一个组合。", "",
              "Java包含若依Plus；Python包含对应Web、桌面与仿真路线。桌面选题按本地核心与界面技术归类。开发周期为单人核心功能估算，完整14周计划见报告。", "",
-             render_combination_navigation(groups, levels, target=""),
-             render_index_sections(groups, render_table),
-             "[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""]
+             render_combination_navigation(active_groups, levels, target=""),
+             render_index_sections(active_groups, render_table)]
+    if typed_groups is not None:
+        lines.extend(("## 不限选题类型的组合", "", "原三条件入口和章节地址保留，可按技术搭配与难度查看全部类型。", "",
+                      render_combination_navigation(groups, levels, target=""),
+                      render_index_sections(groups, render_table)))
+    lines.extend(("[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
     return "\n".join(lines)
 
 

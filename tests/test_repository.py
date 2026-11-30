@@ -15,6 +15,7 @@ from scripts.build_catalog import (
 )
 from scripts.homepage import (
     COMBINATION_INDEX_PATH, SEARCH_INDEX_PATH, build_combination_groups, build_index_groups,
+    build_typed_combination_groups,
     render_combination_navigation, render_grouped_catalog, render_quick_index,
     topics_for_homepage_group,
 )
@@ -427,6 +428,84 @@ class CatalogTests(unittest.TestCase):
 
     def test_combination_document_and_homepage_links_match_groups(self) -> None:
         groups = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        outputs = expected_outputs(ROOT)
+        document = outputs[Path(COMBINATION_INDEX_PATH)]
+        self.assertIn(render_combination_navigation(groups, LEVELS), outputs[Path("README.md")])
+        anchors = heading_anchors(document)
+        for group in groups:
+            with self.subTest(group=group["key"]):
+                self.assertIn(group["key"], anchors)
+                target = f"{COMBINATION_INDEX_PATH}#{group['key']}"
+                self.assertIn(f"[{len(group['topics'])}题]({target})", outputs[Path("README.md")])
+                section = document.split(f"## {group['label']}\n", 1)[1].split("\n## ", 1)[0]
+                rows = re.findall(r"^\| (\d{3}) \| (.+)$", section, re.MULTILINE)
+                self.assertEqual([int(identifier) for identifier, _ in rows],
+                                 [topic.id for topic in group["topics"]])
+                for topic, (_, row) in zip(group["topics"], rows):
+                    self.assertIn(f"[开题报告](../{report_path(topic, self.config).as_posix()})", row)
+                    self.assertIn(f"[完整功能清单](../{function_path(topic, self.config).as_posix()})", row)
+
+    def test_typed_combination_matches_all_four_conditions(self) -> None:
+        combinations = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        groups = {group["key"]: group for group in build_typed_combination_groups(
+            self.topics, self.config, combinations)}
+        self.assertEqual(len(groups["管理系统javavue基础"]["topics"]), 13)
+        self.assertEqual(len(groups["分析系统pythonreact进阶"]["topics"]), 5)
+        analysis = next(kind for kind in self.config["homepage_groups"] if kind["key"] == "analysis")
+        expected = [topic.id for topic in self.topics if topic.id in analysis["topic_ids"]
+                    and stack_key_for(topic, self.config) in {"python", "django", "python_desktop", "iot"}
+                    and frontend_for(topic, self.config)["framework"] == "react" and topic.level == 3]
+        self.assertEqual([topic.id for topic in groups["分析系统pythonreact进阶"]["topics"]], expected)
+
+    def test_typed_combination_partitions_all_topics(self) -> None:
+        combinations = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        groups = build_typed_combination_groups(self.topics, self.config, combinations)
+        identifiers = [topic.id for group in groups for topic in group["topics"]]
+        self.assertEqual(len(groups), 34)
+        self.assertEqual(len({group["key"] for group in groups}), 34)
+        self.assertEqual(len(identifiers), 100)
+        self.assertEqual(set(identifiers), set(range(1, 101)))
+        self.assertEqual({group["topic_type"] for group in groups},
+                         {kind["label"] for kind in self.config["homepage_groups"]})
+        self.assertTrue(all(group["topics"] for group in groups))
+
+    def test_typed_combination_navigation_has_type_and_empty_counts(self) -> None:
+        combinations = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        groups = build_typed_combination_groups(self.topics, self.config, combinations)
+        navigation = render_combination_navigation(groups, LEVELS)
+        self.assertIn("| 选题类型 | 后端 / 核心 | 前端 / 界面 | 基础 | 进阶 | 挑战 |", navigation)
+        self.assertEqual(len(re.findall(r"\[\d+题\]\(", navigation)), 34)
+        self.assertEqual(navigation.count("| 0题"), 35)
+        self.assertNotIn("[0题]", navigation)
+        self.assertEqual(len(re.findall(r"^\| [^\n]+$", navigation, re.MULTILINE)), 25)
+
+    def test_typed_combination_uses_homepage_type_rules(self) -> None:
+        changed = copy.deepcopy(self.config)
+        analysis = next(kind for kind in changed["homepage_groups"] if kind["key"] == "analysis")
+        application = next(kind for kind in changed["homepage_groups"] if kind["key"] == "application")
+        analysis["topic_ids"].remove(34)
+        application["topic_ids"].append(34)
+        combinations = build_combination_groups(build_index_groups(self.topics, changed, LEVELS))
+        groups = build_typed_combination_groups(self.topics, changed, combinations)
+        matching = [group for group in groups if any(topic.id == 34 for topic in group["topics"])]
+        self.assertEqual(len(matching), 1)
+        self.assertEqual(matching[0]["topic_type"], "应用系统")
+        self.assertEqual(sum(len(group["topics"]) for group in groups), 100)
+
+    def test_typed_combination_updates_recommendation_and_level(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], frontend="ruoyi_react", level=3)
+        combinations = build_combination_groups(build_index_groups(changed, self.config, LEVELS))
+        groups = {group["key"]: group for group in build_typed_combination_groups(
+            changed, self.config, combinations)}
+        self.assertEqual(len(groups["管理系统javavue基础"]["topics"]), 12)
+        self.assertEqual(groups["管理系统javareact进阶"]["topics"], [changed[0]])
+        self.assertEqual(len(groups["分析系统pythonreact进阶"]["topics"]), 5)
+        self.assertEqual(sum(len(group["topics"]) for group in groups.values()), 100)
+
+    def test_typed_combination_document_and_homepage_links(self) -> None:
+        combinations = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        groups = build_typed_combination_groups(self.topics, self.config, combinations)
         outputs = expected_outputs(ROOT)
         document = outputs[Path(COMBINATION_INDEX_PATH)]
         self.assertIn(render_combination_navigation(groups, LEVELS), outputs[Path("README.md")])

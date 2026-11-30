@@ -2,7 +2,7 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.3.5** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.3.6** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
 [选题指南](docs/选题指南.md) · [技术栈选择](docs/技术栈选择指南.md) · [全部功能总览](docs/功能模块总览.md) · [报告修改说明](docs/学术使用与报告修改说明.md)
 
@@ -22,6 +22,39 @@
 | 前端 / 界面 | [Vue（61）](docs/技术栈与难度索引.md#vue) · [React（35）](docs/技术栈与难度索引.md#react) · [PySide6（4）](docs/技术栈与难度索引.md#pyside6) |
 | 难度 | [基础（18）](docs/技术栈与难度索引.md#基础) · [进阶（68）](docs/技术栈与难度索引.md#进阶) · [挑战（14）](docs/技术栈与难度索引.md#挑战) |
 
+## 按选题类型、技术栈和难度组合查找
+
+同时匹配选题类型、推荐后端、前端与难度，点击题数直接查看对应选题。0题表示当前推荐方案暂无匹配项，其他候选方案见报告。
+
+| 选题类型 | 后端 / 核心 | 前端 / 界面 | 基础 | 进阶 | 挑战 |
+| --- | --- | --- | --- | --- | --- |
+| 管理系统 | Java | Vue | [13题](docs/技术栈与难度组合索引.md#管理系统javavue基础) | [23题](docs/技术栈与难度组合索引.md#管理系统javavue进阶) | 0题 |
+| 分析系统 | Python | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#分析系统pythonvue进阶) | 0题 |
+| 分析系统 | Python | React | 0题 | [5题](docs/技术栈与难度组合索引.md#分析系统pythonreact进阶) | [1题](docs/技术栈与难度组合索引.md#分析系统pythonreact挑战) |
+| 平台 | Java | Vue | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#平台javavue挑战) |
+| 平台 | Java | React | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#平台javareact挑战) |
+| 平台 | Python | Vue | 0题 | [2题](docs/技术栈与难度组合索引.md#平台pythonvue进阶) | 0题 |
+| 平台 | Python | React | 0题 | [3题](docs/技术栈与难度组合索引.md#平台pythonreact进阶) | [4题](docs/技术栈与难度组合索引.md#平台pythonreact挑战) |
+| 平台 | Node.js | React | 0题 | [2题](docs/技术栈与难度组合索引.md#平台nodejsreact进阶) | 0题 |
+| 平台 | Go | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#平台govue进阶) | 0题 |
+| 平台 | Go | React | 0题 | [3题](docs/技术栈与难度组合索引.md#平台goreact进阶) | [1题](docs/技术栈与难度组合索引.md#平台goreact挑战) |
+| 工具 | Python | Vue | 0题 | [2题](docs/技术栈与难度组合索引.md#工具pythonvue进阶) | 0题 |
+| 工具 | Python | React | 0题 | [1题](docs/技术栈与难度组合索引.md#工具pythonreact进阶) | [1题](docs/技术栈与难度组合索引.md#工具pythonreact挑战) |
+| 工具 | Python | PySide6 | [2题](docs/技术栈与难度组合索引.md#工具pythonpyside6基础) | [2题](docs/技术栈与难度组合索引.md#工具pythonpyside6进阶) | 0题 |
+| 工具 | Node.js | React | 0题 | [2题](docs/技术栈与难度组合索引.md#工具nodejsreact进阶) | 0题 |
+| 工具 | Rust | Vue | [2题](docs/技术栈与难度组合索引.md#工具rustvue基础) | [6题](docs/技术栈与难度组合索引.md#工具rustvue进阶) | [1题](docs/技术栈与难度组合索引.md#工具rustvue挑战) |
+| 助手 | Python | React | 0题 | [2题](docs/技术栈与难度组合索引.md#助手pythonreact进阶) | 0题 |
+| 应用系统 | Java | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#应用系统javavue进阶) | [1题](docs/技术栈与难度组合索引.md#应用系统javavue挑战) |
+| 应用系统 | Python | Vue | 0题 | [3题](docs/技术栈与难度组合索引.md#应用系统pythonvue进阶) | 0题 |
+| 应用系统 | Python | React | [1题](docs/技术栈与难度组合索引.md#应用系统pythonreact基础) | [6题](docs/技术栈与难度组合索引.md#应用系统pythonreact进阶) | [1题](docs/技术栈与难度组合索引.md#应用系统pythonreact挑战) |
+| 仿真系统 | Python | Vue | 0题 | [2题](docs/技术栈与难度组合索引.md#仿真系统pythonvue进阶) | 0题 |
+| 仿真系统 | Go | Vue | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#仿真系统govue挑战) |
+| 网关 | Go | Vue | 0题 | 0题 | [1题](docs/技术栈与难度组合索引.md#网关govue挑战) |
+| 服务 | Go | React | 0题 | [1题](docs/技术栈与难度组合索引.md#服务goreact进阶) | 0题 |
+
+<details>
+<summary>不限选题类型，按技术栈和难度查找</summary>
+
 ## 按技术栈和难度组合查找
 
 同时匹配推荐后端、前端与难度，点击题数直接查看对应选题。0题表示当前推荐方案暂无匹配项，其他候选方案见报告。
@@ -37,6 +70,8 @@
 | Go | Vue | 0题 | [1题](docs/技术栈与难度组合索引.md#govue进阶) | [2题](docs/技术栈与难度组合索引.md#govue挑战) |
 | Go | React | 0题 | [4题](docs/技术栈与难度组合索引.md#goreact进阶) | [1题](docs/技术栈与难度组合索引.md#goreact挑战) |
 | Rust | Vue | [2题](docs/技术栈与难度组合索引.md#rustvue基础) | [6题](docs/技术栈与难度组合索引.md#rustvue进阶) | [1题](docs/技术栈与难度组合索引.md#rustvue挑战) |
+
+</details>
 
 ## 按类型浏览
 
