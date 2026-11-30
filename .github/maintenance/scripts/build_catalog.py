@@ -11,9 +11,10 @@ from functools import partial
 from pathlib import Path
 from typing import Iterable
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+MAINTENANCE_ROOT = Path(__file__).resolve().parents[1]
+ROOT = MAINTENANCE_ROOT.parents[1]
+if str(MAINTENANCE_ROOT) not in sys.path:
+    sys.path.insert(0, str(MAINTENANCE_ROOT))
 
 from scripts.content_options import (
     frontend_for, frontend_sources, functional_modules_for, render_function_overview,
@@ -85,9 +86,9 @@ def validate_project_name(topic: Topic, config: dict) -> None:
 
 
 def load_catalog(root: Path = ROOT) -> tuple[dict, dict, list[Topic]]:
-    config = read_json(root / "catalog/config.json")
-    source_file = read_json(root / "catalog/sources.json")
-    raw_topics = read_json(root / "catalog/topics.json")
+    config = read_json(root / ".github/maintenance/catalog/config.json")
+    source_file = read_json(root / ".github/maintenance/catalog/sources.json")
+    raw_topics = read_json(root / ".github/maintenance/catalog/topics.json")
     if not isinstance(config, dict) or not isinstance(source_file, dict):
         raise ValueError("目录配置或参考资料必须是对象。")
     if not isinstance(raw_topics, list):
@@ -426,14 +427,17 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
              "通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](docs/若依Plus开发约定.md)。", "",
              "基础、进阶、挑战的核心实现估算分别为6—8周、8—10周、10—12周，另留测试、论文和答辩时间。报告保留14周完整计划、参考资料与已知边界。", "",
              "</details>", "", "## 维护与上传", "",
+             "<details>", "<summary>维护者：生成、检查与发布</summary>", "",
+             "脚本、测试与内部素材集中在`.github/maintenance/`，按下面的命令维护资料。", "",
              "直接在GitHub或本地Markdown阅读器打开文档即可。重新生成和检查只需Python 3.10及以上，无第三方包；以下命令在仓库根目录执行：", "",
-             "```powershell", "python scripts/build_catalog.py", "python -m unittest discover -s tests -v",
-             "python scripts/check_repository.py", "```", "",
-             "修改选题时编辑`catalog/topics.json`，首页分组维护`catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python scripts/package_repository.py`生成不含Git记录和缓存的ZIP。", "",
+             "```powershell", "python .github/maintenance/scripts/build_catalog.py", "python -m unittest discover -s .github/maintenance/tests -v",
+             "python .github/maintenance/scripts/check_repository.py", "```", "",
+             "修改选题时编辑`.github/maintenance/catalog/topics.json`，首页分组维护`.github/maintenance/catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python .github/maintenance/scripts/package_repository.py`生成不含Git记录和缓存的ZIP。", "",
              "- [GitHub上传与仓库介绍设置](docs/部署说明文档.md)",
              "- [参考资料与核查记录](docs/参考资料与核查记录.md)",
              "- [测试用例与测试报告](docs/测试用例与测试报告.md)",
-             "- [贡献指南](docs/贡献指南.md) · [更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)", "",
+             "- [贡献指南](docs/贡献指南.md)", "", "</details>", "",
+             "[更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)", "",
              "文档维护备注：maorongkang@gmail.com。", ""]
     return "\n".join(lines)
 

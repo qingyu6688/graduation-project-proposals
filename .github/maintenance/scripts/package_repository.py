@@ -6,14 +6,15 @@ import sys
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+MAINTENANCE_ROOT = Path(__file__).resolve().parents[1]
+ROOT = MAINTENANCE_ROOT.parents[1]
+if str(MAINTENANCE_ROOT) not in sys.path:
+    sys.path.insert(0, str(MAINTENANCE_ROOT))
 
 from scripts.build_catalog import load_catalog
 from scripts.check_repository import check_repository
 
-ALLOWED_DIRECTORIES = {"catalog", "开题报告", "功能清单", "docs", "templates", "scripts", "tests", ".github"}
+ALLOWED_DIRECTORIES = {"开题报告", "功能清单", "docs", "templates", ".github"}
 ALLOWED_ROOT_FILES = {"README.md", "LICENSE.md", ".gitignore", ".gitattributes"}
 ALLOWED_SUFFIXES = {".md", ".json", ".py", ".yml"}
 

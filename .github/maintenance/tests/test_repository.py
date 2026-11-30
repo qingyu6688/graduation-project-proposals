@@ -4,10 +4,16 @@ from __future__ import annotations
 
 import copy
 import re
+import subprocess
+import sys
 import tempfile
 import unittest
 from dataclasses import replace
 from pathlib import Path
+
+MAINTENANCE_ROOT = Path(__file__).resolve().parents[1]
+if str(MAINTENANCE_ROOT) not in sys.path:
+    sys.path.insert(0, str(MAINTENANCE_ROOT))
 
 from scripts.build_catalog import (
     LEVELS, ROOT, expected_outputs, function_path, load_catalog, parse_tables,
@@ -45,6 +51,16 @@ class CatalogTests(unittest.TestCase):
 
     def test_missing_id_is_rejected(self) -> None:
         self.assert_invalid(self.topics[:-1], "连续")
+
+    def test_maintenance_entry_points_work_outside_repository(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            commands = [("build_catalog.py", ["--help"]), ("check_repository.py", [])]
+            for script, arguments in commands:
+                with self.subTest(script=script):
+                    path = ROOT / ".github/maintenance/scripts" / script
+                    result = subprocess.run([sys.executable, "-X", "utf8", str(path), *arguments],
+                                            cwd=directory, capture_output=True, encoding="utf-8", timeout=30)
+                    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     def test_duplicate_title_is_rejected(self) -> None:
         changed = list(self.topics)
@@ -614,12 +630,24 @@ class LinkTests(unittest.TestCase):
 
     def test_packaging_excludes_secrets_and_caches(self) -> None:
         for name in ("README.md", "docs/说明.md", "功能清单/001-功能.md", "docs/.env", "dist/历史.zip",
-                     ".git/config", "scripts/__pycache__/module.pyc"):
+                     ".git/config", ".github/maintenance/scripts/__pycache__/module.pyc"):
             path = self.root / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text("测试内容", encoding="utf-8")
         included = {path.relative_to(self.root).as_posix() for path in package_files(self.root)}
         self.assertEqual(included, {"README.md", "docs/说明.md", "功能清单/001-功能.md"})
+
+    def test_packaging_includes_maintenance_and_excludes_old_root_directories(self) -> None:
+        expected = {".github/maintenance/scripts/helper.py", ".github/maintenance/tests/test_helper.py",
+                    ".github/maintenance/catalog/config.json", ".github/workflows/check.yml"}
+        unwanted = {"scripts/old.py", "tests/test_old.py", "catalog/old.json",
+                    ".github/maintenance/scripts/__pycache__/helper.pyc", ".github/maintenance/catalog/.env"}
+        for name in expected | unwanted:
+            path = self.root / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("测试内容", encoding="utf-8")
+        included = {path.relative_to(self.root).as_posix() for path in package_files(self.root)}
+        self.assertEqual(included, expected)
 
 
 if __name__ == "__main__":

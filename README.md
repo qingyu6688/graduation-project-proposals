@@ -2,7 +2,7 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.3.6** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.3.7** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
 [选题指南](docs/选题指南.md) · [技术栈选择](docs/技术栈选择指南.md) · [全部功能总览](docs/功能模块总览.md) · [报告修改说明](docs/学术使用与报告修改说明.md)
 
@@ -303,19 +303,28 @@
 
 ## 维护与上传
 
+<details>
+<summary>维护者：生成、检查与发布</summary>
+
+脚本、测试与内部素材集中在`.github/maintenance/`，按下面的命令维护资料。
+
 直接在GitHub或本地Markdown阅读器打开文档即可。重新生成和检查只需Python 3.10及以上，无第三方包；以下命令在仓库根目录执行：
 
 ```powershell
-python scripts/build_catalog.py
-python -m unittest discover -s tests -v
-python scripts/check_repository.py
+python .github/maintenance/scripts/build_catalog.py
+python -m unittest discover -s .github/maintenance/tests -v
+python .github/maintenance/scripts/check_repository.py
 ```
 
-修改选题时编辑`catalog/topics.json`，首页分组维护`catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python scripts/package_repository.py`生成不含Git记录和缓存的ZIP。
+修改选题时编辑`.github/maintenance/catalog/topics.json`，首页分组维护`.github/maintenance/catalog/config.json`中的`homepage_groups`，再重新生成。发布前可运行`python .github/maintenance/scripts/package_repository.py`生成不含Git记录和缓存的ZIP。
 
 - [GitHub上传与仓库介绍设置](docs/部署说明文档.md)
 - [参考资料与核查记录](docs/参考资料与核查记录.md)
 - [测试用例与测试报告](docs/测试用例与测试报告.md)
-- [贡献指南](docs/贡献指南.md) · [更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)
+- [贡献指南](docs/贡献指南.md)
+
+</details>
+
+[更新日志](docs/更新日志.md) · [使用许可](LICENSE.md)
 
 文档维护备注：maorongkang@gmail.com。

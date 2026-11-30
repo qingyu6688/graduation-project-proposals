@@ -24,6 +24,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: 运行工具回归测试
-        run: python -m unittest discover -s tests -v
+        run: python -m unittest discover -s .github/maintenance/tests -v
       - name: 检查100份报告与内部链接
-        run: python scripts/check_repository.py
+        run: python .github/maintenance/scripts/check_repository.py

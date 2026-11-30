@@ -8,9 +8,10 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT) not in sys.path:
-    sys.path.insert(0, str(ROOT))
+MAINTENANCE_ROOT = Path(__file__).resolve().parents[1]
+ROOT = MAINTENANCE_ROOT.parents[1]
+if str(MAINTENANCE_ROOT) not in sys.path:
+    sys.path.insert(0, str(MAINTENANCE_ROOT))
 
 from scripts.build_catalog import REQUIRED_SECTIONS, expected_outputs, load_catalog
 
