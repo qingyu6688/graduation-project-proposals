@@ -1,4 +1,4 @@
-"""生成首页的类型导航，保证所有选题恰好归入一组。"""
+"""生成首页类型导航及技术、难度与组合查找索引。"""
 
 from __future__ import annotations
 
@@ -25,6 +25,7 @@ FRONTEND_INDEXES = (
     ("pyside6", "PySide6", "qt"),
 )
 SEARCH_INDEX_PATH = "docs/技术栈与难度索引.md"
+COMBINATION_INDEX_PATH = "docs/技术栈与难度组合索引.md"
 
 
 def build_index_groups(topics: list[Topic], config: dict, levels: dict[int, str]) -> list[dict]:
@@ -61,11 +62,73 @@ def render_search_index(groups: list[dict], render_table: Callable[[list[Topic]]
              "按每题当前推荐技术与难度查找。一个选题可同时出现在后端、前端和难度索引中，数量分别统计；候选和辅助技术见对应报告。", "",
              "Java包含若依Plus；Python包含对应的Web、桌面和仿真路线。Vue和React按当前推荐界面归类，PySide6为Python原生桌面界面。", "",
              "预计开发周期为单人核心功能估算，另留测试、论文与答辩时间，完整14周计划见报告。", "", navigation, ""]
+    lines.append(render_index_sections(groups, render_table))
+    lines.extend(("[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
+    return "\n".join(lines)
+
+
+def render_index_sections(groups: list[dict], render_table: Callable[[list[Topic]], str]) -> str:
+    lines = []
     for group in groups:
         lines.extend((f"## {group['label']}", "",
                       f"{group['dimension']} · 共{len(group['topics'])}题。", "",
                       render_table(group["topics"]), ""))
-    lines.extend(("[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""))
+    return "\n".join(lines)
+
+
+def build_combination_groups(index_groups: list[dict]) -> list[dict]:
+    backends = [group for group in index_groups if group["dimension"] == "后端 / 核心技术"]
+    frontends = [group for group in index_groups if group["dimension"] == "前端 / 界面"]
+    difficulties = [group for group in index_groups if group["dimension"] == "难度"]
+    groups = []
+    for backend in backends:
+        for frontend in frontends:
+            frontend_ids = {topic.id for topic in frontend["topics"]}
+            for difficulty in difficulties:
+                difficulty_ids = {topic.id for topic in difficulty["topics"]}
+                selected = [topic for topic in backend["topics"]
+                            if topic.id in frontend_ids and topic.id in difficulty_ids]
+                if selected:
+                    groups.append({
+                        "key": backend["key"] + frontend["key"] + difficulty["key"],
+                        "label": f"{backend['label']}＋{frontend['label']}＋{difficulty['label']}",
+                        "backend": backend["label"], "frontend": frontend["label"],
+                        "difficulty": difficulty["label"], "dimension": "三个条件同时匹配",
+                        "topics": selected,
+                    })
+    return groups
+
+
+def render_combination_navigation(
+    groups: list[dict], levels: dict[int, str], target: str = COMBINATION_INDEX_PATH,
+) -> str:
+    labels = list(levels.values())
+    lines = ["## 按技术栈和难度组合查找", "",
+             "同时匹配推荐后端、前端与难度，点击题数直接查看对应选题。0题表示当前推荐方案暂无匹配项，其他候选方案见报告。", "",
+             "| 后端 / 核心 | 前端 / 界面 | " + " | ".join(labels) + " |",
+             "| --- | --- | " + " | ".join("---" for _ in labels) + " |"]
+    pairs = dict.fromkeys((group["backend"], group["frontend"]) for group in groups)
+    selections = {(group["backend"], group["frontend"], group["difficulty"]): group for group in groups}
+    for backend, frontend in pairs:
+        cells = []
+        for label in labels:
+            group = selections.get((backend, frontend, label))
+            cells.append(f"[{len(group['topics'])}题]({target}#{group['key']})" if group else "0题")
+        lines.append(f"| {backend} | {frontend} | {' | '.join(cells)} |")
+    return "\n".join(lines) + "\n"
+
+
+def render_combination_index(
+    groups: list[dict], levels: dict[int, str], render_table: Callable[[list[Topic]], str],
+) -> str:
+    count = sum(len(group["topics"]) for group in groups)
+    lines = ["# 技术栈与难度组合索引", "",
+             "[返回仓库首页](../README.md) · [单项技术栈与难度索引](技术栈与难度索引.md)", "",
+             f"按当前推荐的后端、界面与难度同时匹配，共{len(groups)}种有效组合，覆盖{count}个选题，每题对应一个组合。", "",
+             "Java包含若依Plus；Python包含对应Web、桌面与仿真路线。桌面选题按本地核心与界面技术归类。开发周期为单人核心功能估算，完整14周计划见报告。", "",
+             render_combination_navigation(groups, levels, target=""),
+             render_index_sections(groups, render_table),
+             "[返回仓库首页](../README.md)", "", "文档维护备注：maorongkang@gmail.com。", ""]
     return "\n".join(lines)
 
 

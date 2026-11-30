@@ -22,7 +22,8 @@ from scripts.content_options import (
     validate_complete_scope, validate_functional_modules, validate_options,
 )
 from scripts.homepage import (
-    SEARCH_INDEX_PATH, build_index_groups, render_direction_index, render_grouped_catalog,
+    COMBINATION_INDEX_PATH, SEARCH_INDEX_PATH, build_combination_groups, build_index_groups,
+    render_combination_index, render_combination_navigation, render_direction_index, render_grouped_catalog,
     render_quick_index, render_search_index, render_type_navigation,
     validate_homepage_groups,
 )
@@ -437,9 +438,11 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
 
 
 def render_readme(topics: list[Topic], config: dict) -> str:
+    index_groups = build_index_groups(topics, config, LEVELS)
     return "\n".join((
         render_readme_intro(topics, config),
-        render_quick_index(build_index_groups(topics, config, LEVELS)),
+        render_quick_index(index_groups),
+        render_combination_navigation(build_combination_groups(index_groups), LEVELS),
         render_type_navigation(topics, config),
         render_grouped_catalog(topics, config, partial(topic_table, config=config)),
         render_readme_extras(topics, config),
@@ -468,6 +471,9 @@ def expected_outputs(root: Path = ROOT) -> dict[Path, str]:
                Path("docs/技术栈选择指南.md"): render_technology_guide(config, source_file)}
     outputs[Path(SEARCH_INDEX_PATH)] = render_search_index(
         build_index_groups(topics, config, LEVELS),
+        partial(topic_table, config=config, relative_to=Path("docs")))
+    outputs[Path(COMBINATION_INDEX_PATH)] = render_combination_index(
+        build_combination_groups(build_index_groups(topics, config, LEVELS)), LEVELS,
         partial(topic_table, config=config, relative_to=Path("docs")))
     function_rows = [(f"{topic.id:03d} {topic.title}", "../" + report_path(topic, config).as_posix(),
                       "../" + function_path(topic, config).as_posix(),

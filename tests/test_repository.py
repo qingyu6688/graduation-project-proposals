@@ -14,10 +14,11 @@ from scripts.build_catalog import (
     render_interface, report_path, topic_table, validate_catalog,
 )
 from scripts.homepage import (
-    SEARCH_INDEX_PATH, build_index_groups, render_grouped_catalog, render_quick_index,
+    COMBINATION_INDEX_PATH, SEARCH_INDEX_PATH, build_combination_groups, build_index_groups,
+    render_combination_navigation, render_grouped_catalog, render_quick_index,
     topics_for_homepage_group,
 )
-from scripts.content_options import functional_modules_for, support_modules
+from scripts.content_options import frontend_for, functional_modules_for, stack_key_for, support_modules
 from scripts.check_repository import (
     check_function_traceability, check_generation, check_target, heading_anchors, visible_markdown,
 )
@@ -38,7 +39,7 @@ class CatalogTests(unittest.TestCase):
         reports = [path for path in outputs if path.parts[0] == "开题报告"
                    and path.name != "目录.md"]
         self.assertEqual(len(reports), 100)
-        self.assertEqual(len(outputs), 215)
+        self.assertEqual(len(outputs), 216)
         self.assertEqual(len([path for path in outputs if path.parts[0] == "功能清单"]), 100)
 
     def test_missing_id_is_rejected(self) -> None:
@@ -377,6 +378,64 @@ class CatalogTests(unittest.TestCase):
                 target = f"{SEARCH_INDEX_PATH}#{group['key']}"
                 self.assertIn(f"[{group['label']}（{len(group['topics'])}）]({target})", navigation)
                 self.assertIn(group["key"], anchors)
+                section = document.split(f"## {group['label']}\n", 1)[1].split("\n## ", 1)[0]
+                rows = re.findall(r"^\| (\d{3}) \| (.+)$", section, re.MULTILINE)
+                self.assertEqual([int(identifier) for identifier, _ in rows],
+                                 [topic.id for topic in group["topics"]])
+                for topic, (_, row) in zip(group["topics"], rows):
+                    self.assertIn(f"[开题报告](../{report_path(topic, self.config).as_posix()})", row)
+                    self.assertIn(f"[完整功能清单](../{function_path(topic, self.config).as_posix()})", row)
+
+    def test_combination_index_matches_all_three_conditions(self) -> None:
+        groups = {group["key"]: group for group in build_combination_groups(
+            build_index_groups(self.topics, self.config, LEVELS))}
+        self.assertEqual(len(groups["javavue基础"]["topics"]), 13)
+        self.assertEqual(len(groups["pythonreact进阶"]["topics"]), 17)
+        expected = [topic.id for topic in self.topics
+                    if stack_key_for(topic, self.config) in {"python", "django", "python_desktop", "iot"}
+                    and frontend_for(topic, self.config)["framework"] == "react" and topic.level == 3]
+        self.assertEqual([topic.id for topic in groups["pythonreact进阶"]["topics"]], expected)
+        self.assertIn(self.topics[0], groups["javavue基础"]["topics"])
+
+    def test_combination_index_partitions_all_topics(self) -> None:
+        groups = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        identifiers = [topic.id for group in groups for topic in group["topics"]]
+        self.assertEqual(len(groups), 18)
+        self.assertEqual(len({group["key"] for group in groups}), 18)
+        self.assertEqual(len(identifiers), 100)
+        self.assertEqual(set(identifiers), set(range(1, 101)))
+        self.assertTrue(all(group["topics"] for group in groups))
+
+    def test_combination_navigation_marks_empty_matches_without_links(self) -> None:
+        groups = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        navigation = render_combination_navigation(groups, LEVELS)
+        self.assertEqual(len(re.findall(r"\[\d+题\]\(", navigation)), 18)
+        self.assertEqual(navigation.count("| 0题"), 9)
+        self.assertNotIn("[0题]", navigation)
+        self.assertNotIn("#javareact基础", navigation)
+
+    def test_combination_index_updates_when_recommendation_and_level_change(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], frontend="ruoyi_react", level=3)
+        groups = {group["key"]: group for group in build_combination_groups(
+            build_index_groups(changed, self.config, LEVELS))}
+        self.assertEqual(len(groups["javavue基础"]["topics"]), 12)
+        self.assertEqual(groups["javareact进阶"]["topics"], [changed[0]])
+        self.assertEqual(len(groups), 19)
+        self.assertEqual(sum(len(group["topics"]) for group in groups.values()), 100)
+        self.assertEqual(len(groups["pythonreact进阶"]["topics"]), 17)
+
+    def test_combination_document_and_homepage_links_match_groups(self) -> None:
+        groups = build_combination_groups(build_index_groups(self.topics, self.config, LEVELS))
+        outputs = expected_outputs(ROOT)
+        document = outputs[Path(COMBINATION_INDEX_PATH)]
+        self.assertIn(render_combination_navigation(groups, LEVELS), outputs[Path("README.md")])
+        anchors = heading_anchors(document)
+        for group in groups:
+            with self.subTest(group=group["key"]):
+                self.assertIn(group["key"], anchors)
+                target = f"{COMBINATION_INDEX_PATH}#{group['key']}"
+                self.assertIn(f"[{len(group['topics'])}题]({target})", outputs[Path("README.md")])
                 section = document.split(f"## {group['label']}\n", 1)[1].split("\n## ", 1)[0]
                 rows = re.findall(r"^\| (\d{3}) \| (.+)$", section, re.MULTILINE)
                 self.assertEqual([int(identifier) for identifier, _ in rows],
