@@ -1,0 +1,270 @@
+{
+  "checked_at": "2026-11-30",
+  "sources": {
+    "spring": {
+      "title": "Spring Boot 官方文档",
+      "url": "https://docs.spring.io/spring-boot/",
+      "kind": "官方文档"
+    },
+    "vue": {
+      "title": "Vue 官方指南：介绍",
+      "url": "https://vuejs.org/guide/introduction.html",
+      "kind": "官方文档"
+    },
+    "mysql": {
+      "title": "MySQL 8.4 参考手册：InnoDB 锁",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/innodb-locking.html",
+      "kind": "官方文档"
+    },
+    "fastapi": {
+      "title": "FastAPI 官方文档",
+      "url": "https://fastapi.tiangolo.com/",
+      "kind": "官方文档"
+    },
+    "pandas": {
+      "title": "pandas 用户指南",
+      "url": "https://pandas.pydata.org/docs/user_guide/index.html",
+      "kind": "官方文档"
+    },
+    "sklearn": {
+      "title": "scikit-learn：模型选择与评价",
+      "url": "https://scikit-learn.org/stable/model_selection.html",
+      "kind": "官方文档"
+    },
+    "asvs": {
+      "title": "OWASP 应用安全验证标准",
+      "url": "https://asvs.owasp.org/",
+      "kind": "安全标准"
+    },
+    "openapi": {
+      "title": "OpenAPI 接口描述规范",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "kind": "接口规范"
+    },
+    "http": {
+      "title": "RFC 9110：HTTP 语义",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "kind": "协议标准"
+    },
+    "playwright": {
+      "title": "Playwright：安装与测试入门",
+      "url": "https://playwright.dev/docs/intro",
+      "kind": "官方文档"
+    },
+    "wcag": {
+      "title": "W3C：Web 内容无障碍指南 WCAG 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "kind": "无障碍标准"
+    },
+    "spdx": {
+      "title": "SPDX：软件物料与许可证信息概述",
+      "url": "https://spdx.dev/learn/overview/",
+      "kind": "官方文档"
+    },
+    "docker": {
+      "title": "Docker Compose 官方文档",
+      "url": "https://docs.docker.com/compose/",
+      "kind": "官方文档"
+    },
+    "otel": {
+      "title": "OpenTelemetry 官方文档",
+      "url": "https://opentelemetry.io/docs/",
+      "kind": "官方文档"
+    },
+    "prometheus": {
+      "title": "Prometheus 概述",
+      "url": "https://prometheus.io/docs/introduction/overview/",
+      "kind": "官方文档"
+    },
+    "tauri": {
+      "title": "Tauri 2 官方文档",
+      "url": "https://v2.tauri.app/",
+      "kind": "官方文档"
+    },
+    "rust": {
+      "title": "Rust 官方编程语言教程",
+      "url": "https://doc.rust-lang.org/book/",
+      "kind": "官方文档"
+    },
+    "sqlite": {
+      "title": "SQLite 官方文档",
+      "url": "https://www.sqlite.org/docs.html",
+      "kind": "官方文档"
+    },
+    "notify": {
+      "title": "notify：文件系统变更通知库文档",
+      "url": "https://docs.rs/notify/latest/notify/",
+      "kind": "项目文档"
+    },
+    "mqtt": {
+      "title": "MQTT 协议规范入口",
+      "url": "https://mqtt.org/mqtt-specification/",
+      "kind": "协议标准"
+    },
+    "networkx": {
+      "title": "NetworkX：最短路径算法",
+      "url": "https://networkx.org/documentation/stable/reference/algorithms/shortest_paths.html",
+      "kind": "官方文档"
+    },
+    "ortools": {
+      "title": "Google OR-Tools：车辆路径问题",
+      "url": "https://developers.google.com/optimization/routing/vrp",
+      "kind": "官方文档"
+    },
+    "rag": {
+      "title": "Lewis 等：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks，2020",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "kind": "研究论文"
+    },
+    "beir": {
+      "title": "Thakur 等：BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models，2021",
+      "url": "https://arxiv.org/abs/2104.08663",
+      "kind": "研究论文"
+    },
+    "sbert": {
+      "title": "Reimers 与 Gurevych：Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks，2019",
+      "url": "https://arxiv.org/abs/1908.10084",
+      "kind": "研究论文"
+    },
+    "ragflow": {
+      "title": "RAGFlow 官方仓库",
+      "url": "https://github.com/infiniflow/ragflow",
+      "kind": "开源项目"
+    },
+    "docling": {
+      "title": "Docling 官方仓库",
+      "url": "https://github.com/docling-project/docling",
+      "kind": "开源项目"
+    },
+    "tus": {
+      "title": "tus：断点续传协议",
+      "url": "https://tus.io/protocols/resumable-upload",
+      "kind": "协议规范"
+    },
+    "rabbitmq": {
+      "title": "RabbitMQ：消费确认与发布确认",
+      "url": "https://www.rabbitmq.com/docs/confirms",
+      "kind": "官方文档"
+    },
+    "redis": {
+      "title": "Redis：事务",
+      "url": "https://redis.io/docs/latest/develop/using-commands/transactions/",
+      "kind": "官方文档"
+    },
+    "github-readme": {
+      "title": "GitHub：关于仓库 README",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+      "kind": "官方文档"
+    },
+    "octoverse": {
+      "title": "GitHub Octoverse 2026：提交、推送与代理开发观察",
+      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+      "kind": "官方报告"
+    },
+    "cc": {
+      "title": "Creative Commons 署名 4.0 国际版法律文本",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans",
+      "kind": "许可原文"
+    },
+    "actions-checkout": {
+      "title": "GitHub Actions：checkout官方仓库",
+      "url": "https://github.com/actions/checkout",
+      "kind": "官方项目"
+    },
+    "actions-python": {
+      "title": "GitHub Actions：setup-python官方仓库",
+      "url": "https://github.com/actions/setup-python",
+      "kind": "官方项目"
+    },
+    "drf": {
+      "title": "Django REST framework官方文档",
+      "url": "https://www.django-rest-framework.org/",
+      "kind": "官方文档或仓库"
+    },
+    "nestjs": {
+      "title": "NestJS官方文档",
+      "url": "https://docs.nestjs.com/",
+      "kind": "官方文档或仓库"
+    },
+    "gin": {
+      "title": "Gin官方文档",
+      "url": "https://gin-gonic.com/en/docs/",
+      "kind": "官方文档或仓库"
+    },
+    "aspnet": {
+      "title": "ASP.NET Core官方文档",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+      "kind": "官方文档或仓库"
+    },
+    "pyside": {
+      "title": "Qt for Python / PySide6官方文档",
+      "url": "https://doc.qt.io/qtforpython-6/",
+      "kind": "官方文档或仓库"
+    },
+    "react": {
+      "title": "React官方学习指南",
+      "url": "https://react.dev/learn",
+      "kind": "官方文档或仓库"
+    },
+    "typescript": {
+      "title": "TypeScript官方文档",
+      "url": "https://www.typescriptlang.org/docs/",
+      "kind": "官方文档或仓库"
+    },
+    "vite": {
+      "title": "Vite官方入门指南",
+      "url": "https://vite.dev/guide/",
+      "kind": "官方文档或仓库"
+    },
+    "element-plus": {
+      "title": "Element Plus官方文档",
+      "url": "https://element-plus.org/en-US/",
+      "kind": "官方文档或仓库"
+    },
+    "ant-design": {
+      "title": "Ant Design of React官方文档",
+      "url": "https://ant.design/docs/react/introduce/",
+      "kind": "官方文档或仓库"
+    },
+    "ant-design-vue": {
+      "title": "Ant Design Vue官方仓库",
+      "url": "https://github.com/vueComponent/ant-design-vue",
+      "kind": "官方文档或仓库"
+    },
+    "naive-ui": {
+      "title": "Naive UI官方仓库",
+      "url": "https://github.com/tusen-ai/naive-ui",
+      "kind": "官方文档或仓库"
+    },
+    "ruoyi-plus": {
+      "title": "RuoYi-Vue-Plus官方仓库",
+      "url": "https://github.com/dromara/RuoYi-Vue-Plus",
+      "kind": "官方仓库或源码",
+      "checked_at": "2026-12-01"
+    },
+    "ruoyi-plus-pom": {
+      "title": "RuoYi-Vue-Plus 6.X构建配置",
+      "url": "https://github.com/dromara/RuoYi-Vue-Plus/blob/6.X/pom.xml",
+      "kind": "官方仓库或源码",
+      "checked_at": "2026-12-01"
+    },
+    "ruoyi-plus-vue": {
+      "title": "plus-ui 6.X-Vue前端依赖与构建配置",
+      "url": "https://github.com/CrazyLionCat/plus-ui/blob/6.X-Vue/package.json",
+      "kind": "官方仓库或源码",
+      "checked_at": "2026-12-01"
+    },
+    "ruoyi-plus-react": {
+      "title": "plus-ui 6.X-React前端依赖与构建配置",
+      "url": "https://github.com/CrazyLionCat/plus-ui/blob/6.X-React/package.json",
+      "kind": "官方仓库或源码",
+      "checked_at": "2026-12-01"
+    },
+    "ruoyi-plus-response": {
+      "title": "RuoYi-Vue-Plus统一响应R源码",
+      "url": "https://github.com/dromara/RuoYi-Vue-Plus/blob/6.X/ruoyi-common/ruoyi-common-core/src/main/java/org/dromara/common/core/domain/R.java",
+      "kind": "官方仓库或源码",
+      "checked_at": "2026-12-01"
+    }
+  }
+}

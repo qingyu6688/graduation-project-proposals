@@ -1,0 +1,29 @@
+name: 选题与报告检查
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: 目录一致性与工具回归
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - name: 读取仓库
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: 配置Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: 运行工具回归测试
+        run: python -m unittest discover -s tests -v
+      - name: 检查100份报告与内部链接
+        run: python scripts/check_repository.py

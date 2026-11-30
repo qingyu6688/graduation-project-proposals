@@ -1,0 +1,668 @@
+{
+  "version": "1.3.0",
+  "updated_at": "2026-12-01",
+  "expected_count": 100,
+  "recommended": [
+    1,
+    2,
+    11,
+    14,
+    31,
+    41,
+    51,
+    61,
+    74,
+    81
+  ],
+  "categories": [
+    {
+      "id": "01",
+      "name": "校园服务",
+      "stack": "ruoyi_plus",
+      "sources": [
+        "mysql",
+        "asvs"
+      ],
+      "method": "以实际业务表单和角色职责为线索绘制流程，先确定状态、操作权限与异常分支，再实现记录、流转和追溯。流程是否可复核比页面数量更适合作为验收依据。"
+    },
+    {
+      "id": "02",
+      "name": "企业协作",
+      "stack": "ruoyi_plus",
+      "sources": [
+        "spring",
+        "mysql",
+        "openapi"
+      ],
+      "method": "将跨角色协作拆成可独立验证的业务事务，明确谁可以创建、审核、撤回和归档。保存业务事件与版本，利用数据库约束处理竞争写入，避免仅依赖前端按钮控制。"
+    },
+    {
+      "id": "03",
+      "name": "交易与履约",
+      "stack": "ruoyi_plus",
+      "sources": [
+        "mysql",
+        "http",
+        "asvs"
+      ],
+      "method": "围绕配额、库存、预约与核销等有限资源建立一致性约束，分别设计成功、超时、取消和补偿路径。采用本地模拟结算，先证明资源不会重复分配，再讨论吞吐量。"
+    },
+    {
+      "id": "04",
+      "name": "数据分析",
+      "stack": "python",
+      "sources": [
+        "pandas",
+        "sklearn"
+      ],
+      "method": "先定义数据字典、样本来源、缺失规则与评价口径，再建立简单对照。分析结论必须能回到输入记录；存在时间顺序的数据按时间划分，避免使用未来信息评估过去。"
+    },
+    {
+      "id": "05",
+      "name": "人工智能与检索",
+      "stack": "python",
+      "sources": [
+        "sklearn"
+      ],
+      "method": "先用规则、关键词或轻量模型形成可运行基线，再加入模型能力。预先划分开发与保留测试样本，记录错误类型、推理耗时和资源消耗，不把模型输出直接当作事实或标注答案。"
+    },
+    {
+      "id": "06",
+      "name": "测试与质量",
+      "stack": "python",
+      "sources": [
+        "http"
+      ],
+      "method": "准备可控制的示例应用与有意构造的缺陷，分别观察工具能否发现问题和会否误报。固定版本、种子与运行配置，将复现证据保存为可重复的输入和检查结果。"
+    },
+    {
+      "id": "07",
+      "name": "安全与隐私",
+      "stack": "java",
+      "sources": [
+        "asvs",
+        "openapi",
+        "mysql"
+      ],
+      "method": "从资产、角色、信任边界与数据生命周期建立威胁模型，在自建应用和合成数据上验证防护。以安全属性、失败场景和误报成本评价实现，不对未授权网站开展测试。"
+    },
+    {
+      "id": "08",
+      "name": "部署与运维",
+      "stack": "python",
+      "sources": [
+        "docker"
+      ],
+      "method": "使用少量本地服务复现运行故障，记录变更前后的日志、指标与时间线。先设计暂停、回滚和恢复，再实现自动化操作；将演练证据与控制逻辑分开保存。"
+    },
+    {
+      "id": "09",
+      "name": "桌面与开发工具",
+      "stack": "rust",
+      "sources": [
+        "sqlite"
+      ],
+      "method": "从单用户、本地文件和离线使用出发，先提供只读预览，再加入可确认、可撤回的写入操作。将路径边界、进程中断、资源占用和跨平台差异纳入核心设计。"
+    },
+    {
+      "id": "10",
+      "name": "物联网与时空应用",
+      "stack": "iot",
+      "sources": [],
+      "method": "首先用可重放的传感器或位置模拟数据完成闭环，区分事件发生时间和接收时间。算法与业务规则在固定场景中对比，选配硬件只用于验证接入，不作为完成基本版本的前提。"
+    }
+  ],
+  "stacks": {
+    "java": {
+      "label": "Java / Spring Boot",
+      "short": "Java",
+      "mode": "web",
+      "detail": "Spring Boot + MySQL；按控制层、服务层与数据层组织代码，业务事务和权限校验置于服务端。",
+      "reason": "已有Java基础、业务流程与事务约束较多时优先。",
+      "sources": [
+        "spring",
+        "mysql"
+      ]
+    },
+    "python": {
+      "label": "Python / FastAPI",
+      "short": "Python(FastAPI)",
+      "mode": "web",
+      "detail": "FastAPI + MySQL；通过类型化请求模型校验参数，分析与推理放在可单独评测的任务中。",
+      "reason": "数据处理、算法评测和模型调用较多时优先。",
+      "sources": [
+        "fastapi",
+        "mysql"
+      ]
+    },
+    "django": {
+      "label": "Python / Django REST framework",
+      "short": "Python(Django)",
+      "mode": "web",
+      "detail": "Django + Django REST framework + MySQL；复用ORM、迁移与后台管理能力，显式补齐对象级权限和事务。",
+      "reason": "表单、管理后台、审核和资料归档较多时适合。",
+      "sources": [
+        "drf",
+        "mysql"
+      ]
+    },
+    "node": {
+      "label": "Node.js / NestJS / TypeScript",
+      "short": "Node.js(TS)",
+      "mode": "web",
+      "detail": "NestJS + TypeScript + MySQL；以模块、服务和控制器组织后端，长任务放到独立执行器。",
+      "reason": "希望前后端共用TypeScript，或已有浏览器自动化与异步任务基础时适合。",
+      "sources": [
+        "nestjs",
+        "typescript",
+        "mysql"
+      ]
+    },
+    "go": {
+      "label": "Go / Gin",
+      "short": "Go",
+      "mode": "web",
+      "detail": "Gin + MySQL；路由与业务服务分离，为并发任务设置取消、超时、容量限制和持久化状态。",
+      "reason": "网关、监测、调度和传输服务较多且已有Go基础时适合。",
+      "sources": [
+        "gin",
+        "mysql"
+      ]
+    },
+    "dotnet": {
+      "label": "C# / ASP.NET Core",
+      "short": "C#",
+      "mode": "web",
+      "detail": "ASP.NET Core Web API + MySQL；采用依赖注入和分层服务，实施时核对ORM提供程序与数据库版本兼容性。",
+      "reason": "已有C#基础或偏企业业务系统时适合。",
+      "sources": [
+        "aspnet",
+        "mysql"
+      ]
+    },
+    "rust": {
+      "label": "Rust / Tauri",
+      "short": "Rust桌面",
+      "mode": "tauri",
+      "detail": "Rust stable + Tauri + SQLite；Vue或React界面通过受控命令访问本地服务，限制路径和资源占用。",
+      "reason": "本地文件操作、增量索引、资源控制与可恢复工具优先考虑。",
+      "sources": [
+        "tauri",
+        "rust",
+        "sqlite"
+      ]
+    },
+    "python_desktop": {
+      "label": "Python / PySide6",
+      "short": "Python桌面",
+      "mode": "qt",
+      "detail": "Python + PySide6 + SQLite；采用Qt原生界面，耗时任务移出界面线程，业务逻辑独立于窗口控件。",
+      "reason": "希望使用Python完成离线工具与数据处理，不单独开发Web前端时适合。",
+      "sources": [
+        "pyside",
+        "sqlite"
+      ]
+    },
+    "iot": {
+      "label": "Python / FastAPI / 模拟器",
+      "short": "Python仿真",
+      "mode": "web",
+      "detail": "FastAPI + MySQL + Python模拟器；设备接入按需选MQTT，路径场景采用图算法，数据可离线回放。",
+      "reason": "先用可复现模拟数据完成物联网或时空分析原型时适合。",
+      "sources": [
+        "fastapi",
+        "mysql"
+      ]
+    },
+    "ruoyi_plus": {
+      "label": "若依 Plus / RuoYi-Vue-Plus",
+      "short": "若依 Plus",
+      "mode": "web",
+      "framework": "ruoyi_plus",
+      "detail": "若依Plus管理底座；版本与配套前端见本仓库《若依Plus开发约定》。按本题角色、数据范围与业务约束配置公共能力，领域流程独立二次开发。",
+      "reason": "本合集的通用业务管理类统一采用此框架，复用基础能力并保留本题业务研究。",
+      "sources": [
+        "ruoyi-plus",
+        "ruoyi-plus-pom",
+        "mysql"
+      ],
+      "allowed_frontends": [
+        "ruoyi_vue",
+        "ruoyi_react"
+      ]
+    }
+  },
+  "component_libraries": {
+    "element_plus": {
+      "label": "Element Plus",
+      "framework": "vue",
+      "sources": [
+        "element-plus"
+      ]
+    },
+    "ant_design_vue": {
+      "label": "Ant Design Vue",
+      "framework": "vue",
+      "sources": [
+        "ant-design-vue"
+      ]
+    },
+    "naive_ui": {
+      "label": "Naive UI",
+      "framework": "vue",
+      "sources": [
+        "naive-ui"
+      ]
+    },
+    "ant_design": {
+      "label": "Ant Design",
+      "framework": "react",
+      "sources": [
+        "ant-design"
+      ]
+    },
+    "qt_widgets": {
+      "label": "Qt Widgets",
+      "framework": "qt",
+      "sources": [
+        "pyside"
+      ]
+    }
+  },
+  "frontends": {
+    "vue_element": {
+      "label": "Vue 3 + TypeScript + Vite + Element Plus",
+      "framework": "vue",
+      "language": "TypeScript",
+      "library": "element_plus",
+      "modes": [
+        "web",
+        "tauri"
+      ],
+      "sources": [
+        "vue",
+        "typescript",
+        "vite"
+      ],
+      "build_tool": "Vite"
+    },
+    "react_antd": {
+      "label": "React + TypeScript + Vite + Ant Design",
+      "framework": "react",
+      "language": "TypeScript",
+      "library": "ant_design",
+      "modes": [
+        "web",
+        "tauri"
+      ],
+      "sources": [
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "build_tool": "Vite"
+    },
+    "vue_antdv": {
+      "label": "Vue 3 + TypeScript + Vite + Ant Design Vue",
+      "framework": "vue",
+      "language": "TypeScript",
+      "library": "ant_design_vue",
+      "modes": [
+        "web",
+        "tauri"
+      ],
+      "sources": [
+        "vue",
+        "typescript",
+        "vite"
+      ],
+      "build_tool": "Vite"
+    },
+    "vue_naive": {
+      "label": "Vue 3 + TypeScript + Vite + Naive UI",
+      "framework": "vue",
+      "language": "TypeScript",
+      "library": "naive_ui",
+      "modes": [
+        "web",
+        "tauri"
+      ],
+      "sources": [
+        "vue",
+        "typescript",
+        "vite"
+      ],
+      "build_tool": "Vite"
+    },
+    "qt_widgets": {
+      "label": "PySide6 + Qt Widgets（Python原生桌面）",
+      "framework": "qt",
+      "language": "Python",
+      "library": "qt_widgets",
+      "modes": [
+        "qt"
+      ],
+      "sources": [
+        "pyside"
+      ],
+      "build_tool": "Qt工具链"
+    },
+    "ruoyi_vue": {
+      "label": "若依 Plus Vue前端 / Vue 3 + TypeScript + Element Plus + Vite",
+      "framework": "vue",
+      "language": "TypeScript",
+      "library": "element_plus",
+      "build_tool": "Vite",
+      "modes": [
+        "web"
+      ],
+      "backend_framework": "ruoyi_plus",
+      "sources": [
+        "ruoyi-plus-vue",
+        "vue",
+        "typescript"
+      ]
+    },
+    "ruoyi_react": {
+      "label": "若依 Plus React前端 / React + TypeScript + Ant Design + Umi Max",
+      "framework": "react",
+      "language": "TypeScript",
+      "library": "ant_design",
+      "build_tool": "Umi Max",
+      "modes": [
+        "web"
+      ],
+      "backend_framework": "ruoyi_plus",
+      "sources": [
+        "ruoyi-plus-react",
+        "react",
+        "typescript"
+      ]
+    }
+  },
+  "default_frontends": {
+    "web": [
+      "vue_element",
+      "react_antd",
+      "vue_antdv",
+      "vue_naive"
+    ],
+    "tauri": [
+      "vue_element",
+      "react_antd",
+      "vue_antdv",
+      "vue_naive"
+    ],
+    "qt": [
+      "qt_widgets"
+    ]
+  },
+  "support_module_profiles": {
+    "web": [
+      "settings",
+      "audit",
+      "dashboard",
+      "backup"
+    ],
+    "desktop": [
+      "diagnostics",
+      "resources",
+      "cleanup",
+      "native_backup",
+      "help"
+    ]
+  },
+  "support_module_templates": {
+    "settings": {
+      "name": "系统参数与基础字典",
+      "pages": [
+        "系统设置",
+        "字典与配置版本"
+      ],
+      "features": [
+        "配置时区分页和业务字典",
+        "校验参数范围并保存配置版本",
+        "查看变更人和生效时间",
+        "新增停用字典项并检查已有引用",
+        "配置消息保留和文件保留期限",
+        "恢复历史配置前预览影响并确认"
+      ],
+      "inputs": "允许修改的参数、字典项与生效范围",
+      "outputs": "受控配置与版本记录",
+      "acceptance": "非法参数不能生效，配置修改不覆盖历史业务快照。",
+      "priority": "必做",
+      "audience": "管理"
+    },
+    "audit": {
+      "name": "操作审计与异常处置",
+      "pages": [
+        "操作审计",
+        "异常处理台"
+      ],
+      "features": [
+        "记录关键操作对象与结果",
+        "按请求或业务编号定位失败",
+        "人工登记处理结论并保留原始错误",
+        "区分业务失败与系统故障并给出处理入口",
+        "保全问题证据并限制敏感日志查看权限"
+      ],
+      "inputs": "身份、操作事件、业务编号与脱敏错误",
+      "outputs": "可查询的审计与异常处理记录",
+      "acceptance": "越权或失败操作有记录，日志不含凭据，人工处理不覆盖原事件。",
+      "priority": "必做",
+      "audience": "管理"
+    },
+    "dashboard": {
+      "name": "业务统计与运行看板",
+      "pages": [
+        "业务概览",
+        "指标口径说明"
+      ],
+      "features": [
+        "按时间和业务状态统计数量",
+        "展示待处理失败及完成分布",
+        "从指标下钻到授权明细",
+        "展示不同角色授权范围内的待处理指标",
+        "解释空样本缺测和不可比统计"
+      ],
+      "inputs": "当前权限范围、日期和统计口径",
+      "outputs": "可复核指标与业务概览",
+      "acceptance": "统计分母明确，概览和下钻采用相同权限与过滤口径。",
+      "priority": "必做",
+      "audience": "管理"
+    },
+    "backup": {
+      "name": "数据备份与恢复演练",
+      "pages": [
+        "备份清单",
+        "隔离恢复验证"
+      ],
+      "features": [
+        "备份业务数据与配置快照",
+        "在临时环境演练恢复",
+        "核对恢复清单并导出差异",
+        "校验备份摘要并登记所需软件版本",
+        "恢复前预览目标与覆盖范围并取得确认"
+      ],
+      "inputs": "备份范围、虚构数据和隔离目标",
+      "outputs": "备份清单与恢复校验记录",
+      "acceptance": "不得直接恢复到未知或生产实例，恢复结果逐项核验。",
+      "priority": "可选扩展",
+      "audience": "管理"
+    },
+    "notifications": {
+      "name": "消息中心与待办提醒",
+      "pages": [
+        "消息中心",
+        "我的待办与通知偏好"
+      ],
+      "features": [
+        "订阅授权范围内的状态变化",
+        "对任务到期或失败产生去重提醒",
+        "查看已读未读并跳转处理对象",
+        "配置站内提醒偏好与免打扰时间",
+        "对消息批量已读并保留处理状态",
+        "通知跳转时重新检查业务对象权限"
+      ],
+      "inputs": "业务事件、接收范围、提醒期限与偏好",
+      "outputs": "站内消息、待办列表和处理入口",
+      "acceptance": "同事件提醒不重复，其他用户无权对象不出现在消息或链接中。",
+      "priority": "必做",
+      "audience": "全部"
+    },
+    "files": {
+      "name": "附件与证据文件管理",
+      "pages": [
+        "附件清单",
+        "证据预览与版本"
+      ],
+      "features": [
+        "限制附件类型大小并关联业务对象",
+        "预览下载时复查对象权限",
+        "按保留规则回收无引用临时文件",
+        "查看附件版本与上传人及摘要",
+        "按规则解绑或作废附件并保留操作记录",
+        "上传失败后清理无引用临时片段"
+      ],
+      "inputs": "上传文件、业务关联、版本与保留规则",
+      "outputs": "受限附件、摘要与关联清单",
+      "acceptance": "未授权访问被拒绝，已归档证据不被临时清理任务删除。",
+      "priority": "必做",
+      "audience": "全部"
+    },
+    "diagnostics": {
+      "name": "运行日志与错误排查",
+      "pages": [
+        "诊断日志",
+        "失败详情"
+      ],
+      "features": [
+        "记录脱敏错误与任务上下文",
+        "按任务追溯失败步骤",
+        "导出用户选定的诊断片段",
+        "区分不支持操作与真正执行失败",
+        "对日志保全和清理期限进行配置"
+      ],
+      "inputs": "本地任务编号、错误和日志选择",
+      "outputs": "诊断详情与受控日志文件",
+      "acceptance": "不采集无关目录，导出前可预览，秘密和个人路径按规则隐藏。",
+      "priority": "必做",
+      "audience": "全部"
+    },
+    "resources": {
+      "name": "执行资源与任务队列",
+      "pages": [
+        "任务队列",
+        "资源设置"
+      ],
+      "features": [
+        "限制并发任务与单任务资源",
+        "检查空间不足和文件占用",
+        "按顺序执行并支持受控取消",
+        "在启动前估算任务空间与输入大小",
+        "失败重试前重新校验输入版本",
+        "设置任务队列上限并解释拒绝原因"
+      ],
+      "inputs": "并发上限、工作目录状态与任务",
+      "outputs": "队列状态、资源提示与执行结果",
+      "acceptance": "队列不无限增长，资源不足有明确结果，取消不损坏原始文件。",
+      "priority": "必做",
+      "audience": "全部"
+    },
+    "cleanup": {
+      "name": "临时数据清理与操作保护",
+      "pages": [
+        "存储使用",
+        "清理预览与恢复清单"
+      ],
+      "features": [
+        "区分原始文件和可清理产物",
+        "执行前列出目标并要求确认",
+        "记录已清理与需保留的项目",
+        "清理前展示占用空间与引用关系",
+        "对可恢复操作生成恢复清单并处理冲突"
+      ],
+      "inputs": "缓存目录、保留期限和人工确认",
+      "outputs": "清理计划与操作结果",
+      "acceptance": "不得删除授权范围外或仍被引用的来源，取消清理不改变文件。",
+      "priority": "必做",
+      "audience": "全部"
+    },
+    "native_backup": {
+      "name": "配置与索引迁移",
+      "pages": [
+        "配置导出",
+        "导入与恢复检查"
+      ],
+      "features": [
+        "导出不含秘密的配置清单",
+        "校验版本后导入到新工作区",
+        "发现路径失效时重新绑定来源",
+        "导入前预览配置差异并选择保留项",
+        "迁移失败时保留原工作区和已验证配置"
+      ],
+      "inputs": "配置快照、索引版本和新目录",
+      "outputs": "迁移结果与需重建项目",
+      "acceptance": "不把旧机器绝对路径当作有效授权，敏感值不进入迁移文件。",
+      "priority": "可选扩展",
+      "audience": "全部"
+    },
+    "help": {
+      "name": "使用指引与样例验证",
+      "pages": [
+        "首次使用",
+        "样例与常见问题"
+      ],
+      "features": [
+        "提供可重新生成的演示样例",
+        "解释每种任务状态与错误处理",
+        "在独立目录运行样例自检",
+        "提供键盘可达的帮助与错误说明入口"
+      ],
+      "inputs": "虚构样例、工具版本与用户操作",
+      "outputs": "自检结果与使用说明",
+      "acceptance": "样例不写入用户真实目录，自检不能修改已有业务文件。",
+      "priority": "可选扩展",
+      "audience": "全部"
+    }
+  },
+  "ruoyi_general_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    33,
+    36,
+    39,
+    48,
+    63,
+    68
+  ],
+  "repository_url": "https://github.com/qingyu6688/graduation-project-proposals"
+}

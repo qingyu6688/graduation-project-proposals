@@ -1,0 +1,16 @@
+# 本地凭据与个人配置
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+
+# 缓存、临时产物与交付压缩包
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+.DS_Store
+Thumbs.db

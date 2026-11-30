@@ -1,0 +1,325 @@
+"""验证目录约束与链接检查的正反向行为。"""
+
+from __future__ import annotations
+
+import copy
+import re
+import tempfile
+import unittest
+from dataclasses import replace
+from pathlib import Path
+
+from scripts.build_catalog import (
+    ROOT, expected_outputs, function_path, load_catalog, parse_tables,
+    render_interface, report_path, validate_catalog,
+)
+from scripts.content_options import functional_modules_for, support_modules
+from scripts.check_repository import (
+    check_function_traceability, check_generation, check_target, heading_anchors, visible_markdown,
+)
+from scripts.package_repository import package_files
+
+
+class CatalogTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.config, cls.sources, cls.topics = load_catalog(ROOT)
+
+    def assert_invalid(self, topics: list, text: str) -> None:
+        with self.assertRaisesRegex(ValueError, text):
+            validate_catalog(self.config, self.sources, topics)
+
+    def test_has_exactly_one_report_per_topic(self) -> None:
+        outputs = expected_outputs(ROOT)
+        reports = [path for path in outputs if path.parts[0] == "开题报告"
+                   and path.name != "目录.md"]
+        self.assertEqual(len(reports), 100)
+        self.assertEqual(len(outputs), 214)
+        self.assertEqual(len([path for path in outputs if path.parts[0] == "功能清单"]), 100)
+
+    def test_missing_id_is_rejected(self) -> None:
+        self.assert_invalid(self.topics[:-1], "连续")
+
+    def test_duplicate_title_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[1] = replace(changed[1], title=changed[0].title)
+        self.assert_invalid(changed, "重复")
+
+    def test_empty_problem_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], problem=" ")
+        self.assert_invalid(changed, "文字字段")
+
+    def test_duplicate_implementation_path_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[1] = replace(changed[1], approach=changed[0].approach)
+        self.assert_invalid(changed, "具体实现路径")
+
+    def test_unknown_reference_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], refs=["missing-reference"])
+        self.assert_invalid(changed, "参考资料")
+
+    def test_unknown_stack_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], stack="unknown")
+        self.assert_invalid(changed, "技术路线")
+
+    def test_invalid_filename_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], title="非法/路径")
+        self.assert_invalid(changed, "文件名")
+
+    def test_each_topic_has_three_different_tables(self) -> None:
+        for topic in self.topics:
+            with self.subTest(topic=topic.id):
+                names = [name for name, _ in parse_tables(topic)]
+                self.assertEqual(len(set(names)), 3)
+
+    def test_rendering_is_deterministic(self) -> None:
+        self.assertEqual(expected_outputs(ROOT), expected_outputs(ROOT))
+
+    def test_unknown_alternative_stack_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], stack_options=[changed[0].stack, "unknown"])
+        self.assert_invalid(changed, "技术候选")
+
+    def test_recommended_stack_must_be_first(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], stack_options=["django", "java"])
+        self.assert_invalid(changed, "第一技术候选")
+
+    def test_each_topic_has_applicable_technology_choices(self) -> None:
+        for topic in self.topics:
+            with self.subTest(topic=topic.id):
+                if topic.framework == "ruoyi_plus":
+                    self.assertEqual(topic.stack_options, ["ruoyi_plus"])
+                    self.assertEqual(topic.frontend_options, ["ruoyi_vue", "ruoyi_react"])
+                    continue
+                self.assertGreaterEqual(len(topic.stack_options), 2)
+                languages = set(topic.stack_options)
+                self.assertTrue(languages.intersection({"python", "django", "python_desktop", "iot"}))
+
+    def test_all_project_names_use_management_system_suffix(self) -> None:
+        self.assertEqual(len({topic.title for topic in self.topics}), 100)
+        self.assertTrue(all(topic.title.endswith("管理系统") for topic in self.topics))
+
+    def test_nonconforming_project_name_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], title="校园报修工具")
+        self.assert_invalid(changed, "管理系统")
+
+    def test_general_management_projects_use_ruoyi_plus(self) -> None:
+        actual = {topic.id for topic in self.topics if topic.framework == "ruoyi_plus"}
+        self.assertEqual(actual, set(self.config["ruoyi_general_ids"]))
+        self.assertEqual(len(actual), 36)
+
+    def test_general_management_cannot_switch_to_plain_backend(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], stack="java", stack_options=["java"])
+        self.assert_invalid(changed, "管理底座")
+
+    def test_ruoyi_requires_paired_frontend(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], frontend="react_antd", frontend_options=["react_antd"])
+        self.assert_invalid(changed, "配套前端")
+
+    def test_ruoyi_react_keeps_upstream_build_tool(self) -> None:
+        changed = copy.deepcopy(self.config)
+        changed["frontends"]["ruoyi_react"]["build_tool"] = "Vite"
+        with self.assertRaisesRegex(ValueError, "Umi Max"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_domain_work_is_not_claimed_as_builtin_framework(self) -> None:
+        modules = functional_modules_for(self.topics[0], self.config)
+        business = [item for item in modules if item["kind"] != "公共支撑"]
+        self.assertTrue(all(item["implementation"] == "业务二次开发" for item in business))
+        self.assertEqual(modules[0]["implementation"], "框架复用＋业务配置")
+
+    def test_specialist_projects_keep_their_technology(self) -> None:
+        self.assertEqual(self.topics[40].stack, "python")
+        self.assertEqual(self.topics[80].stack, "rust")
+        self.assertFalse(self.topics[40].framework)
+        self.assertFalse(self.topics[80].framework)
+
+    def test_react_cannot_use_element_plus(self) -> None:
+        changed = copy.deepcopy(self.config)
+        changed["frontends"]["react_antd"]["library"] = "element_plus"
+        with self.assertRaisesRegex(ValueError, "组件库"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_vue_cannot_use_react_ant_design(self) -> None:
+        changed = copy.deepcopy(self.config)
+        changed["frontends"]["vue_element"]["library"] = "ant_design"
+        with self.assertRaisesRegex(ValueError, "组件库"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_web_frontends_use_typescript(self) -> None:
+        changed = copy.deepcopy(self.config)
+        changed["frontends"]["react_antd"]["language"] = "JavaScript"
+        with self.assertRaisesRegex(ValueError, "TypeScript"):
+            validate_catalog(changed, self.sources, self.topics)
+
+    def test_native_python_cannot_select_web_ui(self) -> None:
+        changed = list(self.topics)
+        changed[54] = replace(changed[54], frontend="vue_element", frontend_options=["vue_element"])
+        self.assert_invalid(changed, "运行形态")
+
+    def test_unknown_frontend_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], frontend="unknown", frontend_options=["unknown"])
+        self.assert_invalid(changed, "未知前端")
+
+    def test_each_topic_has_complete_functional_scope(self) -> None:
+        for topic in self.topics:
+            with self.subTest(topic=topic.id):
+                modules = functional_modules_for(topic, self.config)
+                self.assertGreaterEqual(len(modules), 10)
+                self.assertGreaterEqual(sum(len(item["features"]) for item in modules), 30)
+                self.assertEqual(len({item["name"] for item in modules}), len(modules))
+                self.assertTrue(any(item["priority"] == "可选扩展" for item in modules))
+                for item in modules:
+                    self.assertTrue(item["pages"])
+                    for key in ("roles", "inputs", "outputs", "acceptance"):
+                        self.assertTrue(item[key].strip())
+
+    def test_missing_function_points_are_rejected(self) -> None:
+        changed = list(self.topics)
+        modules = copy.deepcopy(changed[0].functional_modules)
+        modules[0]["features"] = ["仅有一个功能点"]
+        changed[0] = replace(changed[0], functional_modules=modules)
+        self.assert_invalid(changed, "三个不同功能点")
+
+    def test_wrong_module_name_is_rejected(self) -> None:
+        changed = list(self.topics)
+        modules = copy.deepcopy(changed[0].functional_modules)
+        modules[0]["name"] = "与研究内容无关的模块"
+        changed[0] = replace(changed[0], functional_modules=modules)
+        self.assert_invalid(changed, "一一对应")
+
+    def test_missing_module_inputs_are_rejected(self) -> None:
+        changed = list(self.topics)
+        modules = copy.deepcopy(changed[0].functional_modules)
+        modules[0]["inputs"] = ""
+        changed[0] = replace(changed[0], functional_modules=modules)
+        self.assert_invalid(changed, "缺少inputs")
+
+    def test_python_desktop_uses_native_calling_convention(self) -> None:
+        interface = render_interface(self.topics[54], self.config["stacks"]["python_desktop"])
+        self.assertIn("PySide6", interface)
+        self.assertNotIn("Tauri", interface)
+        self.assertNotIn("/api/v1/", interface)
+
+    def test_original_five_module_identifiers_are_preserved(self) -> None:
+        for topic in self.topics:
+            first, last = support_modules(topic, self.config)
+            expected = [first["name"], *topic.modules, last["name"]]
+            actual = [item["name"] for item in functional_modules_for(topic, self.config)[:5]]
+            self.assertEqual(actual, expected)
+
+    def test_missing_additional_business_scope_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], additional_modules=[])
+        self.assert_invalid(changed, "补充业务")
+
+    def test_additional_module_requires_scope_level(self) -> None:
+        changed = list(self.topics)
+        modules = copy.deepcopy(changed[0].additional_modules)
+        modules[0]["priority"] = "随意"
+        changed[0] = replace(changed[0], additional_modules=modules)
+        self.assert_invalid(changed, "范围等级")
+
+    def test_unknown_support_capability_is_rejected(self) -> None:
+        changed = list(self.topics)
+        changed[0] = replace(changed[0], capabilities=["unknown"])
+        self.assert_invalid(changed, "未知支撑能力")
+
+    def test_duplicate_full_scope_module_is_rejected(self) -> None:
+        changed = list(self.topics)
+        modules = copy.deepcopy(changed[0].additional_modules)
+        modules[0]["name"] = changed[0].modules[0]
+        changed[0] = replace(changed[0], additional_modules=modules)
+        self.assert_invalid(changed, "重复功能模块")
+
+    def test_file_support_only_appears_when_applicable(self) -> None:
+        names = {item["name"] for item in functional_modules_for(self.topics[0], self.config)}
+        other = {item["name"] for item in functional_modules_for(self.topics[60], self.config)}
+        self.assertIn("附件与证据文件管理", names)
+        self.assertNotIn("附件与证据文件管理", other)
+
+    def test_full_sheets_match_reports_and_have_unique_feature_ids(self) -> None:
+        outputs = expected_outputs(ROOT)
+        self.assertEqual(check_function_traceability(outputs), [])
+        for topic in self.topics:
+            sheet = outputs[function_path(topic, self.config)]
+            report = outputs[report_path(topic, self.config)]
+            identifiers = re.findall(r"^- \[ \] (\d{3}-M\d{2}-F\d{2})：", sheet, re.MULTILINE)
+            expected = sum(len(item["features"]) for item in functional_modules_for(topic, self.config))
+            self.assertEqual(len(identifiers), expected)
+            self.assertTrue(all(value in report for value in identifiers))
+
+    def test_missing_feature_id_is_detected(self) -> None:
+        outputs = expected_outputs(ROOT)
+        path = function_path(self.topics[0], self.config)
+        outputs[path] = outputs[path].replace("001-M01-F01", "丢失编号", 1)
+        self.assertTrue(check_function_traceability(outputs))
+
+
+class LinkTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.source = self.root / "来源.md"
+        self.source.write_text("# 来源\n", encoding="utf-8")
+        self.target = self.root / "中文 文件.md"
+        self.target.write_text("# 中文标题\n\n## 重复\n\n## 重复\n", encoding="utf-8")
+
+    def test_encoded_chinese_path_and_anchor_are_valid(self) -> None:
+        self.assertIsNone(check_target(self.source, "中文%20文件.md#中文标题", self.root))
+
+    def test_missing_file_is_reported(self) -> None:
+        self.assertIn("不存在", check_target(self.source, "缺失.md", self.root) or "")
+
+    def test_missing_anchor_is_reported(self) -> None:
+        self.assertIn("锚点", check_target(self.source, "中文%20文件.md#缺失", self.root) or "")
+
+    def test_repository_escape_is_reported(self) -> None:
+        self.assertIn("越出", check_target(self.source, "../outside.md", self.root) or "")
+
+    def test_external_links_are_not_fetched(self) -> None:
+        self.assertIsNone(check_target(self.source, "https://example.org/no-network", self.root))
+
+    def test_duplicate_heading_suffix_is_valid(self) -> None:
+        anchors = heading_anchors(self.target.read_text(encoding="utf-8"))
+        self.assertIn("重复-1", anchors)
+
+    def test_links_inside_code_are_ignored(self) -> None:
+        content = "# 标题\n```md\n[伪链接](不存在.md)\n```\n`[伪链接](不存在.md)`\n[真链接](来源.md)\n"
+        visible = visible_markdown(content)
+        self.assertNotIn("不存在.md", visible)
+        self.assertIn("[真链接](来源.md)", visible)
+
+    def test_generation_drift_and_stale_report_are_reported(self) -> None:
+        output = Path("README.md")
+        (self.root / output).write_text("旧内容\n", encoding="utf-8")
+        report_dir = self.root / "开题报告"
+        report_dir.mkdir()
+        (report_dir / "旧题.md").write_text("# 旧题\n", encoding="utf-8")
+        errors = check_generation(self.root, {output: "新内容\n"})
+        self.assertEqual(len(errors), 2)
+        self.assertTrue(any("不同步" in error for error in errors))
+        self.assertTrue(any("旧文件" in error for error in errors))
+
+    def test_packaging_excludes_secrets_and_caches(self) -> None:
+        for name in ("README.md", "docs/说明.md", "功能清单/001-功能.md", "docs/.env", "dist/历史.zip",
+                     ".git/config", "scripts/__pycache__/module.pyc"):
+            path = self.root / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("测试内容", encoding="utf-8")
+        included = {path.relative_to(self.root).as_posix() for path in package_files(self.root)}
+        self.assertEqual(included, {"README.md", "docs/说明.md", "功能清单/001-功能.md"})
+
+
+if __name__ == "__main__":
+    unittest.main()
