@@ -390,18 +390,24 @@ def render_report(topic: Topic, config: dict, source_file: dict) -> str:
     ))
 
 
-def topic_table(topics: list[Topic], config: dict, relative_to: Path = Path()) -> str:
-    rows = ["| 编号 | 选题 | 前端 / 界面 | 后端 / 核心实现 | 难度 | 预计开发周期 | 开题报告 | 完整功能清单 |",
-            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+def topic_table(
+    topics: list[Topic], config: dict, relative_to: Path = Path(), *, compact: bool = False,
+) -> str:
+    headers = ["编号", "选题名称" if compact else "选题"]
+    if not compact:
+        headers.extend(("前端 / 界面", "后端 / 核心实现", "难度", "预计开发周期"))
+    headers.extend(("开题报告", "完整功能清单"))
+    rows = ["| " + " | ".join(headers) + " |", "| " + " | ".join("---" for _ in headers) + " |"]
     for topic in topics:
         # 方向目录与功能清单不在同一目录分支，需要按当前文档位置计算相对路径。
         report = Path(os.path.relpath(report_path(topic, config), relative_to)).as_posix()
         functions = Path(os.path.relpath(function_path(topic, config), relative_to)).as_posix()
-        frontend = frontend_for(topic, config)["label"]
-        backend = stack_for(topic, config)["label"]
-        rows.append(f"| {topic.id:03d} | {topic.title} | {frontend} | {backend} | "
-                    f"{LEVELS[topic.level]} | {CORE_WEEKS[topic.level]} | "
-                    f"[开题报告]({report}) | [完整功能清单]({functions}) |")
+        cells = [f"{topic.id:03d}", topic.title]
+        if not compact:
+            cells.extend((frontend_for(topic, config)["label"], stack_for(topic, config)["label"],
+                          LEVELS[topic.level], CORE_WEEKS[topic.level]))
+        cells.extend((f"[开题报告]({report})", f"[完整功能清单]({functions})"))
+        rows.append("| " + " | ".join(cells) + " |")
     return "\n".join(rows)
 
 
@@ -412,7 +418,7 @@ def render_readme_intro(topics: list[Topic], config: dict) -> str:
              f"版本 **{config['version']}** · 更新 **{config['updated_at']}** · [使用许可](LICENSE.md) · [最新版下载]({config['repository_url']}/releases/latest)", "",
              "[选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)", "",
              f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。", "",
-             "表格列出推荐的前端、后端、难度与预计开发周期，候选组合见对应报告。周期为单人完成核心功能的估算，另留测试、论文和答辩时间，完整14周计划见报告。桌面选题按界面与本地核心技术展示。", "",
+             "首页按类型列出选题与资料链接；前后端技术栈、难度及预计开发周期可在下方折叠索引的匹配清单和对应报告中查看。", "",
              "> 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。", ""]
     return "\n".join(lines)
 
@@ -421,7 +427,7 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
     selected = [topic for topic in topics if topic.id in config["recommended"]]
     lines = ["## 更多浏览方式", "", "<details>", "<summary>优先考虑的10题</summary>", "",
              "结合单人可完成性、可复现性和答辩展示空间选择，具体范围仍需导师确认。", "",
-             topic_table(selected, config), "", "</details>", "",
+             topic_table(selected, config, compact=True), "", "</details>", "",
              "<details>", "<summary>按原有10个业务方向浏览</summary>", "",
              render_direction_index(topics, config), "", "</details>", ""]
     return "\n".join(lines)
@@ -465,7 +471,7 @@ def render_readme(topics: list[Topic], config: dict) -> str:
     return "\n".join((
         render_readme_intro(topics, config), render_readme_filters(topics, config),
         render_type_navigation(topics, config),
-        render_grouped_catalog(topics, config, partial(topic_table, config=config)),
+        render_grouped_catalog(topics, config, partial(topic_table, config=config, compact=True)),
         render_readme_extras(topics, config), render_readme_resources(),
     ))
 

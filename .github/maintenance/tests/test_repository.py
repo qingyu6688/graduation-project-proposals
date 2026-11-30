@@ -23,7 +23,7 @@ from scripts.build_catalog import (
 from scripts.homepage import (
     COMBINATION_INDEX_PATH, SEARCH_INDEX_PATH, build_combination_groups, build_index_groups,
     build_typed_combination_groups,
-    render_combination_navigation, render_grouped_catalog, render_quick_index,
+    render_combination_navigation, render_quick_index,
     topics_for_homepage_group,
 )
 from scripts.content_options import frontend_for, functional_modules_for, stack_key_for, support_modules
@@ -346,15 +346,23 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(check_function_traceability(outputs))
 
     def test_homepage_has_one_row_and_two_direct_links_per_topic(self) -> None:
-        catalog = render_grouped_catalog(
-            self.topics, self.config, lambda selected: topic_table(selected, self.config))
+        readme = expected_outputs(ROOT)[Path("README.md")]
+        catalog, extras = readme.split("## 更多浏览方式", 1)
         rows = re.findall(r"^\| (\d{3}) \| (.+)$", catalog, re.MULTILINE)
         self.assertEqual(len(rows), 100)
         self.assertEqual({int(identifier) for identifier, _ in rows}, set(range(1, 101)))
-        by_id = {int(identifier): row for identifier, row in rows}
-        for topic in self.topics:
-            self.assertIn(f"[开题报告]({report_path(topic, self.config).as_posix()})", by_id[topic.id])
-            self.assertIn(f"[完整功能清单]({function_path(topic, self.config).as_posix()})", by_id[topic.id])
+        recommended = re.findall(r"^\| (\d{3}) \| (.+)$", extras, re.MULTILINE)
+        self.assertEqual([int(identifier) for identifier, _ in recommended], self.config["recommended"])
+        headers = re.findall(r"^\| 编号 \|.*$", readme, re.MULTILINE)
+        self.assertEqual(headers, ["| 编号 | 选题名称 | 开题报告 | 完整功能清单 |"] * 10)
+        by_id = {topic.id: topic for topic in self.topics}
+        for identifier, row in rows + recommended:
+            with self.subTest(topic=identifier):
+                topic = by_id[int(identifier)]
+                cells = [cell.strip() for cell in row.strip("|").split("|")]
+                self.assertEqual(cells, [topic.title,
+                                        f"[开题报告]({report_path(topic, self.config).as_posix()})",
+                                        f"[完整功能清单]({function_path(topic, self.config).as_posix()})"])
 
     def test_homepage_separates_analysis_application_and_simulation(self) -> None:
         groups = {group["key"]: {topic.id for topic in topics_for_homepage_group(self.topics, group)}
@@ -365,24 +373,28 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn(41, groups["analysis"])
         self.assertEqual(len(groups["management"]), 36)
 
-    def test_homepage_comparison_metadata_matches_reports(self) -> None:
+    def test_index_comparison_metadata_matches_reports(self) -> None:
         outputs = expected_outputs(ROOT)
-        catalog = render_grouped_catalog(
-            self.topics, self.config, lambda selected: topic_table(selected, self.config))
-        rows = {int(match[0]): match[1] for match in re.findall(
-            r"^\| (\d{3}) \| (.+)$", catalog, re.MULTILINE)}
-        for topic in self.topics:
-            with self.subTest(topic=topic.id):
-                cells = [cell.strip() for cell in rows[topic.id].strip("|").split("|")]
-                self.assertEqual(len(cells), 7)
-                self.assertTrue(all(cells))
-                report = outputs[report_path(topic, self.config)]
-                self.assertIn(f"| 推荐前端或界面 | {cells[1]} |", report)
-                self.assertIn(f"| 推荐后端或桌面实现 | {cells[2]} |", report)
-                self.assertIn(f"| 预计难度 | {cells[3]} |", report)
-                self.assertIn(f"| 核心实现估算 | {cells[4]}，另留", report)
+        by_id = {topic.id: topic for topic in self.topics}
+        for path, expected_count in ((SEARCH_INDEX_PATH, 300), (COMBINATION_INDEX_PATH, 200)):
+            rows = re.findall(r"^\| (\d{3}) \| (.+)$", outputs[Path(path)], re.MULTILINE)
+            self.assertEqual(len(rows), expected_count)
+            self.assertEqual({int(identifier) for identifier, _ in rows}, set(range(1, 101)))
+            for identifier, row in rows:
+                with self.subTest(index=path, topic=identifier):
+                    topic = by_id[int(identifier)]
+                    cells = [cell.strip() for cell in row.strip("|").split("|")]
+                    self.assertEqual(len(cells), 7)
+                    self.assertEqual(cells[0], topic.title)
+                    self.assertTrue(all(cells))
+                    report = outputs[report_path(topic, self.config)]
+                    self.assertIn(f"| 推荐前端或界面 | {cells[1]} |", report)
+                    self.assertIn(f"| 推荐后端或桌面实现 | {cells[2]} |", report)
+                    self.assertIn(f"| 预计难度 | {cells[3]} |", report)
+                    self.assertIn(f"| 核心实现估算 | {cells[4]}，另留", report)
+                    self.assert_index_row_links(topic, row)
 
-    def test_homepage_comparison_uses_selected_ruoyi_react_frontend(self) -> None:
+    def test_comparison_table_uses_selected_ruoyi_react_frontend(self) -> None:
         topic = replace(self.topics[0], frontend="ruoyi_react")
         table = topic_table([topic], self.config)
         self.assertIn("React + TypeScript + Ant Design + Umi Max", table)
