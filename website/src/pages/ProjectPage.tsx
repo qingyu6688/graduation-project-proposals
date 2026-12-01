@@ -34,9 +34,9 @@ function ProjectOverview({ project }: { project: Project }): JSX.Element {
   </article>;
 }
 
-interface Props { id: number | null; saved: boolean; onSave: (id: number) => void; temporary: boolean }
+interface Props { id: number | null; saved: boolean; onSave: (id: number) => void; temporary: boolean; selection: Project[] }
 
-export default function ProjectPage({ id, saved, onSave, temporary }: Props): JSX.Element {
+export default function ProjectPage({ id, saved, onSave, temporary, selection }: Props): JSX.Element {
   const project = projects.find((item) => item.id === id);
   const [message, setMessage] = useState('');
   const heading = useRef<HTMLHeadingElement>(null);
@@ -60,7 +60,7 @@ export default function ProjectPage({ id, saved, onSave, temporary }: Props): JS
         <button className="button button-quiet" onClick={(): void => { void copyLink(); }}><LinkSimple size={19} />复制项目链接</button><span role="status">{message}</span></div>
       {temporary && <p className="storage-notice" role="status">当前浏览器未开放本地存储，收藏仅在本页保留。</p>}
     </header>
-    <ProjectNavigation project={project} current="overview" />
+    <ProjectNavigation project={project} current="overview" selection={selection} />
     <div className="reader-layout"><aside className="reader-sidebar"><p><List size={19} /> 项目概览</p><Contents /><SiteLink className="reader-back" href="#catalog">返回选题目录</SiteLink></aside>
       <div className="reader-content"><details className="reader-mobile-contents"><summary>项目概览<CaretDown size={18} /></summary><Contents /></details>
         <ProjectOverview project={project} /><div className="reader-end"><span>继续查看开题报告与完整功能清单。</span><SiteLink href="#catalog">返回选题目录</SiteLink></div>

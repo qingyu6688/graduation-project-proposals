@@ -6,6 +6,7 @@ import { downloadMarkdown } from '../utils/download';
 import { projects } from '../utils/catalog';
 import { restorePosition } from '../utils/navigation';
 import type { DocumentContent, DocumentHeading } from '../types/document';
+import type { Project } from '../types/catalog';
 import { MarkdownDocument } from '../components/MarkdownDocument';
 import { SiteLink } from '../components/SiteLink';
 import { ProjectNavigation } from '../components/ProjectNavigation';
@@ -15,7 +16,7 @@ function Contents({ headings }: { headings: DocumentHeading[] }): JSX.Element {
     <a key={heading.id} className={heading.depth === 3 ? 'subheading' : ''} href={`#${heading.id}`}>{heading.title}</a>)}</nav>;
 }
 
-function DocumentBody({ content }: { content: DocumentContent }): JSX.Element {
+function DocumentBody({ content, selection }: { content: DocumentContent; selection: Project[] }): JSX.Element {
   const [message, setMessage] = useState('');
   const heading = useRef<HTMLHeadingElement>(null);
   const project = projects.find((item) => item.id === content.project);
@@ -40,7 +41,7 @@ function DocumentBody({ content }: { content: DocumentContent }): JSX.Element {
         <button className="button button-quiet" onClick={(): void => { void copyLink(); }}><LinkSimple size={19} /> 复制阅读链接</button>
         <span role="status">{message}</span></div>
     </header>
-    {project && <ProjectNavigation project={project} current={content.kind === 'report' ? 'report' : 'functions'} />}
+    {project && <ProjectNavigation project={project} current={content.kind === 'report' ? 'report' : 'functions'} selection={selection} />}
     <div className="reader-layout">
       <aside className="reader-sidebar"><p><List size={19} /> 本篇目录</p><Contents headings={headings} />
         <SiteLink className="reader-back" href="#catalog">返回选题目录</SiteLink></aside>
@@ -52,7 +53,7 @@ function DocumentBody({ content }: { content: DocumentContent }): JSX.Element {
   </main>;
 }
 
-export default function DocumentReader({ id }: { id: string }): JSX.Element {
+export default function DocumentReader({ id, selection }: { id: string; selection: Project[] }): JSX.Element {
   const [content, setContent] = useState<DocumentContent | null>(null);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -68,5 +69,5 @@ export default function DocumentReader({ id }: { id: string }): JSX.Element {
     {known && <button className="button button-primary" onClick={(): void => { setFailed(false); setAttempt(attempt + 1); }}>重新加载</button>}
     <SiteLink className="button button-outline" href="#catalog">返回选题目录</SiteLink></main>;
   if (!content) return <main className="reader-page shell loading-state" role="status"><CircleNotch size={24} /> 正在打开完整资料…</main>;
-  return <DocumentBody content={content} />;
+  return <DocumentBody content={content} selection={selection} />;
 }

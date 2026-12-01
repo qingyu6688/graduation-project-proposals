@@ -1,5 +1,5 @@
 import data from '../data/catalog.json';
-import type { Filters, Project, ProjectType } from '../types/catalog';
+import type { Filters, Project, ProjectNeighbors, ProjectType } from '../types/catalog';
 
 export const projects: Project[] = data.topics;
 export const projectTypes: ProjectType[] = data.types;
@@ -62,6 +62,16 @@ export function pageProjects(selected: Project[], page: number): { items: Projec
   const pages = Math.max(1, Math.ceil(selected.length / PAGE_SIZE));
   const current = Math.max(1, Math.min(page, pages));
   return { items: selected.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE), page: current, pages };
+}
+
+export function getProjectNeighbors(id: number, selected: readonly Project[]): ProjectNeighbors {
+  const index = selected.findIndex((project) => project.id === id);
+  return {
+    position: index + 1,
+    total: selected.length,
+    previous: index > 0 ? selected[index - 1] : null,
+    next: index >= 0 && index < selected.length - 1 ? selected[index + 1] : null,
+  };
 }
 
 export function parseFavorites(value: string | null): number[] {

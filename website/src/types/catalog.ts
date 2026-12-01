@@ -31,6 +31,13 @@ export interface ProjectType {
   count: number;
 }
 
+export interface ProjectNeighbors {
+  position: number;
+  total: number;
+  previous: Project | null;
+  next: Project | null;
+}
+
 export interface ProjectModule {
   name: string;
   roles: string;

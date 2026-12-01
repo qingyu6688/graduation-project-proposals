@@ -1,5 +1,12 @@
 import { projects } from './catalog';
-import type { PageRoute } from '../types/route';
+import type { PageRoute, ProjectSection } from '../types/route';
+import type { Project } from '../types/catalog';
+
+export function projectSectionHref(project: Project, section: ProjectSection): string {
+  if (section === 'report') return project.reportUrl;
+  if (section === 'functions') return project.functionsUrl;
+  return `?project=${project.id}`;
+}
 
 export function readPageRoute(search: string): PageRoute {
   const params = new URLSearchParams(search.split('#')[0]);
