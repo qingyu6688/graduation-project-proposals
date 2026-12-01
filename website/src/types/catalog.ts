@@ -1,3 +1,5 @@
+import type { ModuleDesign } from './modules';
+
 export interface Project {
   id: number;
   title: string;
@@ -49,6 +51,7 @@ export interface ProjectModule {
   priority: string;
   kind: string;
   implementation?: string;
+  design: ModuleDesign;
 }
 
 export interface Filters {

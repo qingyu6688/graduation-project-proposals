@@ -1,5 +1,5 @@
 {
-  "version": "1.14.3",
+  "version": "1.15.0",
   "documents": [
     {
       "id": "library",
@@ -1853,6 +1853,18 @@
       "id": "resources",
       "title": "补充资料目录",
       "path": ".github/resources/资料目录.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-9c718d856609",
+      "title": "功能模块增强设计",
+      "path": "website/docs/功能模块增强设计.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-e67f2f42c101",
+      "title": "功能清单使用指南",
+      "path": "website/docs/功能清单使用指南.md",
       "aliases": []
     },
     {

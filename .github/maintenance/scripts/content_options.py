@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from typing import TYPE_CHECKING
+from scripts.implementation_guides import module_design, render_design
 
 if TYPE_CHECKING:
     from scripts.build_catalog import Topic
@@ -247,6 +248,8 @@ def render_function_scope(topic: Topic, config: dict, standalone: bool = False) 
         lines.extend(("", f"**输入：** {item['inputs']}。", "",
                       f"**输出：** {item['outputs']}。", "",
                       f"**验收条件：** {item['acceptance']}", ""))
+        if standalone:
+            lines.append(render_design(module_design(topic, config, item, index - 1)))
     return "\n".join(lines)
 
 

@@ -16,6 +16,7 @@ if str(MAINTENANCE_ROOT) not in sys.path:
 from scripts.build_catalog import CORE_WEEKS, LEVELS, Topic, category_for, function_path, load_catalog, report_path, stack_for
 from scripts.content_options import frontend_for, functional_modules_for
 from scripts.homepage import build_index_groups, topics_for_homepage_group
+from scripts.implementation_guides import enrich_modules
 
 
 def website_outputs() -> dict[Path, str]:
@@ -29,7 +30,7 @@ def website_outputs() -> dict[Path, str]:
     for topic in topics:
         modules = functional_modules_for(topic, config)
         summaries.append(topic_summary(topic, config, groups, by_type[topic.id], modules))
-        details[str(topic.id)] = modules
+        details[str(topic.id)] = enrich_modules(topic, config, modules)
     catalog = {"repository": config["repository_url"], "updatedAt": config["updated_at"],
                "types": kinds, "topics": summaries,
                "moduleCount": sum(len(modules) for modules in details.values()),

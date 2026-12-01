@@ -4,6 +4,7 @@ import type { Project } from '../types/catalog';
 import type { ProjectCollection } from '../types/collections';
 import { ProjectNavigation } from '../components/ProjectNavigation';
 import { ProjectModules } from '../components/ProjectModules';
+import { ReaderContents } from '../components/ReaderContents';
 import { SiteLink } from '../components/SiteLink';
 import { CompareButton } from '../components/CompareButton';
 import { projects, projectTypes } from '../utils/catalog';
@@ -18,7 +19,7 @@ const sections = [
 ];
 
 function Contents(): JSX.Element {
-  return <nav className="document-contents" aria-label="项目介绍章节">{sections.map(([id, title]) => <a key={id} href={`#${id}`}>{title}</a>)}</nav>;
+  return <ReaderContents headings={sections.map(([id, title]) => ({ id, title, depth: 2 }))} label="项目介绍章节" />;
 }
 
 function ProjectOverview({ project }: { project: Project }): JSX.Element {
