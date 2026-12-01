@@ -12,6 +12,9 @@
   .favorite-batch-selection { font-size: 14px; }
   .favorite-batch-selection label, .card-selection { display: inline-flex; align-items: center; min-height: 32px; gap: 8px; cursor: pointer; }
   .favorite-batch-actions { margin-block: 16px 12px; }
+  .favorite-download-type { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; }
+  .favorite-download-type .select-wrap { width: 210px; min-width: 0; }
+  .favorite-download-type select { min-height: 46px; }
   .favorite-batch p { font-size: 14px; }
   .favorite-batch-note { margin-top: 5px; }
   .favorite-batch-message { color: var(--accent-ink); margin-top: 10px; }
@@ -62,6 +65,8 @@
     .favorite-batch { padding: 16px; }
     .favorite-batch-actions { gap: 10px; }
     .favorite-batch-actions .button { flex: 1 1 140px; padding-inline: 12px; }
+    .favorite-download-type { flex: 1 1 100%; flex-direction: column; align-items: stretch; gap: 8px; }
+    .favorite-download-type .select-wrap { width: 100%; }
     .collection-message { flex-wrap: wrap; gap: 10px 18px; }
     .collection-controls { flex-wrap: wrap; gap: 12px; }
     .collection-controls .search-box { flex-basis: 100%; }

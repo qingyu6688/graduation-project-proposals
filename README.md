@@ -2,7 +2,7 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.12.0** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.13.0** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
 [选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)
 

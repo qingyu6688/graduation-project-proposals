@@ -3,17 +3,18 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { strFromU8, unzipSync } from 'fflate';
 import * as documentApi from '../src/api/documents';
+import type { ProjectDocumentKind, ProjectDownloadType } from '../src/types/document';
 import { documents } from '../src/utils/documents';
 import { createProjectArchive } from '../src/utils/download';
 
 const original = (path: string): string => readFileSync(fileURLToPath(new URL(`../../${path}`, import.meta.url)), 'utf-8').replace(/\r\n/g, '\n');
 
-function checkArchive(archive: Record<string, Uint8Array>, ids: number[]): void {
+function checkArchive(archive: Record<string, Uint8Array>, ids: number[], kinds: readonly ProjectDocumentKind[] = ['report', 'functions']): void {
   const expected = documents.filter((item) => item.project !== undefined && ids.includes(item.project)
-    && (item.kind === 'report' || item.kind === 'functions'));
+    && (item.kind === 'report' || item.kind === 'functions') && kinds.includes(item.kind));
   expect(Object.keys(archive).sort()).toEqual(expected.map((item) => item.path).sort());
   for (const item of expected) expect(strFromU8(archive[item.path])).toBe(original(item.path));
-  expect(expected).toHaveLength(ids.length * 2);
+  expect(expected).toHaveLength(ids.length * kinds.length);
 }
 
 describe('收藏项目批量下载', () => {
@@ -62,5 +63,33 @@ describe('收藏项目批量下载', () => {
       spy.mockRestore();
     }
     checkArchive(unzipSync(await createProjectArchive([13], (): void => {})), [13]);
+  });
+
+  it.each(['report', 'functions'] as const)('单类下载只读取所选类型（%s），内容及进度与实际文件数一致', async (kind) => {
+    const load = documentApi.loadDocument;
+    const spy = vi.spyOn(documentApi, 'loadDocument').mockImplementation(async (id) => {
+      if (!id.startsWith(`${kind}-`)) throw new Error('不应读取未选择的资料类型');
+      return load(id);
+    });
+    const progress: Array<[number, number]> = [];
+    try {
+      const archive = unzipSync(await createProjectArchive([1, 13, 41, 13], (completed, total): void => { progress.push([completed, total]); }, kind));
+      checkArchive(archive, [1, 13, 41], [kind]);
+      expect(progress).toEqual([[0, 3], [1, 3], [2, 3], [3, 3]]);
+      expect(spy).toHaveBeenCalledTimes(3);
+    } finally {
+      spy.mockRestore();
+    }
+  });
+
+  it.each(['report', 'functions'] as const)('单类下载支持全部一百题（%s），不混入另一类文档', async (kind) => {
+    const ids = Array.from({ length: 100 }, (_, index) => index + 1);
+    checkArchive(unzipSync(await createProjectArchive(ids, (): void => {}, kind)), ids, [kind]);
+  });
+
+  it('非法资料类型明确报错，不自动扩大为两类下载', async () => {
+    const progress = vi.fn();
+    await expect(createProjectArchive([1], progress, 'unknown' as ProjectDownloadType)).rejects.toThrow('请选择有效的下载资料类型');
+    expect(progress).not.toHaveBeenCalled();
   });
 });
