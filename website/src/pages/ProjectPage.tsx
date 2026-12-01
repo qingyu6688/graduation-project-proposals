@@ -2,7 +2,6 @@ import { useEffect, useRef, useState, type JSX } from 'react';
 import { BookmarkSimple, CaretDown, LinkSimple, List, SquaresFour } from '@phosphor-icons/react';
 import type { Project } from '../types/catalog';
 import { ProjectNavigation } from '../components/ProjectNavigation';
-import { ProjectPager } from '../components/ProjectPager';
 import { ProjectModules } from '../components/ProjectModules';
 import { SiteLink } from '../components/SiteLink';
 import { projects, projectTypes } from '../utils/catalog';
@@ -65,7 +64,7 @@ export default function ProjectPage({ id, saved, onSave, temporary, selection }:
     <div className="reader-layout"><aside className="reader-sidebar"><p><List size={19} /> 项目概览</p><Contents /><SiteLink className="reader-back" href="#catalog">返回选题目录</SiteLink></aside>
       <div className="reader-content"><details className="reader-mobile-contents"><summary>项目概览<CaretDown size={18} /></summary><Contents /></details>
         <ProjectOverview project={project} /><div className="reader-end"><span>继续按当前筛选结果查看其他项目。</span></div>
-        <ProjectPager project={project} section="overview" selection={selection} placement="bottom" />
+        <ProjectNavigation project={project} current="overview" selection={selection} placement="bottom" />
       </div>
     </div>
   </main>;

@@ -10,7 +10,6 @@ import type { Project } from '../types/catalog';
 import { MarkdownDocument } from '../components/MarkdownDocument';
 import { SiteLink } from '../components/SiteLink';
 import { ProjectNavigation } from '../components/ProjectNavigation';
-import { ProjectPager } from '../components/ProjectPager';
 
 function Contents({ headings }: { headings: DocumentHeading[] }): JSX.Element {
   return <nav className="document-contents" aria-label="文档章节">{headings.map((heading) =>
@@ -49,7 +48,7 @@ function DocumentBody({ content, selection }: { content: DocumentContent; select
       <div className="reader-content"><details className="reader-mobile-contents"><summary>本篇目录<CaretDown size={18} /></summary><Contents headings={headings} /></details>
         <article className="document-paper" aria-label={`${kind}全文`}><MarkdownDocument markdown={content.markdown} path={content.path} /></article>
         <div className="reader-end"><span>已展示这份资料的全部内容。</span>{!project && <SiteLink href="#catalog">继续选择项目</SiteLink>}</div>
-        {project && <ProjectPager project={project} section={content.kind === 'report' ? 'report' : 'functions'} selection={selection} placement="bottom" />}
+        {project && <ProjectNavigation project={project} current={content.kind === 'report' ? 'report' : 'functions'} selection={selection} placement="bottom" />}
       </div>
     </div>
   </main>;
