@@ -423,6 +423,19 @@ def render_readme_intro(topics: list[Topic], config: dict) -> str:
              f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。", "",
              "首页按类型列出选题与资料链接；前后端技术栈、难度及预计开发周期可在下方折叠索引的匹配清单和对应报告中查看。", "",
              "> 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。", ""]
+    if config.get("website_url"):
+        website = config["website_url"].rstrip("/") + "/"
+        lines.extend((
+            "<details>", "<summary>网站使用说明：筛选、收藏、对比与下载</summary>", "",
+            f"[选题目录]({website}#catalog) · [我的收藏]({website}?view=favorites) · [项目对比]({website}?view=compare) · [资料下载]({website}?view=downloads)", "",
+            "1. **选方向**：按关键词、项目类型、前后端技术和难度筛选，结合预计开发周期缩小范围。",
+            "2. **读资料**：进入独立详情页，在项目介绍、开题报告和完整功能清单之间切换；顶部和底部均可查看前后项目，返回时保留原筛选与页码。",
+            "3. **整理备选**：收藏页支持搜索、排序、跨页勾选、批量取消及撤销，也可一键加入对比。对比最多4题，可查看技术、难度、周期、完整模块及范围，只看不同项或复制对比链接。",
+            "4. **下载文档**：勾选收藏后，可只下载开题报告、只下载完整功能清单或两者一起下载。单类每题1份Markdown，两者每题2份，打包为ZIP；下载不限4题，并保留勾选、搜索条件和页码。", "",
+            "翻页和排序保留批量勾选，更换搜索词会清空勾选。收藏、对比和主题保存在当前浏览器，换设备、浏览器或网址不会自动同步。", "",
+            "网站采用React、TypeScript和Vite，通过GitHub Pages提供纯前端访问，无需登录。`main`分支更新后会先运行检查，再自动发布；详细运行与部署步骤见[展示站说明](website/README.md)。", "",
+            "</details>", "",
+        ))
     return "\n".join(lines)
 
 

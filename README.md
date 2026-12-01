@@ -2,7 +2,7 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.14.0** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.14.1** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
 [在线浏览](https://qingyu6688.github.io/graduation-project-proposals/) · [选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)
 
@@ -11,6 +11,22 @@
 首页按类型列出选题与资料链接；前后端技术栈、难度及预计开发周期可在下方折叠索引的匹配清单和对应报告中查看。
 
 > 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。
+
+<details>
+<summary>网站使用说明：筛选、收藏、对比与下载</summary>
+
+[选题目录](https://qingyu6688.github.io/graduation-project-proposals/#catalog) · [我的收藏](https://qingyu6688.github.io/graduation-project-proposals/?view=favorites) · [项目对比](https://qingyu6688.github.io/graduation-project-proposals/?view=compare) · [资料下载](https://qingyu6688.github.io/graduation-project-proposals/?view=downloads)
+
+1. **选方向**：按关键词、项目类型、前后端技术和难度筛选，结合预计开发周期缩小范围。
+2. **读资料**：进入独立详情页，在项目介绍、开题报告和完整功能清单之间切换；顶部和底部均可查看前后项目，返回时保留原筛选与页码。
+3. **整理备选**：收藏页支持搜索、排序、跨页勾选、批量取消及撤销，也可一键加入对比。对比最多4题，可查看技术、难度、周期、完整模块及范围，只看不同项或复制对比链接。
+4. **下载文档**：勾选收藏后，可只下载开题报告、只下载完整功能清单或两者一起下载。单类每题1份Markdown，两者每题2份，打包为ZIP；下载不限4题，并保留勾选、搜索条件和页码。
+
+翻页和排序保留批量勾选，更换搜索词会清空勾选。收藏、对比和主题保存在当前浏览器，换设备、浏览器或网址不会自动同步。
+
+网站采用React、TypeScript和Vite，通过GitHub Pages提供纯前端访问，无需登录。`main`分支更新后会先运行检查，再自动发布；详细运行与部署步骤见[展示站说明](website/README.md)。
+
+</details>
 
 <details>
 <summary>按技术栈、难度或组合条件查找</summary>
