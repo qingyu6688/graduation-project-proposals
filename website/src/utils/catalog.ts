@@ -1,5 +1,6 @@
 import data from '../data/catalog.json';
 import type { Filters, Project, ProjectNeighbors, ProjectType } from '../types/catalog';
+import { createProjectMatcher } from './search';
 
 export const projects: Project[] = data.topics;
 export const projectTypes: ProjectType[] = data.types;
@@ -14,16 +15,14 @@ export const defaults: Filters = { query: '', type: '', backend: '', frontend: '
   saved: false, sort: 'id', page: 1, project: null };
 
 export function filterProjects(filters: Filters, favorites: number[]): Project[] {
-  const words = filters.query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+  const matchesQuery = createProjectMatcher(filters.query);
   const selected = projects.filter((project) => {
-    const content = [String(project.id).padStart(3, '0'), project.title, project.problem,
-      project.category, project.backendLabel, project.frontendLabel, ...project.modules].join(' ').toLocaleLowerCase();
     return (!filters.type || project.type === filters.type)
       && (!filters.backend || project.backend === filters.backend)
       && (!filters.frontend || project.frontend === filters.frontend)
       && (!filters.difficulty || project.difficulty === filters.difficulty)
       && (!filters.saved || favorites.includes(project.id))
-      && words.every((word) => content.includes(word));
+      && matchesQuery(project);
   });
   return selected.sort((a, b) => {
     if (filters.sort === 'easy') return a.level - b.level || a.id - b.id;
