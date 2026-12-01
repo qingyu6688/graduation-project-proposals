@@ -1,5 +1,6 @@
 import { useEffect, useRef, type JSX } from 'react';
-import { BookmarkSimple, Columns } from '@phosphor-icons/react';
+import { BookmarkSimple, Columns, DownloadSimple } from '@phosphor-icons/react';
+import { useProjectDownload } from '../hooks/useProjectDownload';
 import type { FavoriteBatchControls } from '../types/collections';
 import { MAX_COMPARISON } from '../utils/collections';
 
@@ -13,6 +14,7 @@ function batchHint(batch: FavoriteBatchControls, count: number): string {
 export function FavoriteBatchToolbar({ batch, pageIds, comparisonCount }: {
   batch: FavoriteBatchControls; pageIds: number[]; comparisonCount: number;
 }): JSX.Element {
+  const download = useProjectDownload();
   const checkbox = useRef<HTMLInputElement>(null);
   const onPage = pageIds.filter((id) => batch.selectedIds.includes(id)).length;
   const all = pageIds.length > 0 && onPage === pageIds.length;
@@ -26,9 +28,16 @@ export function FavoriteBatchToolbar({ batch, pageIds, comparisonCount }: {
     <div className="favorite-batch-actions"><button className="button button-outline" disabled={!batch.selectedIds.length} onClick={batch.removeSelected}>
       <BookmarkSimple size={18} />批量取消收藏</button>
       <button className="button button-primary" disabled={!batch.selectedIds.length || !batch.plan.newIds.length || batch.plan.overflow > 0}
-        aria-describedby="favorite-batch-hint" onClick={batch.addComparison}><Columns size={18} />一键加入对比</button></div>
+        aria-describedby="favorite-batch-hint" onClick={batch.addComparison}><Columns size={18} />一键加入对比</button>
+      <button className="button button-outline" disabled={!batch.selectedIds.length || download.busy} aria-busy={download.busy}
+        aria-describedby="favorite-download-hint" onClick={(): void => { void download.download(batch.selectedIds); }}>
+        <DownloadSimple size={18} />{download.busy ? '正在打包…' : '批量下载资料'}</button></div>
     <p id="favorite-batch-hint">{batchHint(batch, comparisonCount)}</p>
+    <p id="favorite-download-hint" className="favorite-batch-note">{batch.selectedIds.length > 0
+      ? `下载所选${batch.selectedIds.length}题的开题报告和完整功能清单，共${batch.selectedIds.length * 2}份Markdown。`
+      : '勾选后可打包下载对应的开题报告和完整功能清单。'} ZIP格式，下载不限4题。</p>
     <p className="favorite-batch-note">翻页、排序保留勾选；更换搜索词时清空勾选。</p>
     {batch.message && <p className="favorite-batch-message" role="status">{batch.message}</p>}
+    {download.message && <p className={download.failed ? 'favorite-batch-note' : 'favorite-batch-message'} role={download.failed ? 'alert' : 'status'}>{download.message}</p>}
   </section>;
 }

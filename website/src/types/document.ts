@@ -19,3 +19,12 @@ export interface DocumentHeading {
 }
 
 export type ResolvedLink = { kind: 'internal'; href: string } | { kind: 'reference'; address: string };
+
+export type ArchiveProgress = (completed: number, total: number) => void;
+
+export interface ProjectDownload {
+  busy: boolean;
+  failed: boolean;
+  message: string;
+  download: (ids: readonly number[]) => Promise<void>;
+}
