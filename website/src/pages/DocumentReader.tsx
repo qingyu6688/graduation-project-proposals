@@ -6,6 +6,7 @@ import { downloadMarkdown } from '../utils/download';
 import { projects } from '../utils/catalog';
 import { restorePosition } from '../utils/navigation';
 import { projectListTarget } from '../utils/collections';
+import { reloadAfterImportFailure } from '../utils/importRecovery';
 import type { DocumentContent, DocumentHeading } from '../types/document';
 import type { Project } from '../types/catalog';
 import { MarkdownDocument } from '../components/MarkdownDocument';
@@ -59,17 +60,18 @@ function DocumentBody({ content, selection }: { content: DocumentContent; select
 export default function DocumentReader({ id, selection }: { id: string; selection: Project[] }): JSX.Element {
   const [content, setContent] = useState<DocumentContent | null>(null);
   const [failed, setFailed] = useState(false);
-  const [attempt, setAttempt] = useState(0);
   const known = documents.some((item) => item.id === id);
   useEffect(() => {
     let cancelled = false;
     loadDocument(id).then((value) => { if (!cancelled) setContent(value); })
-      .catch(() => { if (!cancelled) setFailed(true); });
+      .catch((error: unknown) => {
+        if (!cancelled && !reloadAfterImportFailure(error)) setFailed(true);
+      });
     return (): void => { cancelled = true; };
-  }, [id, attempt]);
+  }, [id]);
   if (!known || failed) return <main className="reader-page shell empty-state"><h1>{known ? '这份资料暂时未能加载' : '没有找到这份资料'}</h1>
     <p>{known ? '请检查网络后重试，或返回目录选择其他资料。' : '链接可能不完整，请从选题目录重新打开。'}</p>
-    {known && <button className="button button-primary" onClick={(): void => { setFailed(false); setAttempt(attempt + 1); }}>重新加载</button>}
+    {known && <button className="button button-primary" onClick={(): void => window.location.reload()}>重新加载</button>}
     <SiteLink className="button button-outline" href="#catalog">返回选题目录</SiteLink></main>;
   if (!content) return <main className="reader-page shell loading-state" role="status"><CircleNotch size={24} /> 正在打开完整资料…</main>;
   return <DocumentBody content={content} selection={selection} />;
