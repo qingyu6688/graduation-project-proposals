@@ -4,6 +4,7 @@ import type { Project, ProjectModule } from '../types/catalog';
 import { loadModules } from '../api/modules';
 import { ProjectIcon } from './ProjectIcon';
 import { projectTypes } from '../utils/catalog';
+import { SiteLink } from './SiteLink';
 
 function ModuleItem({ module, index, project }: { module: ProjectModule; index: number; project: Project }): JSX.Element {
   const code = `${String(project.id).padStart(3, '0')}-M${String(index + 1).padStart(2, '0')}`;
@@ -86,8 +87,8 @@ export default function ProjectDetail({ project, saved, onSave, onClose }: Props
       <div className="detail-tabs" aria-label="项目详情内容"><button aria-pressed={tab === 'overview'} className={tab === 'overview' ? 'active' : ''} onClick={(): void => setTab('overview')}>项目介绍</button>
         <button aria-pressed={tab === 'modules'} className={tab === 'modules' ? 'active' : ''} onClick={(): void => setTab('modules')}>完整功能 <span>{project.moduleCount}</span></button></div>
       <div className="detail-body">{tab === 'overview' ? <Overview project={project} /> : <ModuleList project={project} />}</div>
-      <footer className="dialog-footer"><a className="button button-primary" href={project.reportUrl} target="_blank" rel="noreferrer"><BookOpenText size={18} /> 阅读开题报告</a>
-        <a className="button button-outline" href={project.functionsUrl} target="_blank" rel="noreferrer"><ListChecks size={19} /> 完整功能清单</a></footer>
+      <footer className="dialog-footer"><SiteLink className="button button-primary" href={project.reportUrl}><BookOpenText size={18} /> 阅读开题报告</SiteLink>
+        <SiteLink className="button button-outline" href={project.functionsUrl}><ListChecks size={19} /> 完整功能清单</SiteLink></footer>
     </div>
   </dialog>;
 }

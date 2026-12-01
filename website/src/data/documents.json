@@ -1,0 +1,1889 @@
+{
+  "version": "1.5.0",
+  "documents": [
+    {
+      "id": "library",
+      "title": "软件工程毕设：100个选题与开题报告",
+      "path": "README.md",
+      "aliases": []
+    },
+    {
+      "id": "license",
+      "title": "使用许可",
+      "path": "LICENSE.md",
+      "aliases": []
+    },
+    {
+      "id": "report-001",
+      "title": "001｜校园报修管理系统",
+      "path": "开题报告/01-校园服务/001-校园报修管理系统.md",
+      "aliases": [],
+      "project": 1,
+      "kind": "report"
+    },
+    {
+      "id": "report-002",
+      "title": "002｜实验设备管理系统",
+      "path": "开题报告/01-校园服务/002-实验设备管理系统.md",
+      "aliases": [],
+      "project": 2,
+      "kind": "report"
+    },
+    {
+      "id": "report-003",
+      "title": "003｜毕业设计管理系统",
+      "path": "开题报告/01-校园服务/003-毕业设计管理系统.md",
+      "aliases": [],
+      "project": 3,
+      "kind": "report"
+    },
+    {
+      "id": "report-004",
+      "title": "004｜社团活动管理系统",
+      "path": "开题报告/01-校园服务/004-社团活动管理系统.md",
+      "aliases": [],
+      "project": 4,
+      "kind": "report"
+    },
+    {
+      "id": "report-005",
+      "title": "005｜宿舍床位管理系统",
+      "path": "开题报告/01-校园服务/005-宿舍床位管理系统.md",
+      "aliases": [],
+      "project": 5,
+      "kind": "report"
+    },
+    {
+      "id": "report-006",
+      "title": "006｜失物招领管理系统",
+      "path": "开题报告/01-校园服务/006-失物招领管理系统.md",
+      "aliases": [],
+      "project": 6,
+      "kind": "report"
+    },
+    {
+      "id": "report-007",
+      "title": "007｜校园场地管理系统",
+      "path": "开题报告/01-校园服务/007-校园场地管理系统.md",
+      "aliases": [],
+      "project": 7,
+      "kind": "report"
+    },
+    {
+      "id": "report-008",
+      "title": "008｜学业预警管理系统",
+      "path": "开题报告/01-校园服务/008-学业预警管理系统.md",
+      "aliases": [],
+      "project": 8,
+      "kind": "report"
+    },
+    {
+      "id": "report-009",
+      "title": "009｜学生实习管理系统",
+      "path": "开题报告/01-校园服务/009-学生实习管理系统.md",
+      "aliases": [],
+      "project": 9,
+      "kind": "report"
+    },
+    {
+      "id": "report-010",
+      "title": "010｜二手教材管理系统",
+      "path": "开题报告/01-校园服务/010-二手教材管理系统.md",
+      "aliases": [],
+      "project": 10,
+      "kind": "report"
+    },
+    {
+      "id": "doc-6c40484dda56",
+      "title": "01 · 校园服务",
+      "path": "开题报告/01-校园服务/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-011",
+      "title": "011｜售后工单管理系统",
+      "path": "开题报告/02-企业协作/011-售后工单管理系统.md",
+      "aliases": [],
+      "project": 11,
+      "kind": "report"
+    },
+    {
+      "id": "report-012",
+      "title": "012｜审批流程管理系统",
+      "path": "开题报告/02-企业协作/012-审批流程管理系统.md",
+      "aliases": [],
+      "project": 12,
+      "kind": "report"
+    },
+    {
+      "id": "report-013",
+      "title": "013｜项目工时管理系统",
+      "path": "开题报告/02-企业协作/013-项目工时管理系统.md",
+      "aliases": [],
+      "project": 13,
+      "kind": "report"
+    },
+    {
+      "id": "report-014",
+      "title": "014｜采购入库管理系统",
+      "path": "开题报告/02-企业协作/014-采购入库管理系统.md",
+      "aliases": [],
+      "project": 14,
+      "kind": "report"
+    },
+    {
+      "id": "report-015",
+      "title": "015｜仓储库存管理系统",
+      "path": "开题报告/02-企业协作/015-仓储库存管理系统.md",
+      "aliases": [],
+      "project": 15,
+      "kind": "report"
+    },
+    {
+      "id": "report-016",
+      "title": "016｜合同履约管理系统",
+      "path": "开题报告/02-企业协作/016-合同履约管理系统.md",
+      "aliases": [],
+      "project": 16,
+      "kind": "report"
+    },
+    {
+      "id": "report-017",
+      "title": "017｜设备巡检管理系统",
+      "path": "开题报告/02-企业协作/017-设备巡检管理系统.md",
+      "aliases": [],
+      "project": 17,
+      "kind": "report"
+    },
+    {
+      "id": "report-018",
+      "title": "018｜会议任务管理系统",
+      "path": "开题报告/02-企业协作/018-会议任务管理系统.md",
+      "aliases": [],
+      "project": 18,
+      "kind": "report"
+    },
+    {
+      "id": "report-019",
+      "title": "019｜企业培训管理系统",
+      "path": "开题报告/02-企业协作/019-企业培训管理系统.md",
+      "aliases": [],
+      "project": 19,
+      "kind": "report"
+    },
+    {
+      "id": "report-020",
+      "title": "020｜志愿服务管理系统",
+      "path": "开题报告/02-企业协作/020-志愿服务管理系统.md",
+      "aliases": [],
+      "project": 20,
+      "kind": "report"
+    },
+    {
+      "id": "doc-9f4425e8cffa",
+      "title": "02 · 企业协作",
+      "path": "开题报告/02-企业协作/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-021",
+      "title": "021｜门店预约管理系统",
+      "path": "开题报告/03-交易与履约/021-门店预约管理系统.md",
+      "aliases": [],
+      "project": 21,
+      "kind": "report"
+    },
+    {
+      "id": "report-022",
+      "title": "022｜食堂订餐管理系统",
+      "path": "开题报告/03-交易与履约/022-食堂订餐管理系统.md",
+      "aliases": [],
+      "project": 22,
+      "kind": "report"
+    },
+    {
+      "id": "report-023",
+      "title": "023｜自提柜管理系统",
+      "path": "开题报告/03-交易与履约/023-自提柜管理系统.md",
+      "aliases": [],
+      "project": 23,
+      "kind": "report"
+    },
+    {
+      "id": "report-024",
+      "title": "024｜停车预约管理系统",
+      "path": "开题报告/03-交易与履约/024-停车预约管理系统.md",
+      "aliases": [],
+      "project": 24,
+      "kind": "report"
+    },
+    {
+      "id": "report-025",
+      "title": "025｜物品租赁管理系统",
+      "path": "开题报告/03-交易与履约/025-物品租赁管理系统.md",
+      "aliases": [],
+      "project": 25,
+      "kind": "report"
+    },
+    {
+      "id": "report-026",
+      "title": "026｜活动票务管理系统",
+      "path": "开题报告/03-交易与履约/026-活动票务管理系统.md",
+      "aliases": [],
+      "project": 26,
+      "kind": "report"
+    },
+    {
+      "id": "report-027",
+      "title": "027｜团购核销管理系统",
+      "path": "开题报告/03-交易与履约/027-团购核销管理系统.md",
+      "aliases": [],
+      "project": 27,
+      "kind": "report"
+    },
+    {
+      "id": "report-028",
+      "title": "028｜积分兑换管理系统",
+      "path": "开题报告/03-交易与履约/028-积分兑换管理系统.md",
+      "aliases": [],
+      "project": 28,
+      "kind": "report"
+    },
+    {
+      "id": "report-029",
+      "title": "029｜订阅权益管理系统",
+      "path": "开题报告/03-交易与履约/029-订阅权益管理系统.md",
+      "aliases": [],
+      "project": 29,
+      "kind": "report"
+    },
+    {
+      "id": "report-030",
+      "title": "030｜团餐配送管理系统",
+      "path": "开题报告/03-交易与履约/030-团餐配送管理系统.md",
+      "aliases": [],
+      "project": 30,
+      "kind": "report"
+    },
+    {
+      "id": "doc-84c84dfcf6cf",
+      "title": "03 · 交易与履约",
+      "path": "开题报告/03-交易与履约/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-031",
+      "title": "031｜表格数据质量校验系统",
+      "path": "开题报告/04-数据分析/031-表格数据质量校验系统.md",
+      "aliases": [],
+      "project": 31,
+      "kind": "report"
+    },
+    {
+      "id": "report-032",
+      "title": "032｜数据清洗与任务编排平台",
+      "path": "开题报告/04-数据分析/032-数据清洗与任务编排平台.md",
+      "aliases": [],
+      "project": 32,
+      "kind": "report"
+    },
+    {
+      "id": "report-033",
+      "title": "033｜软件缺陷管理系统",
+      "path": "开题报告/04-数据分析/033-软件缺陷管理系统.md",
+      "aliases": [],
+      "project": 33,
+      "kind": "report"
+    },
+    {
+      "id": "report-034",
+      "title": "034｜校园能耗分析系统",
+      "path": "开题报告/04-数据分析/034-校园能耗分析系统.md",
+      "aliases": [],
+      "project": 34,
+      "kind": "report"
+    },
+    {
+      "id": "report-035",
+      "title": "035｜招聘技能需求分析系统",
+      "path": "开题报告/04-数据分析/035-招聘技能需求分析系统.md",
+      "aliases": [],
+      "project": 35,
+      "kind": "report"
+    },
+    {
+      "id": "report-036",
+      "title": "036｜开放数据管理系统",
+      "path": "开题报告/04-数据分析/036-开放数据管理系统.md",
+      "aliases": [],
+      "project": 36,
+      "kind": "report"
+    },
+    {
+      "id": "report-037",
+      "title": "037｜食堂销量预测系统",
+      "path": "开题报告/04-数据分析/037-食堂销量预测系统.md",
+      "aliases": [],
+      "project": 37,
+      "kind": "report"
+    },
+    {
+      "id": "report-038",
+      "title": "038｜公交到站与换乘分析系统",
+      "path": "开题报告/04-数据分析/038-公交到站与换乘分析系统.md",
+      "aliases": [],
+      "project": 38,
+      "kind": "report"
+    },
+    {
+      "id": "report-039",
+      "title": "039｜课程评价管理系统",
+      "path": "开题报告/04-数据分析/039-课程评价管理系统.md",
+      "aliases": [],
+      "project": 39,
+      "kind": "report"
+    },
+    {
+      "id": "report-040",
+      "title": "040｜数据血缘分析平台",
+      "path": "开题报告/04-数据分析/040-数据血缘分析平台.md",
+      "aliases": [],
+      "project": 40,
+      "kind": "report"
+    },
+    {
+      "id": "doc-feb9f24242fa",
+      "title": "04 · 数据分析",
+      "path": "开题报告/04-数据分析/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-041",
+      "title": "041｜校园知识库问答系统",
+      "path": "开题报告/05-人工智能与检索/041-校园知识库问答系统.md",
+      "aliases": [],
+      "project": 41,
+      "kind": "report"
+    },
+    {
+      "id": "report-042",
+      "title": "042｜课程资源检索系统",
+      "path": "开题报告/05-人工智能与检索/042-课程资源检索系统.md",
+      "aliases": [],
+      "project": 42,
+      "kind": "report"
+    },
+    {
+      "id": "report-043",
+      "title": "043｜相似问题归并系统",
+      "path": "开题报告/05-人工智能与检索/043-相似问题归并系统.md",
+      "aliases": [],
+      "project": 43,
+      "kind": "report"
+    },
+    {
+      "id": "report-044",
+      "title": "044｜论文阅读与引用定位助手",
+      "path": "开题报告/05-人工智能与检索/044-论文阅读与引用定位助手.md",
+      "aliases": [],
+      "project": 44,
+      "kind": "report"
+    },
+    {
+      "id": "report-045",
+      "title": "045｜合同条款差异复核系统",
+      "path": "开题报告/05-人工智能与检索/045-合同条款差异复核系统.md",
+      "aliases": [],
+      "project": 45,
+      "kind": "report"
+    },
+    {
+      "id": "report-046",
+      "title": "046｜扫描表单识别与校验系统",
+      "path": "开题报告/05-人工智能与检索/046-扫描表单识别与校验系统.md",
+      "aliases": [],
+      "project": 46,
+      "kind": "report"
+    },
+    {
+      "id": "report-047",
+      "title": "047｜学习资源推荐系统",
+      "path": "开题报告/05-人工智能与检索/047-学习资源推荐系统.md",
+      "aliases": [],
+      "project": 47,
+      "kind": "report"
+    },
+    {
+      "id": "report-048",
+      "title": "048｜产品反馈管理系统",
+      "path": "开题报告/05-人工智能与检索/048-产品反馈管理系统.md",
+      "aliases": [],
+      "project": 48,
+      "kind": "report"
+    },
+    {
+      "id": "report-049",
+      "title": "049｜新闻出处核对助手",
+      "path": "开题报告/05-人工智能与检索/049-新闻出处核对助手.md",
+      "aliases": [],
+      "project": 49,
+      "kind": "report"
+    },
+    {
+      "id": "report-050",
+      "title": "050｜图片近重复检索系统",
+      "path": "开题报告/05-人工智能与检索/050-图片近重复检索系统.md",
+      "aliases": [],
+      "project": 50,
+      "kind": "report"
+    },
+    {
+      "id": "doc-2312ad4a4cf8",
+      "title": "05 · 人工智能与检索",
+      "path": "开题报告/05-人工智能与检索/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-051",
+      "title": "051｜OpenAPI契约测试平台",
+      "path": "开题报告/06-测试与质量/051-OpenAPI契约测试平台.md",
+      "aliases": [],
+      "project": 51,
+      "kind": "report"
+    },
+    {
+      "id": "report-052",
+      "title": "052｜浏览器回归测试平台",
+      "path": "开题报告/06-测试与质量/052-浏览器回归测试平台.md",
+      "aliases": [],
+      "project": 52,
+      "kind": "report"
+    },
+    {
+      "id": "report-053",
+      "title": "053｜接口录制与回放工具",
+      "path": "开题报告/06-测试与质量/053-接口录制与回放工具.md",
+      "aliases": [],
+      "project": 53,
+      "kind": "report"
+    },
+    {
+      "id": "report-054",
+      "title": "054｜测试用例优先级分析系统",
+      "path": "开题报告/06-测试与质量/054-测试用例优先级分析系统.md",
+      "aliases": [],
+      "project": 54,
+      "kind": "report"
+    },
+    {
+      "id": "report-055",
+      "title": "055｜环境诊断工具",
+      "path": "开题报告/06-测试与质量/055-环境诊断工具.md",
+      "aliases": [],
+      "project": 55,
+      "kind": "report"
+    },
+    {
+      "id": "report-056",
+      "title": "056｜测试覆盖率门禁平台",
+      "path": "开题报告/06-测试与质量/056-测试覆盖率门禁平台.md",
+      "aliases": [],
+      "project": 56,
+      "kind": "report"
+    },
+    {
+      "id": "report-057",
+      "title": "057｜前端性能回归工具",
+      "path": "开题报告/06-测试与质量/057-前端性能回归工具.md",
+      "aliases": [],
+      "project": 57,
+      "kind": "report"
+    },
+    {
+      "id": "report-058",
+      "title": "058｜数据库迁移验证平台",
+      "path": "开题报告/06-测试与质量/058-数据库迁移验证平台.md",
+      "aliases": [],
+      "project": 58,
+      "kind": "report"
+    },
+    {
+      "id": "report-059",
+      "title": "059｜无障碍检查工具",
+      "path": "开题报告/06-测试与质量/059-无障碍检查工具.md",
+      "aliases": [],
+      "project": 59,
+      "kind": "report"
+    },
+    {
+      "id": "report-060",
+      "title": "060｜并发故障验证平台",
+      "path": "开题报告/06-测试与质量/060-并发故障验证平台.md",
+      "aliases": [],
+      "project": 60,
+      "kind": "report"
+    },
+    {
+      "id": "doc-60eb67c8028b",
+      "title": "06 · 测试与质量",
+      "path": "开题报告/06-测试与质量/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-061",
+      "title": "061｜多租户权限验证平台",
+      "path": "开题报告/07-安全与隐私/061-多租户权限验证平台.md",
+      "aliases": [],
+      "project": 61,
+      "kind": "report"
+    },
+    {
+      "id": "report-062",
+      "title": "062｜文档脱敏工具",
+      "path": "开题报告/07-安全与隐私/062-文档脱敏工具.md",
+      "aliases": [],
+      "project": 62,
+      "kind": "report"
+    },
+    {
+      "id": "report-063",
+      "title": "063｜数据授权管理系统",
+      "path": "开题报告/07-安全与隐私/063-数据授权管理系统.md",
+      "aliases": [],
+      "project": 63,
+      "kind": "report"
+    },
+    {
+      "id": "report-064",
+      "title": "064｜软件依赖与许可证检查工具",
+      "path": "开题报告/07-安全与隐私/064-软件依赖与许可证检查工具.md",
+      "aliases": [],
+      "project": 64,
+      "kind": "report"
+    },
+    {
+      "id": "report-065",
+      "title": "065｜提交密钥检测工具",
+      "path": "开题报告/07-安全与隐私/065-提交密钥检测工具.md",
+      "aliases": [],
+      "project": 65,
+      "kind": "report"
+    },
+    {
+      "id": "report-066",
+      "title": "066｜文件上传与安全预览系统",
+      "path": "开题报告/07-安全与隐私/066-文件上传与安全预览系统.md",
+      "aliases": [],
+      "project": 66,
+      "kind": "report"
+    },
+    {
+      "id": "report-067",
+      "title": "067｜账号会话安全系统",
+      "path": "开题报告/07-安全与隐私/067-账号会话安全系统.md",
+      "aliases": [],
+      "project": 67,
+      "kind": "report"
+    },
+    {
+      "id": "report-068",
+      "title": "068｜数据导出管理系统",
+      "path": "开题报告/07-安全与隐私/068-数据导出管理系统.md",
+      "aliases": [],
+      "project": 68,
+      "kind": "report"
+    },
+    {
+      "id": "report-069",
+      "title": "069｜审计摘要与篡改验证工具",
+      "path": "开题报告/07-安全与隐私/069-审计摘要与篡改验证工具.md",
+      "aliases": [],
+      "project": 69,
+      "kind": "report"
+    },
+    {
+      "id": "report-070",
+      "title": "070｜接口配额与限流网关",
+      "path": "开题报告/07-安全与隐私/070-接口配额与限流网关.md",
+      "aliases": [],
+      "project": 70,
+      "kind": "report"
+    },
+    {
+      "id": "doc-36156278e7f5",
+      "title": "07 · 安全与隐私",
+      "path": "开题报告/07-安全与隐私/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-071",
+      "title": "071｜容器应用发布与回滚平台",
+      "path": "开题报告/08-部署与运维/071-容器应用发布与回滚平台.md",
+      "aliases": [],
+      "project": 71,
+      "kind": "report"
+    },
+    {
+      "id": "report-072",
+      "title": "072｜应用日志检索平台",
+      "path": "开题报告/08-部署与运维/072-应用日志检索平台.md",
+      "aliases": [],
+      "project": 72,
+      "kind": "report"
+    },
+    {
+      "id": "report-073",
+      "title": "073｜接口链路分析系统",
+      "path": "开题报告/08-部署与运维/073-接口链路分析系统.md",
+      "aliases": [],
+      "project": 73,
+      "kind": "report"
+    },
+    {
+      "id": "report-074",
+      "title": "074｜服务探测与告警平台",
+      "path": "开题报告/08-部署与运维/074-服务探测与告警平台.md",
+      "aliases": [],
+      "project": 74,
+      "kind": "report"
+    },
+    {
+      "id": "report-075",
+      "title": "075｜定时任务调度平台",
+      "path": "开题报告/08-部署与运维/075-定时任务调度平台.md",
+      "aliases": [],
+      "project": 75,
+      "kind": "report"
+    },
+    {
+      "id": "report-076",
+      "title": "076｜数据库备份恢复工具",
+      "path": "开题报告/08-部署与运维/076-数据库备份恢复工具.md",
+      "aliases": [],
+      "project": 76,
+      "kind": "report"
+    },
+    {
+      "id": "report-077",
+      "title": "077｜配置灰度验证平台",
+      "path": "开题报告/08-部署与运维/077-配置灰度验证平台.md",
+      "aliases": [],
+      "project": 77,
+      "kind": "report"
+    },
+    {
+      "id": "report-078",
+      "title": "078｜缓存一致性实验平台",
+      "path": "开题报告/08-部署与运维/078-缓存一致性实验平台.md",
+      "aliases": [],
+      "project": 78,
+      "kind": "report"
+    },
+    {
+      "id": "report-079",
+      "title": "079｜文件断点续传服务",
+      "path": "开题报告/08-部署与运维/079-文件断点续传服务.md",
+      "aliases": [],
+      "project": 79,
+      "kind": "report"
+    },
+    {
+      "id": "report-080",
+      "title": "080｜异步任务处理平台",
+      "path": "开题报告/08-部署与运维/080-异步任务处理平台.md",
+      "aliases": [],
+      "project": 80,
+      "kind": "report"
+    },
+    {
+      "id": "doc-80b80e761f36",
+      "title": "08 · 部署与运维",
+      "path": "开题报告/08-部署与运维/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-081",
+      "title": "081｜本地文件搜索工具",
+      "path": "开题报告/09-桌面与开发工具/081-本地文件搜索工具.md",
+      "aliases": [],
+      "project": 81,
+      "kind": "report"
+    },
+    {
+      "id": "report-082",
+      "title": "082｜重复文件整理工具",
+      "path": "开题报告/09-桌面与开发工具/082-重复文件整理工具.md",
+      "aliases": [],
+      "project": 82,
+      "kind": "report"
+    },
+    {
+      "id": "report-083",
+      "title": "083｜项目环境检查工具",
+      "path": "开题报告/09-桌面与开发工具/083-项目环境检查工具.md",
+      "aliases": [],
+      "project": 83,
+      "kind": "report"
+    },
+    {
+      "id": "report-084",
+      "title": "084｜数据库结构比较工具",
+      "path": "开题报告/09-桌面与开发工具/084-数据库结构比较工具.md",
+      "aliases": [],
+      "project": 84,
+      "kind": "report"
+    },
+    {
+      "id": "report-085",
+      "title": "085｜API调试桌面工具",
+      "path": "开题报告/09-桌面与开发工具/085-API调试桌面工具.md",
+      "aliases": [],
+      "project": 85,
+      "kind": "report"
+    },
+    {
+      "id": "report-086",
+      "title": "086｜Markdown链接检查工具",
+      "path": "开题报告/09-桌面与开发工具/086-Markdown链接检查工具.md",
+      "aliases": [],
+      "project": 86,
+      "kind": "report"
+    },
+    {
+      "id": "report-087",
+      "title": "087｜离线图片批处理工具",
+      "path": "开题报告/09-桌面与开发工具/087-离线图片批处理工具.md",
+      "aliases": [],
+      "project": 87,
+      "kind": "report"
+    },
+    {
+      "id": "report-088",
+      "title": "088｜本地加密备份工具",
+      "path": "开题报告/09-桌面与开发工具/088-本地加密备份工具.md",
+      "aliases": [],
+      "project": 88,
+      "kind": "report"
+    },
+    {
+      "id": "report-089",
+      "title": "089｜Git提交辅助工具",
+      "path": "开题报告/09-桌面与开发工具/089-Git提交辅助工具.md",
+      "aliases": [],
+      "project": 89,
+      "kind": "report"
+    },
+    {
+      "id": "report-090",
+      "title": "090｜日志脱敏打包工具",
+      "path": "开题报告/09-桌面与开发工具/090-日志脱敏打包工具.md",
+      "aliases": [],
+      "project": 90,
+      "kind": "report"
+    },
+    {
+      "id": "doc-182256c01b4f",
+      "title": "09 · 桌面与开发工具",
+      "path": "开题报告/09-桌面与开发工具/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "report-091",
+      "title": "091｜设备接入与离线告警平台",
+      "path": "开题报告/10-物联网与时空应用/091-设备接入与离线告警平台.md",
+      "aliases": [],
+      "project": 91,
+      "kind": "report"
+    },
+    {
+      "id": "report-092",
+      "title": "092｜单车停放分析系统",
+      "path": "开题报告/10-物联网与时空应用/092-单车停放分析系统.md",
+      "aliases": [],
+      "project": 92,
+      "kind": "report"
+    },
+    {
+      "id": "report-093",
+      "title": "093｜冷链温度监测平台",
+      "path": "开题报告/10-物联网与时空应用/093-冷链温度监测平台.md",
+      "aliases": [],
+      "project": 93,
+      "kind": "report"
+    },
+    {
+      "id": "report-094",
+      "title": "094｜灌溉用水仿真平台",
+      "path": "开题报告/10-物联网与时空应用/094-灌溉用水仿真平台.md",
+      "aliases": [],
+      "project": 94,
+      "kind": "report"
+    },
+    {
+      "id": "report-095",
+      "title": "095｜教室环境监测系统",
+      "path": "开题报告/10-物联网与时空应用/095-教室环境监测系统.md",
+      "aliases": [],
+      "project": 95,
+      "kind": "report"
+    },
+    {
+      "id": "report-096",
+      "title": "096｜校园无障碍路径规划系统",
+      "path": "开题报告/10-物联网与时空应用/096-校园无障碍路径规划系统.md",
+      "aliases": [],
+      "project": 96,
+      "kind": "report"
+    },
+    {
+      "id": "report-097",
+      "title": "097｜应急物资调拨仿真系统",
+      "path": "开题报告/10-物联网与时空应用/097-应急物资调拨仿真系统.md",
+      "aliases": [],
+      "project": 97,
+      "kind": "report"
+    },
+    {
+      "id": "report-098",
+      "title": "098｜垃圾收运路线仿真系统",
+      "path": "开题报告/10-物联网与时空应用/098-垃圾收运路线仿真系统.md",
+      "aliases": [],
+      "project": 98,
+      "kind": "report"
+    },
+    {
+      "id": "report-099",
+      "title": "099｜展馆导览与路线规划系统",
+      "path": "开题报告/10-物联网与时空应用/099-展馆导览与路线规划系统.md",
+      "aliases": [],
+      "project": 99,
+      "kind": "report"
+    },
+    {
+      "id": "report-100",
+      "title": "100｜设备状态回放与仿真系统",
+      "path": "开题报告/10-物联网与时空应用/100-设备状态回放与仿真系统.md",
+      "aliases": [],
+      "project": 100,
+      "kind": "report"
+    },
+    {
+      "id": "doc-bd6d616b270d",
+      "title": "10 · 物联网与时空应用",
+      "path": "开题报告/10-物联网与时空应用/目录.md",
+      "aliases": []
+    },
+    {
+      "id": "functions-001",
+      "title": "001｜校园报修管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/001-校园报修管理系统.md",
+      "aliases": [],
+      "project": 1,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-002",
+      "title": "002｜实验设备管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/002-实验设备管理系统.md",
+      "aliases": [],
+      "project": 2,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-003",
+      "title": "003｜毕业设计管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/003-毕业设计管理系统.md",
+      "aliases": [],
+      "project": 3,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-004",
+      "title": "004｜社团活动管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/004-社团活动管理系统.md",
+      "aliases": [],
+      "project": 4,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-005",
+      "title": "005｜宿舍床位管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/005-宿舍床位管理系统.md",
+      "aliases": [],
+      "project": 5,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-006",
+      "title": "006｜失物招领管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/006-失物招领管理系统.md",
+      "aliases": [],
+      "project": 6,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-007",
+      "title": "007｜校园场地管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/007-校园场地管理系统.md",
+      "aliases": [],
+      "project": 7,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-008",
+      "title": "008｜学业预警管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/008-学业预警管理系统.md",
+      "aliases": [],
+      "project": 8,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-009",
+      "title": "009｜学生实习管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/009-学生实习管理系统.md",
+      "aliases": [],
+      "project": 9,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-010",
+      "title": "010｜二手教材管理系统完整功能清单",
+      "path": "功能清单/01-校园服务/010-二手教材管理系统.md",
+      "aliases": [],
+      "project": 10,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-011",
+      "title": "011｜售后工单管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/011-售后工单管理系统.md",
+      "aliases": [],
+      "project": 11,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-012",
+      "title": "012｜审批流程管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/012-审批流程管理系统.md",
+      "aliases": [],
+      "project": 12,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-013",
+      "title": "013｜项目工时管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/013-项目工时管理系统.md",
+      "aliases": [],
+      "project": 13,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-014",
+      "title": "014｜采购入库管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/014-采购入库管理系统.md",
+      "aliases": [],
+      "project": 14,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-015",
+      "title": "015｜仓储库存管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/015-仓储库存管理系统.md",
+      "aliases": [],
+      "project": 15,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-016",
+      "title": "016｜合同履约管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/016-合同履约管理系统.md",
+      "aliases": [],
+      "project": 16,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-017",
+      "title": "017｜设备巡检管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/017-设备巡检管理系统.md",
+      "aliases": [],
+      "project": 17,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-018",
+      "title": "018｜会议任务管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/018-会议任务管理系统.md",
+      "aliases": [],
+      "project": 18,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-019",
+      "title": "019｜企业培训管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/019-企业培训管理系统.md",
+      "aliases": [],
+      "project": 19,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-020",
+      "title": "020｜志愿服务管理系统完整功能清单",
+      "path": "功能清单/02-企业协作/020-志愿服务管理系统.md",
+      "aliases": [],
+      "project": 20,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-021",
+      "title": "021｜门店预约管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/021-门店预约管理系统.md",
+      "aliases": [],
+      "project": 21,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-022",
+      "title": "022｜食堂订餐管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/022-食堂订餐管理系统.md",
+      "aliases": [],
+      "project": 22,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-023",
+      "title": "023｜自提柜管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/023-自提柜管理系统.md",
+      "aliases": [],
+      "project": 23,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-024",
+      "title": "024｜停车预约管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/024-停车预约管理系统.md",
+      "aliases": [],
+      "project": 24,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-025",
+      "title": "025｜物品租赁管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/025-物品租赁管理系统.md",
+      "aliases": [],
+      "project": 25,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-026",
+      "title": "026｜活动票务管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/026-活动票务管理系统.md",
+      "aliases": [],
+      "project": 26,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-027",
+      "title": "027｜团购核销管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/027-团购核销管理系统.md",
+      "aliases": [],
+      "project": 27,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-028",
+      "title": "028｜积分兑换管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/028-积分兑换管理系统.md",
+      "aliases": [],
+      "project": 28,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-029",
+      "title": "029｜订阅权益管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/029-订阅权益管理系统.md",
+      "aliases": [],
+      "project": 29,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-030",
+      "title": "030｜团餐配送管理系统完整功能清单",
+      "path": "功能清单/03-交易与履约/030-团餐配送管理系统.md",
+      "aliases": [],
+      "project": 30,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-031",
+      "title": "031｜表格数据质量校验系统完整功能清单",
+      "path": "功能清单/04-数据分析/031-表格数据质量校验系统.md",
+      "aliases": [],
+      "project": 31,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-032",
+      "title": "032｜数据清洗与任务编排平台完整功能清单",
+      "path": "功能清单/04-数据分析/032-数据清洗与任务编排平台.md",
+      "aliases": [],
+      "project": 32,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-033",
+      "title": "033｜软件缺陷管理系统完整功能清单",
+      "path": "功能清单/04-数据分析/033-软件缺陷管理系统.md",
+      "aliases": [],
+      "project": 33,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-034",
+      "title": "034｜校园能耗分析系统完整功能清单",
+      "path": "功能清单/04-数据分析/034-校园能耗分析系统.md",
+      "aliases": [],
+      "project": 34,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-035",
+      "title": "035｜招聘技能需求分析系统完整功能清单",
+      "path": "功能清单/04-数据分析/035-招聘技能需求分析系统.md",
+      "aliases": [],
+      "project": 35,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-036",
+      "title": "036｜开放数据管理系统完整功能清单",
+      "path": "功能清单/04-数据分析/036-开放数据管理系统.md",
+      "aliases": [],
+      "project": 36,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-037",
+      "title": "037｜食堂销量预测系统完整功能清单",
+      "path": "功能清单/04-数据分析/037-食堂销量预测系统.md",
+      "aliases": [],
+      "project": 37,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-038",
+      "title": "038｜公交到站与换乘分析系统完整功能清单",
+      "path": "功能清单/04-数据分析/038-公交到站与换乘分析系统.md",
+      "aliases": [],
+      "project": 38,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-039",
+      "title": "039｜课程评价管理系统完整功能清单",
+      "path": "功能清单/04-数据分析/039-课程评价管理系统.md",
+      "aliases": [],
+      "project": 39,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-040",
+      "title": "040｜数据血缘分析平台完整功能清单",
+      "path": "功能清单/04-数据分析/040-数据血缘分析平台.md",
+      "aliases": [],
+      "project": 40,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-041",
+      "title": "041｜校园知识库问答系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/041-校园知识库问答系统.md",
+      "aliases": [],
+      "project": 41,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-042",
+      "title": "042｜课程资源检索系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/042-课程资源检索系统.md",
+      "aliases": [],
+      "project": 42,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-043",
+      "title": "043｜相似问题归并系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/043-相似问题归并系统.md",
+      "aliases": [],
+      "project": 43,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-044",
+      "title": "044｜论文阅读与引用定位助手完整功能清单",
+      "path": "功能清单/05-人工智能与检索/044-论文阅读与引用定位助手.md",
+      "aliases": [],
+      "project": 44,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-045",
+      "title": "045｜合同条款差异复核系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/045-合同条款差异复核系统.md",
+      "aliases": [],
+      "project": 45,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-046",
+      "title": "046｜扫描表单识别与校验系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/046-扫描表单识别与校验系统.md",
+      "aliases": [],
+      "project": 46,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-047",
+      "title": "047｜学习资源推荐系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/047-学习资源推荐系统.md",
+      "aliases": [],
+      "project": 47,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-048",
+      "title": "048｜产品反馈管理系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/048-产品反馈管理系统.md",
+      "aliases": [],
+      "project": 48,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-049",
+      "title": "049｜新闻出处核对助手完整功能清单",
+      "path": "功能清单/05-人工智能与检索/049-新闻出处核对助手.md",
+      "aliases": [],
+      "project": 49,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-050",
+      "title": "050｜图片近重复检索系统完整功能清单",
+      "path": "功能清单/05-人工智能与检索/050-图片近重复检索系统.md",
+      "aliases": [],
+      "project": 50,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-051",
+      "title": "051｜OpenAPI契约测试平台完整功能清单",
+      "path": "功能清单/06-测试与质量/051-OpenAPI契约测试平台.md",
+      "aliases": [],
+      "project": 51,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-052",
+      "title": "052｜浏览器回归测试平台完整功能清单",
+      "path": "功能清单/06-测试与质量/052-浏览器回归测试平台.md",
+      "aliases": [],
+      "project": 52,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-053",
+      "title": "053｜接口录制与回放工具完整功能清单",
+      "path": "功能清单/06-测试与质量/053-接口录制与回放工具.md",
+      "aliases": [],
+      "project": 53,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-054",
+      "title": "054｜测试用例优先级分析系统完整功能清单",
+      "path": "功能清单/06-测试与质量/054-测试用例优先级分析系统.md",
+      "aliases": [],
+      "project": 54,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-055",
+      "title": "055｜环境诊断工具完整功能清单",
+      "path": "功能清单/06-测试与质量/055-环境诊断工具.md",
+      "aliases": [],
+      "project": 55,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-056",
+      "title": "056｜测试覆盖率门禁平台完整功能清单",
+      "path": "功能清单/06-测试与质量/056-测试覆盖率门禁平台.md",
+      "aliases": [],
+      "project": 56,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-057",
+      "title": "057｜前端性能回归工具完整功能清单",
+      "path": "功能清单/06-测试与质量/057-前端性能回归工具.md",
+      "aliases": [],
+      "project": 57,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-058",
+      "title": "058｜数据库迁移验证平台完整功能清单",
+      "path": "功能清单/06-测试与质量/058-数据库迁移验证平台.md",
+      "aliases": [],
+      "project": 58,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-059",
+      "title": "059｜无障碍检查工具完整功能清单",
+      "path": "功能清单/06-测试与质量/059-无障碍检查工具.md",
+      "aliases": [],
+      "project": 59,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-060",
+      "title": "060｜并发故障验证平台完整功能清单",
+      "path": "功能清单/06-测试与质量/060-并发故障验证平台.md",
+      "aliases": [],
+      "project": 60,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-061",
+      "title": "061｜多租户权限验证平台完整功能清单",
+      "path": "功能清单/07-安全与隐私/061-多租户权限验证平台.md",
+      "aliases": [],
+      "project": 61,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-062",
+      "title": "062｜文档脱敏工具完整功能清单",
+      "path": "功能清单/07-安全与隐私/062-文档脱敏工具.md",
+      "aliases": [],
+      "project": 62,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-063",
+      "title": "063｜数据授权管理系统完整功能清单",
+      "path": "功能清单/07-安全与隐私/063-数据授权管理系统.md",
+      "aliases": [],
+      "project": 63,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-064",
+      "title": "064｜软件依赖与许可证检查工具完整功能清单",
+      "path": "功能清单/07-安全与隐私/064-软件依赖与许可证检查工具.md",
+      "aliases": [],
+      "project": 64,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-065",
+      "title": "065｜提交密钥检测工具完整功能清单",
+      "path": "功能清单/07-安全与隐私/065-提交密钥检测工具.md",
+      "aliases": [],
+      "project": 65,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-066",
+      "title": "066｜文件上传与安全预览系统完整功能清单",
+      "path": "功能清单/07-安全与隐私/066-文件上传与安全预览系统.md",
+      "aliases": [],
+      "project": 66,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-067",
+      "title": "067｜账号会话安全系统完整功能清单",
+      "path": "功能清单/07-安全与隐私/067-账号会话安全系统.md",
+      "aliases": [],
+      "project": 67,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-068",
+      "title": "068｜数据导出管理系统完整功能清单",
+      "path": "功能清单/07-安全与隐私/068-数据导出管理系统.md",
+      "aliases": [],
+      "project": 68,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-069",
+      "title": "069｜审计摘要与篡改验证工具完整功能清单",
+      "path": "功能清单/07-安全与隐私/069-审计摘要与篡改验证工具.md",
+      "aliases": [],
+      "project": 69,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-070",
+      "title": "070｜接口配额与限流网关完整功能清单",
+      "path": "功能清单/07-安全与隐私/070-接口配额与限流网关.md",
+      "aliases": [],
+      "project": 70,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-071",
+      "title": "071｜容器应用发布与回滚平台完整功能清单",
+      "path": "功能清单/08-部署与运维/071-容器应用发布与回滚平台.md",
+      "aliases": [],
+      "project": 71,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-072",
+      "title": "072｜应用日志检索平台完整功能清单",
+      "path": "功能清单/08-部署与运维/072-应用日志检索平台.md",
+      "aliases": [],
+      "project": 72,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-073",
+      "title": "073｜接口链路分析系统完整功能清单",
+      "path": "功能清单/08-部署与运维/073-接口链路分析系统.md",
+      "aliases": [],
+      "project": 73,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-074",
+      "title": "074｜服务探测与告警平台完整功能清单",
+      "path": "功能清单/08-部署与运维/074-服务探测与告警平台.md",
+      "aliases": [],
+      "project": 74,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-075",
+      "title": "075｜定时任务调度平台完整功能清单",
+      "path": "功能清单/08-部署与运维/075-定时任务调度平台.md",
+      "aliases": [],
+      "project": 75,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-076",
+      "title": "076｜数据库备份恢复工具完整功能清单",
+      "path": "功能清单/08-部署与运维/076-数据库备份恢复工具.md",
+      "aliases": [],
+      "project": 76,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-077",
+      "title": "077｜配置灰度验证平台完整功能清单",
+      "path": "功能清单/08-部署与运维/077-配置灰度验证平台.md",
+      "aliases": [],
+      "project": 77,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-078",
+      "title": "078｜缓存一致性实验平台完整功能清单",
+      "path": "功能清单/08-部署与运维/078-缓存一致性实验平台.md",
+      "aliases": [],
+      "project": 78,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-079",
+      "title": "079｜文件断点续传服务完整功能清单",
+      "path": "功能清单/08-部署与运维/079-文件断点续传服务.md",
+      "aliases": [],
+      "project": 79,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-080",
+      "title": "080｜异步任务处理平台完整功能清单",
+      "path": "功能清单/08-部署与运维/080-异步任务处理平台.md",
+      "aliases": [],
+      "project": 80,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-081",
+      "title": "081｜本地文件搜索工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/081-本地文件搜索工具.md",
+      "aliases": [],
+      "project": 81,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-082",
+      "title": "082｜重复文件整理工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/082-重复文件整理工具.md",
+      "aliases": [],
+      "project": 82,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-083",
+      "title": "083｜项目环境检查工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/083-项目环境检查工具.md",
+      "aliases": [],
+      "project": 83,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-084",
+      "title": "084｜数据库结构比较工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/084-数据库结构比较工具.md",
+      "aliases": [],
+      "project": 84,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-085",
+      "title": "085｜API调试桌面工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/085-API调试桌面工具.md",
+      "aliases": [],
+      "project": 85,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-086",
+      "title": "086｜Markdown链接检查工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/086-Markdown链接检查工具.md",
+      "aliases": [],
+      "project": 86,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-087",
+      "title": "087｜离线图片批处理工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/087-离线图片批处理工具.md",
+      "aliases": [],
+      "project": 87,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-088",
+      "title": "088｜本地加密备份工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/088-本地加密备份工具.md",
+      "aliases": [],
+      "project": 88,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-089",
+      "title": "089｜Git提交辅助工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/089-Git提交辅助工具.md",
+      "aliases": [],
+      "project": 89,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-090",
+      "title": "090｜日志脱敏打包工具完整功能清单",
+      "path": "功能清单/09-桌面与开发工具/090-日志脱敏打包工具.md",
+      "aliases": [],
+      "project": 90,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-091",
+      "title": "091｜设备接入与离线告警平台完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/091-设备接入与离线告警平台.md",
+      "aliases": [],
+      "project": 91,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-092",
+      "title": "092｜单车停放分析系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/092-单车停放分析系统.md",
+      "aliases": [],
+      "project": 92,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-093",
+      "title": "093｜冷链温度监测平台完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/093-冷链温度监测平台.md",
+      "aliases": [],
+      "project": 93,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-094",
+      "title": "094｜灌溉用水仿真平台完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/094-灌溉用水仿真平台.md",
+      "aliases": [],
+      "project": 94,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-095",
+      "title": "095｜教室环境监测系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/095-教室环境监测系统.md",
+      "aliases": [],
+      "project": 95,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-096",
+      "title": "096｜校园无障碍路径规划系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/096-校园无障碍路径规划系统.md",
+      "aliases": [],
+      "project": 96,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-097",
+      "title": "097｜应急物资调拨仿真系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/097-应急物资调拨仿真系统.md",
+      "aliases": [],
+      "project": 97,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-098",
+      "title": "098｜垃圾收运路线仿真系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/098-垃圾收运路线仿真系统.md",
+      "aliases": [],
+      "project": 98,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-099",
+      "title": "099｜展馆导览与路线规划系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/099-展馆导览与路线规划系统.md",
+      "aliases": [],
+      "project": 99,
+      "kind": "functions"
+    },
+    {
+      "id": "functions-100",
+      "title": "100｜设备状态回放与仿真系统完整功能清单",
+      "path": "功能清单/10-物联网与时空应用/100-设备状态回放与仿真系统.md",
+      "aliases": [],
+      "project": 100,
+      "kind": "functions"
+    },
+    {
+      "id": "doc-c97ca75daee3",
+      "title": "100题功能模块总览",
+      "path": ".github/resources/docs/功能模块总览.md",
+      "aliases": [
+        "docs/功能模块总览.md"
+      ]
+    },
+    {
+      "id": "doc-47efea903fde",
+      "title": "参考资料与核查记录",
+      "path": ".github/resources/docs/参考资料与核查记录.md",
+      "aliases": [
+        "docs/参考资料与核查记录.md"
+      ]
+    },
+    {
+      "id": "doc-6a1e86818922",
+      "title": "学术使用与报告修改说明",
+      "path": ".github/resources/docs/学术使用与报告修改说明.md",
+      "aliases": [
+        "docs/学术使用与报告修改说明.md"
+      ]
+    },
+    {
+      "id": "doc-47e87470d87d",
+      "title": "完整功能清单使用说明",
+      "path": ".github/resources/docs/完整功能清单使用说明.md",
+      "aliases": [
+        "docs/完整功能清单使用说明.md"
+      ]
+    },
+    {
+      "id": "doc-720d2c1dba03",
+      "title": "技术栈与难度索引",
+      "path": ".github/resources/docs/技术栈与难度索引.md",
+      "aliases": [
+        "docs/技术栈与难度索引.md"
+      ]
+    },
+    {
+      "id": "doc-419dd9181787",
+      "title": "选题类型、技术栈与难度组合索引",
+      "path": ".github/resources/docs/技术栈与难度组合索引.md",
+      "aliases": [
+        "docs/技术栈与难度组合索引.md"
+      ]
+    },
+    {
+      "id": "doc-b4ed163dab8c",
+      "title": "技术栈选择指南",
+      "path": ".github/resources/docs/技术栈选择指南.md",
+      "aliases": [
+        "docs/技术栈选择指南.md"
+      ]
+    },
+    {
+      "id": "doc-b0b268be6a30",
+      "title": "接口设计文档",
+      "path": ".github/resources/docs/接口设计文档.md",
+      "aliases": [
+        "docs/接口设计文档.md"
+      ]
+    },
+    {
+      "id": "doc-f9f2e85c012d",
+      "title": "数据库设计文档",
+      "path": ".github/resources/docs/数据库设计文档.md",
+      "aliases": [
+        "docs/数据库设计文档.md"
+      ]
+    },
+    {
+      "id": "doc-2c8e4223290c",
+      "title": "更新日志",
+      "path": ".github/resources/docs/更新日志.md",
+      "aliases": [
+        "docs/更新日志.md"
+      ]
+    },
+    {
+      "id": "doc-3ca4fee16014",
+      "title": "概要设计说明书",
+      "path": ".github/resources/docs/概要设计说明书.md",
+      "aliases": [
+        "docs/概要设计说明书.md"
+      ]
+    },
+    {
+      "id": "doc-eed2acd568ea",
+      "title": "测试用例与测试报告",
+      "path": ".github/resources/docs/测试用例与测试报告.md",
+      "aliases": [
+        "docs/测试用例与测试报告.md"
+      ]
+    },
+    {
+      "id": "doc-38d3b0b84b17",
+      "title": "环境说明",
+      "path": ".github/resources/docs/环境说明.md",
+      "aliases": [
+        "docs/环境说明.md"
+      ]
+    },
+    {
+      "id": "doc-7f17aca1c5a1",
+      "title": "用户使用手册",
+      "path": ".github/resources/docs/用户使用手册.md",
+      "aliases": [
+        "docs/用户使用手册.md"
+      ]
+    },
+    {
+      "id": "doc-0470607433a7",
+      "title": "若依Plus开发约定",
+      "path": ".github/resources/docs/若依Plus开发约定.md",
+      "aliases": [
+        "docs/若依Plus开发约定.md"
+      ]
+    },
+    {
+      "id": "doc-004a3fc1d2eb",
+      "title": "详细设计说明书",
+      "path": ".github/resources/docs/详细设计说明书.md",
+      "aliases": [
+        "docs/详细设计说明书.md"
+      ]
+    },
+    {
+      "id": "doc-e5abb66658db",
+      "title": "贡献指南",
+      "path": ".github/resources/docs/贡献指南.md",
+      "aliases": [
+        "docs/贡献指南.md"
+      ]
+    },
+    {
+      "id": "guide",
+      "title": "选题指南",
+      "path": ".github/resources/docs/选题指南.md",
+      "aliases": [
+        "docs/选题指南.md"
+      ]
+    },
+    {
+      "id": "doc-d9874397dbab",
+      "title": "GitHub上传与维护说明",
+      "path": ".github/resources/docs/部署说明文档.md",
+      "aliases": [
+        "docs/部署说明文档.md"
+      ]
+    },
+    {
+      "id": "doc-8c9b03d7b13d",
+      "title": "需求规格说明书",
+      "path": ".github/resources/docs/需求规格说明书.md",
+      "aliases": [
+        "docs/需求规格说明书.md"
+      ]
+    },
+    {
+      "id": "doc-b51dad5508ff",
+      "title": "项目总结文档",
+      "path": ".github/resources/docs/项目总结文档.md",
+      "aliases": [
+        "docs/项目总结文档.md"
+      ]
+    },
+    {
+      "id": "doc-9fbfde9f718f",
+      "title": "开题报告模板",
+      "path": ".github/resources/templates/开题报告模板.md",
+      "aliases": [
+        "templates/开题报告模板.md"
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "补充资料目录",
+      "path": ".github/resources/资料目录.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-05c6104ecbaa",
+      "title": "展示站开发设计说明",
+      "path": "website/docs/开发设计说明.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-c551737f92aa",
+      "title": "展示站更新日志",
+      "path": "website/docs/更新日志.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-d34e53f26612",
+      "title": "展示站测试报告",
+      "path": "website/docs/测试报告.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-aaa18f8b8691",
+      "title": "展示站环境与部署说明",
+      "path": "website/docs/环境与部署说明.md",
+      "aliases": []
+    },
+    {
+      "id": "doc-0eb684c3ea7b",
+      "title": "毕设选题库展示站",
+      "path": "website/README.md",
+      "aliases": []
+    }
+  ]
+}

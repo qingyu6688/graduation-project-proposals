@@ -1,0 +1,75 @@
+import { useEffect, useRef, useState, type JSX } from 'react';
+import { BookOpenText, ListChecks, DownloadSimple, LinkSimple, CircleNotch, List, CaretDown } from '@phosphor-icons/react';
+import { loadDocument } from '../api/documents';
+import { documents, documentHeadings } from '../utils/documents';
+import { downloadMarkdown } from '../utils/download';
+import { projects } from '../utils/catalog';
+import { restorePosition } from '../utils/navigation';
+import type { DocumentContent, DocumentHeading } from '../types/document';
+import { MarkdownDocument } from '../components/MarkdownDocument';
+import { SiteLink } from '../components/SiteLink';
+
+function Contents({ headings }: { headings: DocumentHeading[] }): JSX.Element {
+  return <nav className="document-contents" aria-label="文档章节">{headings.map((heading) =>
+    <a key={heading.id} className={heading.depth === 3 ? 'subheading' : ''} href={`#${heading.id}`}>{heading.title}</a>)}</nav>;
+}
+
+function DocumentBody({ content }: { content: DocumentContent }): JSX.Element {
+  const [message, setMessage] = useState('');
+  const heading = useRef<HTMLHeadingElement>(null);
+  const project = projects.find((item) => item.id === content.project);
+  const headings = documentHeadings(content.markdown);
+  const kind = content.kind === 'report' ? '开题报告' : content.kind === 'functions' ? '完整功能清单' : '选题资料';
+  useEffect(() => {
+    document.title = `${content.title} · ${kind} · 毕设选题库`;
+    heading.current?.focus({ preventScroll: true });
+    restorePosition();
+  }, [content.title, kind]);
+  const copyLink = async (): Promise<void> => {
+    try { await navigator.clipboard.writeText(window.location.href); setMessage('阅读链接已复制'); }
+    catch { setMessage('复制未成功，请复制浏览器地址栏中的链接。'); }
+  };
+  return <main id="top" className="reader-page shell">
+    <div className="reader-breadcrumb"><SiteLink href="#catalog">选题目录</SiteLink><span>/</span><span>{kind}</span>
+      {project && <span className="project-id">#{String(project.id).padStart(3, '0')}</span>}</div>
+    <header className="reader-heading"><span className="reader-eyebrow"><BookOpenText size={19} />{kind}</span>
+      <h1 ref={heading} tabIndex={-1}>{project?.title ?? content.title}</h1>
+      {project ? <p>{project.backend} · {project.frontend} · {project.difficulty} · 核心开发 {project.weeks}</p> : <p>在线阅读完整资料，也可以下载 Markdown 文件留存。</p>}
+      <div className="reader-actions"><button className="button button-outline" onClick={(): void => downloadMarkdown(content)}><DownloadSimple size={19} /> 下载本篇</button>
+        <button className="button button-quiet" onClick={(): void => { void copyLink(); }}><LinkSimple size={19} /> 复制阅读链接</button>
+        <span role="status">{message}</span></div>
+    </header>
+    {project && <nav className="reader-switch" aria-label="当前项目资料">
+      <SiteLink href={`?project=${project.id}`}>项目介绍</SiteLink>
+      <SiteLink href={project.reportUrl} aria-current={content.kind === 'report' ? 'page' : undefined}><BookOpenText size={18} />开题报告</SiteLink>
+      <SiteLink href={project.functionsUrl} aria-current={content.kind === 'functions' ? 'page' : undefined}><ListChecks size={19} />完整功能清单</SiteLink>
+    </nav>}
+    <div className="reader-layout">
+      <aside className="reader-sidebar"><p><List size={19} /> 本篇目录</p><Contents headings={headings} />
+        <SiteLink className="reader-back" href="#catalog">返回选题目录</SiteLink></aside>
+      <div className="reader-content"><details className="reader-mobile-contents"><summary>本篇目录<CaretDown size={18} /></summary><Contents headings={headings} /></details>
+        <article className="document-paper" aria-label={`${kind}全文`}><MarkdownDocument markdown={content.markdown} path={content.path} /></article>
+        <div className="reader-end"><span>已展示这份资料的全部内容。</span><SiteLink href="#catalog">继续选择项目</SiteLink></div>
+      </div>
+    </div>
+  </main>;
+}
+
+export default function DocumentReader({ id }: { id: string }): JSX.Element {
+  const [content, setContent] = useState<DocumentContent | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const known = documents.some((item) => item.id === id);
+  useEffect(() => {
+    let cancelled = false;
+    loadDocument(id).then((value) => { if (!cancelled) setContent(value); })
+      .catch(() => { if (!cancelled) setFailed(true); });
+    return (): void => { cancelled = true; };
+  }, [id, attempt]);
+  if (!known || failed) return <main className="reader-page shell empty-state"><h1>{known ? '这份资料暂时未能加载' : '没有找到这份资料'}</h1>
+    <p>{known ? '请检查网络后重试，或返回目录选择其他资料。' : '链接可能不完整，请从选题目录重新打开。'}</p>
+    {known && <button className="button button-primary" onClick={(): void => { setFailed(false); setAttempt(attempt + 1); }}>重新加载</button>}
+    <SiteLink className="button button-outline" href="#catalog">返回选题目录</SiteLink></main>;
+  if (!content) return <main className="reader-page shell loading-state" role="status"><CircleNotch size={24} /> 正在打开完整资料…</main>;
+  return <DocumentBody content={content} />;
+}

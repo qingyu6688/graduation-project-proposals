@@ -3,6 +3,7 @@ import { BookmarkSimple, BookOpenText, ListChecks, Clock, Stack } from '@phospho
 import type { Project } from '../types/catalog';
 import { ProjectIcon } from './ProjectIcon';
 import { projectTypes } from '../utils/catalog';
+import { SiteLink } from './SiteLink';
 
 interface Props { project: Project; saved: boolean; onSave: (id: number) => void; onOpen: (id: number) => void }
 
@@ -19,7 +20,7 @@ export function ProjectCard({ project, saved, onSave, onOpen }: Props): JSX.Elem
     <div className="tags"><span>{project.backend}</span><span>{project.frontend}</span>
       <span className={`difficulty level-${project.level}`}>{project.difficulty}</span></div>
     <div className="card-meta"><span><Stack size={16} /> {project.moduleCount} 个模块</span><span><Clock size={16} /> {project.weeks}</span></div>
-    <div className="card-links"><a href={project.reportUrl} target="_blank" rel="noreferrer"><BookOpenText size={17} /> 开题报告</a>
-      <a href={project.functionsUrl} target="_blank" rel="noreferrer"><ListChecks size={18} /> 完整功能清单</a></div>
+    <div className="card-links"><SiteLink href={project.reportUrl}><BookOpenText size={17} /> 开题报告</SiteLink>
+      <SiteLink href={project.functionsUrl}><ListChecks size={18} /> 完整功能清单</SiteLink></div>
   </article>;
 }

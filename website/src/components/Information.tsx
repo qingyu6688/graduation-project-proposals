@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { BookOpenText, ListChecks, Code, CheckCircle, Compass, Target, PencilLine, CaretDown, GraduationCap, GithubLogo } from '@phosphor-icons/react';
-import { repository } from '../utils/catalog';
+import { BookOpenText, ListChecks, Code, CheckCircle, Compass, Target, PencilLine, CaretDown, GraduationCap, ChatText } from '@phosphor-icons/react';
+import { SiteLink } from './SiteLink';
 
 const guide = [
   { icon: Compass, title: '选一个熟悉的方向', text: '从你能接触到的真实问题出发，优先考虑已有技术基础、能获得数据的课题。' },
@@ -26,7 +26,7 @@ function Resources(): JSX.Element {
       <h4>拟解决的问题</h4><p>群聊报修难以确认处理责任，返修与超时记录容易丢失。</p>
       <h4>核心研究模块</h4><ul>{['位置与故障申报', '技能与负载派工', '超时升级与返修追踪'].map((label) => <li key={label}><CheckCircle size={18} />{label}<span>必做</span></li>)}</ul>
       <div className="document-callout"><strong>验收不是“页面能打开”</strong><p>两人竞争接单时仅一人成功，改派保留原记录。</p></div>
-      <a href={`${repository}/blob/main/${encodeURI('开题报告/01-校园服务/001-校园报修管理系统.md')}`} target="_blank" rel="noreferrer">阅读这份完整报告</a>
+      <SiteLink href="?document=report-001">阅读这份完整报告</SiteLink>
     </div>
   </div></section>;
 }
@@ -35,13 +35,13 @@ function Guide(): JSX.Element {
   return <section className="shell section guide-section" id="guide"><div className="section-heading"><h2>把选题，变成可以落地的计划</h2><p>适合自己的，比看起来复杂的更重要。</p></div>
     <div className="guide-steps">{guide.map(({ icon: Icon, title, text }) => <div key={title} className="guide-step"><Icon size={28} weight="duotone" /><h3>{title}</h3><p>{text}</p></div>)}</div>
     <div className="guide-note"><BookOpenText size={20} /><p>所有资料都是开题阶段草案，请结合实际研究修改。</p>
-      <a href={`${repository}/blob/main/${encodeURI('.github/resources/docs/选题指南.md')}`} target="_blank" rel="noreferrer">阅读选题指南</a></div>
+      <SiteLink href="?document=guide">阅读选题指南</SiteLink></div>
   </section>;
 }
 
 function Faq(): JSX.Element {
   return <section className="shell section faq-section" id="faq"><div><h2>选题前，<br />你可能还想知道</h2><p>关于资料、技术和工作量。</p>
-    <a className="text-action" href={`${repository}/issues`} target="_blank" rel="noreferrer"><GithubLogo size={20} /> 在 GitHub 反馈问题</a></div>
+    <SiteLink className="text-action" href="?view=feedback"><ChatText size={20} /> 反馈资料问题</SiteLink></div>
     <div className="faq-list">{questions.map(([question, answer], index) => <details key={question} open={index === 0}><summary>{question}<CaretDown size={18} /></summary><p>{answer}</p></details>)}</div>
   </section>;
 }
@@ -49,9 +49,9 @@ function Faq(): JSX.Element {
 export function Information(): JSX.Element { return <><Resources /><Guide /><Faq /></>; }
 
 export function Footer(): JSX.Element {
-  return <footer className="site-footer"><div className="shell footer-main"><div><a href="#top" className="brand"><span className="brand-mark"><GraduationCap size={25} weight="fill" /></span>毕设选题库</a><p>从一个具体的问题，开始你的毕业设计。</p></div>
-    <div className="footer-links"><a href={repository} target="_blank" rel="noreferrer">GitHub 仓库</a><a href={`${repository}/releases/latest`} target="_blank" rel="noreferrer">资料下载</a>
-      <a href={`${repository}/blob/main/LICENSE.md`} target="_blank" rel="noreferrer">使用许可</a></div></div>
+  return <footer className="site-footer"><div className="shell footer-main"><div><SiteLink href="#top" className="brand"><span className="brand-mark"><GraduationCap size={25} weight="fill" /></span>毕设选题库</SiteLink><p>从一个具体的问题，开始你的毕业设计。</p></div>
+    <div className="footer-links"><SiteLink href="?document=resources">配套资料</SiteLink><SiteLink href="?view=downloads">资料下载</SiteLink>
+      <SiteLink href="?document=license">使用许可</SiteLink></div></div>
     <div className="shell footer-bottom"><span>© 2026 毕设选题库</span><span>100 个选题，留给你自己的实现。</span></div>
   </footer>;
 }

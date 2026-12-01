@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defaults, filterProjects, pageProjects, parseFavorites, projects, projectTypes, readFilters, stats, writeFilters } from '../src/utils/catalog';
 import { loadModules } from '../src/api/modules';
+import { documents } from '../src/utils/documents';
 
 describe('选题目录与组合筛选', () => {
   it('100题在九种类型中唯一归属，200个文档地址指向真实原文件', () => {
@@ -11,11 +12,10 @@ describe('选题目录与组合筛选', () => {
     for (const type of projectTypes) expect(projects.filter((project) => project.type === type.key)).toHaveLength(type.count);
     for (const project of projects) {
       for (const link of [project.reportUrl, project.functionsUrl]) {
-        const url = new URL(link);
-        expect(url.origin).toBe('https://github.com');
-        const prefix = '/qingyu6688/graduation-project-proposals/blob/main/';
-        expect(url.pathname.startsWith(prefix)).toBe(true);
-        const path = decodeURIComponent(url.pathname.slice(prefix.length));
+        const url = new URL(link, 'https://example.test/');
+        expect(url.origin).toBe('https://example.test');
+        const path = documents.find((item) => item.id === url.searchParams.get('document'))?.path;
+        expect(path).toBeDefined();
         expect(existsSync(fileURLToPath(new URL(`../../${path}`, import.meta.url)))).toBe(true);
       }
     }

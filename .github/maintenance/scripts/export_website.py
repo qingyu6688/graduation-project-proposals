@@ -1,12 +1,12 @@
-"""从选题唯一内容源导出前端摘要和按需加载的完整功能。"""
+"""从选题唯一内容源导出前端摘要、完整功能与站内阅读原文。"""
 
 from __future__ import annotations
 
 import argparse
 import json
+import hashlib
 import sys
 from pathlib import Path
-from urllib.parse import quote
 
 MAINTENANCE_ROOT = Path(__file__).resolve().parents[1]
 ROOT = MAINTENANCE_ROOT.parents[1]
@@ -39,6 +39,41 @@ def website_outputs() -> dict[Path, str]:
     for identifier, modules in details.items():
         path = directory / "modules" / f"{int(identifier):03d}.json"
         outputs[path] = json.dumps(modules, ensure_ascii=False, separators=(",", ":")) + "\n"
+    outputs.update(document_outputs(topics, config))
+    return outputs
+
+
+def document_outputs(topics: list[Topic], config: dict) -> dict[Path, str]:
+    """保留原文，单独导出全文与路径索引，避免首屏下载全部资料。"""
+    identifiers = {"README.md": "library", "LICENSE.md": "license",
+                   ".github/resources/docs/选题指南.md": "guide",
+                   ".github/resources/资料目录.md": "resources"}
+    project_documents = {}
+    for topic in topics:
+        for kind, path in [("report", report_path(topic, config)), ("functions", function_path(topic, config))]:
+            identifiers[path.as_posix()] = f"{kind}-{topic.id:03d}"
+            project_documents[path.as_posix()] = {"project": topic.id, "kind": kind}
+    paths = [ROOT / "README.md", ROOT / "LICENSE.md"]
+    for directory in ["开题报告", "功能清单", ".github/resources", "website/docs"]:
+        paths.extend(sorted((ROOT / directory).rglob("*.md")))
+    paths.append(ROOT / "website/README.md")
+    legacy = json.loads((MAINTENANCE_ROOT / "catalog/legacy_documents.json").read_text(encoding="utf-8"))["documents"]
+    aliases = {entry["legacy_path"]: entry["canonical_path"] for entry in legacy}
+    outputs, documents = {}, []
+    for path in paths:
+        relative = path.relative_to(ROOT).as_posix()
+        identifier = identifiers.get(relative, "doc-" + hashlib.sha256(relative.encode()).hexdigest()[:12])
+        content = path.read_text(encoding="utf-8")
+        title = next((line[2:].strip() for line in content.splitlines() if line.startswith("# ")), path.stem)
+        metadata = {"id": identifier, "title": title, "path": relative,
+                    "aliases": [old for old, new in aliases.items() if new == relative],
+                    **project_documents.get(relative, {})}
+        documents.append(metadata)
+        outputs[Path(f"website/src/data/documents/{identifier}.json")] = json.dumps(
+            {**metadata, "markdown": content, "legacy": {old: (ROOT / old).read_text(encoding="utf-8")
+             for old in metadata["aliases"]}}, ensure_ascii=False, separators=(",", ":")) + "\n"
+    outputs[Path("website/src/data/documents.json")] = json.dumps(
+        {"version": config["version"], "documents": documents}, ensure_ascii=False, indent=2) + "\n"
     return outputs
 
 
@@ -47,7 +82,6 @@ def topic_summary(topic: Topic, config: dict, groups: list[dict], kind: str, mod
                    if group["dimension"] == "后端 / 核心技术" and topic in group["topics"])
     frontend = next(group["label"] for group in groups
                     if group["dimension"] == "前端 / 界面" and topic in group["topics"])
-    base = config["repository_url"] + "/blob/main/"
     return {"id": topic.id, "title": topic.title, "type": kind, "level": topic.level,
             "difficulty": LEVELS[topic.level], "weeks": CORE_WEEKS[topic.level].replace("—", "-"),
             "backend": backend, "frontend": frontend, "backendLabel": stack_for(topic, config)["label"],
@@ -57,8 +91,8 @@ def topic_summary(topic: Topic, config: dict, groups: list[dict], kind: str, mod
             "modules": [module["name"] for module in modules], "moduleCount": len(modules),
             "featureCount": sum(len(module["features"]) for module in modules),
             "recommended": topic.id in config["recommended"],
-            "reportUrl": base + quote(report_path(topic, config).as_posix(), safe="/"),
-            "functionsUrl": base + quote(function_path(topic, config).as_posix(), safe="/")}
+            "reportUrl": f"?document=report-{topic.id:03d}",
+            "functionsUrl": f"?document=functions-{topic.id:03d}"}
 
 
 def main() -> int:
@@ -77,7 +111,7 @@ def main() -> int:
     except (OSError, ValueError, TypeError, KeyError) as error:
         print(f"前端资料处理失败：{error}")
         return 1
-    print("前端资料检查通过。" if arguments.check else "已导出100题介绍与完整功能模块。")
+    print("前端资料检查通过。" if arguments.check else "已导出100题介绍、完整功能模块与站内阅读原文。")
     return 0
 
 

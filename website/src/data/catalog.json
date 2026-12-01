@@ -93,8 +93,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/001-%E6%A0%A1%E5%9B%AD%E6%8A%A5%E4%BF%AE%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/001-%E6%A0%A1%E5%9B%AD%E6%8A%A5%E4%BF%AE%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-001",
+      "functionsUrl": "?document=functions-001"
     },
     {
       "id": 2,
@@ -130,8 +130,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/002-%E5%AE%9E%E9%AA%8C%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/002-%E5%AE%9E%E9%AA%8C%E8%AE%BE%E5%A4%87%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-002",
+      "functionsUrl": "?document=functions-002"
     },
     {
       "id": 3,
@@ -168,8 +168,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/003-%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/003-%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-003",
+      "functionsUrl": "?document=functions-003"
     },
     {
       "id": 4,
@@ -206,8 +206,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/004-%E7%A4%BE%E5%9B%A2%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/004-%E7%A4%BE%E5%9B%A2%E6%B4%BB%E5%8A%A8%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-004",
+      "functionsUrl": "?document=functions-004"
     },
     {
       "id": 5,
@@ -243,8 +243,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/005-%E5%AE%BF%E8%88%8D%E5%BA%8A%E4%BD%8D%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/005-%E5%AE%BF%E8%88%8D%E5%BA%8A%E4%BD%8D%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-005",
+      "functionsUrl": "?document=functions-005"
     },
     {
       "id": 6,
@@ -281,8 +281,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/006-%E5%A4%B1%E7%89%A9%E6%8B%9B%E9%A2%86%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/006-%E5%A4%B1%E7%89%A9%E6%8B%9B%E9%A2%86%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-006",
+      "functionsUrl": "?document=functions-006"
     },
     {
       "id": 7,
@@ -318,8 +318,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/007-%E6%A0%A1%E5%9B%AD%E5%9C%BA%E5%9C%B0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/007-%E6%A0%A1%E5%9B%AD%E5%9C%BA%E5%9C%B0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-007",
+      "functionsUrl": "?document=functions-007"
     },
     {
       "id": 8,
@@ -355,8 +355,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/008-%E5%AD%A6%E4%B8%9A%E9%A2%84%E8%AD%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/008-%E5%AD%A6%E4%B8%9A%E9%A2%84%E8%AD%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-008",
+      "functionsUrl": "?document=functions-008"
     },
     {
       "id": 9,
@@ -393,8 +393,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/009-%E5%AD%A6%E7%94%9F%E5%AE%9E%E4%B9%A0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/009-%E5%AD%A6%E7%94%9F%E5%AE%9E%E4%B9%A0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-009",
+      "functionsUrl": "?document=functions-009"
     },
     {
       "id": 10,
@@ -430,8 +430,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/010-%E4%BA%8C%E6%89%8B%E6%95%99%E6%9D%90%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/01-%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1/010-%E4%BA%8C%E6%89%8B%E6%95%99%E6%9D%90%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-010",
+      "functionsUrl": "?document=functions-010"
     },
     {
       "id": 11,
@@ -467,8 +467,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/011-%E5%94%AE%E5%90%8E%E5%B7%A5%E5%8D%95%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/011-%E5%94%AE%E5%90%8E%E5%B7%A5%E5%8D%95%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-011",
+      "functionsUrl": "?document=functions-011"
     },
     {
       "id": 12,
@@ -504,8 +504,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/012-%E5%AE%A1%E6%89%B9%E6%B5%81%E7%A8%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/012-%E5%AE%A1%E6%89%B9%E6%B5%81%E7%A8%8B%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-012",
+      "functionsUrl": "?document=functions-012"
     },
     {
       "id": 13,
@@ -542,8 +542,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/013-%E9%A1%B9%E7%9B%AE%E5%B7%A5%E6%97%B6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/013-%E9%A1%B9%E7%9B%AE%E5%B7%A5%E6%97%B6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-013",
+      "functionsUrl": "?document=functions-013"
     },
     {
       "id": 14,
@@ -580,8 +580,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/014-%E9%87%87%E8%B4%AD%E5%85%A5%E5%BA%93%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/014-%E9%87%87%E8%B4%AD%E5%85%A5%E5%BA%93%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-014",
+      "functionsUrl": "?document=functions-014"
     },
     {
       "id": 15,
@@ -617,8 +617,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/015-%E4%BB%93%E5%82%A8%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/015-%E4%BB%93%E5%82%A8%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-015",
+      "functionsUrl": "?document=functions-015"
     },
     {
       "id": 16,
@@ -655,8 +655,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/016-%E5%90%88%E5%90%8C%E5%B1%A5%E7%BA%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/016-%E5%90%88%E5%90%8C%E5%B1%A5%E7%BA%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-016",
+      "functionsUrl": "?document=functions-016"
     },
     {
       "id": 17,
@@ -693,8 +693,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/017-%E8%AE%BE%E5%A4%87%E5%B7%A1%E6%A3%80%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/017-%E8%AE%BE%E5%A4%87%E5%B7%A1%E6%A3%80%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-017",
+      "functionsUrl": "?document=functions-017"
     },
     {
       "id": 18,
@@ -731,8 +731,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/018-%E4%BC%9A%E8%AE%AE%E4%BB%BB%E5%8A%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/018-%E4%BC%9A%E8%AE%AE%E4%BB%BB%E5%8A%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-018",
+      "functionsUrl": "?document=functions-018"
     },
     {
       "id": 19,
@@ -769,8 +769,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/019-%E4%BC%81%E4%B8%9A%E5%9F%B9%E8%AE%AD%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/019-%E4%BC%81%E4%B8%9A%E5%9F%B9%E8%AE%AD%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-019",
+      "functionsUrl": "?document=functions-019"
     },
     {
       "id": 20,
@@ -806,8 +806,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/020-%E5%BF%97%E6%84%BF%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/02-%E4%BC%81%E4%B8%9A%E5%8D%8F%E4%BD%9C/020-%E5%BF%97%E6%84%BF%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-020",
+      "functionsUrl": "?document=functions-020"
     },
     {
       "id": 21,
@@ -843,8 +843,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/021-%E9%97%A8%E5%BA%97%E9%A2%84%E7%BA%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/021-%E9%97%A8%E5%BA%97%E9%A2%84%E7%BA%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-021",
+      "functionsUrl": "?document=functions-021"
     },
     {
       "id": 22,
@@ -880,8 +880,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/022-%E9%A3%9F%E5%A0%82%E8%AE%A2%E9%A4%90%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/022-%E9%A3%9F%E5%A0%82%E8%AE%A2%E9%A4%90%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-022",
+      "functionsUrl": "?document=functions-022"
     },
     {
       "id": 23,
@@ -917,8 +917,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/023-%E8%87%AA%E6%8F%90%E6%9F%9C%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/023-%E8%87%AA%E6%8F%90%E6%9F%9C%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-023",
+      "functionsUrl": "?document=functions-023"
     },
     {
       "id": 24,
@@ -954,8 +954,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/024-%E5%81%9C%E8%BD%A6%E9%A2%84%E7%BA%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/024-%E5%81%9C%E8%BD%A6%E9%A2%84%E7%BA%A6%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-024",
+      "functionsUrl": "?document=functions-024"
     },
     {
       "id": 25,
@@ -992,8 +992,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/025-%E7%89%A9%E5%93%81%E7%A7%9F%E8%B5%81%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/025-%E7%89%A9%E5%93%81%E7%A7%9F%E8%B5%81%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-025",
+      "functionsUrl": "?document=functions-025"
     },
     {
       "id": 26,
@@ -1029,8 +1029,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/026-%E6%B4%BB%E5%8A%A8%E7%A5%A8%E5%8A%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/026-%E6%B4%BB%E5%8A%A8%E7%A5%A8%E5%8A%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-026",
+      "functionsUrl": "?document=functions-026"
     },
     {
       "id": 27,
@@ -1066,8 +1066,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/027-%E5%9B%A2%E8%B4%AD%E6%A0%B8%E9%94%80%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/027-%E5%9B%A2%E8%B4%AD%E6%A0%B8%E9%94%80%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-027",
+      "functionsUrl": "?document=functions-027"
     },
     {
       "id": 28,
@@ -1103,8 +1103,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/028-%E7%A7%AF%E5%88%86%E5%85%91%E6%8D%A2%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/028-%E7%A7%AF%E5%88%86%E5%85%91%E6%8D%A2%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-028",
+      "functionsUrl": "?document=functions-028"
     },
     {
       "id": 29,
@@ -1140,8 +1140,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/029-%E8%AE%A2%E9%98%85%E6%9D%83%E7%9B%8A%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/029-%E8%AE%A2%E9%98%85%E6%9D%83%E7%9B%8A%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-029",
+      "functionsUrl": "?document=functions-029"
     },
     {
       "id": 30,
@@ -1177,8 +1177,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/030-%E5%9B%A2%E9%A4%90%E9%85%8D%E9%80%81%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/03-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%B1%A5%E7%BA%A6/030-%E5%9B%A2%E9%A4%90%E9%85%8D%E9%80%81%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-030",
+      "functionsUrl": "?document=functions-030"
     },
     {
       "id": 31,
@@ -1215,8 +1215,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/031-%E8%A1%A8%E6%A0%BC%E6%95%B0%E6%8D%AE%E8%B4%A8%E9%87%8F%E6%A0%A1%E9%AA%8C%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/031-%E8%A1%A8%E6%A0%BC%E6%95%B0%E6%8D%AE%E8%B4%A8%E9%87%8F%E6%A0%A1%E9%AA%8C%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-031",
+      "functionsUrl": "?document=functions-031"
     },
     {
       "id": 32,
@@ -1253,8 +1253,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/032-%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E4%B8%8E%E4%BB%BB%E5%8A%A1%E7%BC%96%E6%8E%92%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/032-%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97%E4%B8%8E%E4%BB%BB%E5%8A%A1%E7%BC%96%E6%8E%92%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-032",
+      "functionsUrl": "?document=functions-032"
     },
     {
       "id": 33,
@@ -1290,8 +1290,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/033-%E8%BD%AF%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/033-%E8%BD%AF%E4%BB%B6%E7%BC%BA%E9%99%B7%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-033",
+      "functionsUrl": "?document=functions-033"
     },
     {
       "id": 34,
@@ -1327,8 +1327,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/034-%E6%A0%A1%E5%9B%AD%E8%83%BD%E8%80%97%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/034-%E6%A0%A1%E5%9B%AD%E8%83%BD%E8%80%97%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-034",
+      "functionsUrl": "?document=functions-034"
     },
     {
       "id": 35,
@@ -1364,8 +1364,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/035-%E6%8B%9B%E8%81%98%E6%8A%80%E8%83%BD%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/035-%E6%8B%9B%E8%81%98%E6%8A%80%E8%83%BD%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-035",
+      "functionsUrl": "?document=functions-035"
     },
     {
       "id": 36,
@@ -1402,8 +1402,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/036-%E5%BC%80%E6%94%BE%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/036-%E5%BC%80%E6%94%BE%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-036",
+      "functionsUrl": "?document=functions-036"
     },
     {
       "id": 37,
@@ -1440,8 +1440,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/037-%E9%A3%9F%E5%A0%82%E9%94%80%E9%87%8F%E9%A2%84%E6%B5%8B%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/037-%E9%A3%9F%E5%A0%82%E9%94%80%E9%87%8F%E9%A2%84%E6%B5%8B%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-037",
+      "functionsUrl": "?document=functions-037"
     },
     {
       "id": 38,
@@ -1477,8 +1477,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/038-%E5%85%AC%E4%BA%A4%E5%88%B0%E7%AB%99%E4%B8%8E%E6%8D%A2%E4%B9%98%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/038-%E5%85%AC%E4%BA%A4%E5%88%B0%E7%AB%99%E4%B8%8E%E6%8D%A2%E4%B9%98%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-038",
+      "functionsUrl": "?document=functions-038"
     },
     {
       "id": 39,
@@ -1514,8 +1514,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/039-%E8%AF%BE%E7%A8%8B%E8%AF%84%E4%BB%B7%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/039-%E8%AF%BE%E7%A8%8B%E8%AF%84%E4%BB%B7%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-039",
+      "functionsUrl": "?document=functions-039"
     },
     {
       "id": 40,
@@ -1551,8 +1551,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/040-%E6%95%B0%E6%8D%AE%E8%A1%80%E7%BC%98%E5%88%86%E6%9E%90%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/04-%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/040-%E6%95%B0%E6%8D%AE%E8%A1%80%E7%BC%98%E5%88%86%E6%9E%90%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-040",
+      "functionsUrl": "?document=functions-040"
     },
     {
       "id": 41,
@@ -1589,8 +1589,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/041-%E6%A0%A1%E5%9B%AD%E7%9F%A5%E8%AF%86%E5%BA%93%E9%97%AE%E7%AD%94%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/041-%E6%A0%A1%E5%9B%AD%E7%9F%A5%E8%AF%86%E5%BA%93%E9%97%AE%E7%AD%94%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-041",
+      "functionsUrl": "?document=functions-041"
     },
     {
       "id": 42,
@@ -1626,8 +1626,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/042-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/042-%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%BA%90%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-042",
+      "functionsUrl": "?document=functions-042"
     },
     {
       "id": 43,
@@ -1663,8 +1663,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/043-%E7%9B%B8%E4%BC%BC%E9%97%AE%E9%A2%98%E5%BD%92%E5%B9%B6%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/043-%E7%9B%B8%E4%BC%BC%E9%97%AE%E9%A2%98%E5%BD%92%E5%B9%B6%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-043",
+      "functionsUrl": "?document=functions-043"
     },
     {
       "id": 44,
@@ -1700,8 +1700,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/044-%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB%E4%B8%8E%E5%BC%95%E7%94%A8%E5%AE%9A%E4%BD%8D%E5%8A%A9%E6%89%8B.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/044-%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB%E4%B8%8E%E5%BC%95%E7%94%A8%E5%AE%9A%E4%BD%8D%E5%8A%A9%E6%89%8B.md"
+      "reportUrl": "?document=report-044",
+      "functionsUrl": "?document=functions-044"
     },
     {
       "id": 45,
@@ -1737,8 +1737,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/045-%E5%90%88%E5%90%8C%E6%9D%A1%E6%AC%BE%E5%B7%AE%E5%BC%82%E5%A4%8D%E6%A0%B8%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/045-%E5%90%88%E5%90%8C%E6%9D%A1%E6%AC%BE%E5%B7%AE%E5%BC%82%E5%A4%8D%E6%A0%B8%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-045",
+      "functionsUrl": "?document=functions-045"
     },
     {
       "id": 46,
@@ -1775,8 +1775,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/046-%E6%89%AB%E6%8F%8F%E8%A1%A8%E5%8D%95%E8%AF%86%E5%88%AB%E4%B8%8E%E6%A0%A1%E9%AA%8C%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/046-%E6%89%AB%E6%8F%8F%E8%A1%A8%E5%8D%95%E8%AF%86%E5%88%AB%E4%B8%8E%E6%A0%A1%E9%AA%8C%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-046",
+      "functionsUrl": "?document=functions-046"
     },
     {
       "id": 47,
@@ -1812,8 +1812,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/047-%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/047-%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%BA%90%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-047",
+      "functionsUrl": "?document=functions-047"
     },
     {
       "id": 48,
@@ -1850,8 +1850,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/048-%E4%BA%A7%E5%93%81%E5%8F%8D%E9%A6%88%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/048-%E4%BA%A7%E5%93%81%E5%8F%8D%E9%A6%88%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-048",
+      "functionsUrl": "?document=functions-048"
     },
     {
       "id": 49,
@@ -1887,8 +1887,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/049-%E6%96%B0%E9%97%BB%E5%87%BA%E5%A4%84%E6%A0%B8%E5%AF%B9%E5%8A%A9%E6%89%8B.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/049-%E6%96%B0%E9%97%BB%E5%87%BA%E5%A4%84%E6%A0%B8%E5%AF%B9%E5%8A%A9%E6%89%8B.md"
+      "reportUrl": "?document=report-049",
+      "functionsUrl": "?document=functions-049"
     },
     {
       "id": 50,
@@ -1924,8 +1924,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/050-%E5%9B%BE%E7%89%87%E8%BF%91%E9%87%8D%E5%A4%8D%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/05-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%A3%80%E7%B4%A2/050-%E5%9B%BE%E7%89%87%E8%BF%91%E9%87%8D%E5%A4%8D%E6%A3%80%E7%B4%A2%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-050",
+      "functionsUrl": "?document=functions-050"
     },
     {
       "id": 51,
@@ -1962,8 +1962,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/051-OpenAPI%E5%A5%91%E7%BA%A6%E6%B5%8B%E8%AF%95%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/051-OpenAPI%E5%A5%91%E7%BA%A6%E6%B5%8B%E8%AF%95%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-051",
+      "functionsUrl": "?document=functions-051"
     },
     {
       "id": 52,
@@ -2000,8 +2000,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/052-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%9E%E5%BD%92%E6%B5%8B%E8%AF%95%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/052-%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%9E%E5%BD%92%E6%B5%8B%E8%AF%95%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-052",
+      "functionsUrl": "?document=functions-052"
     },
     {
       "id": 53,
@@ -2038,8 +2038,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/053-%E6%8E%A5%E5%8F%A3%E5%BD%95%E5%88%B6%E4%B8%8E%E5%9B%9E%E6%94%BE%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/053-%E6%8E%A5%E5%8F%A3%E5%BD%95%E5%88%B6%E4%B8%8E%E5%9B%9E%E6%94%BE%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-053",
+      "functionsUrl": "?document=functions-053"
     },
     {
       "id": 54,
@@ -2076,8 +2076,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/054-%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E4%BC%98%E5%85%88%E7%BA%A7%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/054-%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E4%BC%98%E5%85%88%E7%BA%A7%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-054",
+      "functionsUrl": "?document=functions-054"
     },
     {
       "id": 55,
@@ -2113,8 +2113,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/055-%E7%8E%AF%E5%A2%83%E8%AF%8A%E6%96%AD%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/055-%E7%8E%AF%E5%A2%83%E8%AF%8A%E6%96%AD%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-055",
+      "functionsUrl": "?document=functions-055"
     },
     {
       "id": 56,
@@ -2151,8 +2151,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/056-%E6%B5%8B%E8%AF%95%E8%A6%86%E7%9B%96%E7%8E%87%E9%97%A8%E7%A6%81%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/056-%E6%B5%8B%E8%AF%95%E8%A6%86%E7%9B%96%E7%8E%87%E9%97%A8%E7%A6%81%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-056",
+      "functionsUrl": "?document=functions-056"
     },
     {
       "id": 57,
@@ -2189,8 +2189,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/057-%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E5%9B%9E%E5%BD%92%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/057-%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E5%9B%9E%E5%BD%92%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-057",
+      "functionsUrl": "?document=functions-057"
     },
     {
       "id": 58,
@@ -2227,8 +2227,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/058-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%81%E7%A7%BB%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/058-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%81%E7%A7%BB%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-058",
+      "functionsUrl": "?document=functions-058"
     },
     {
       "id": 59,
@@ -2265,8 +2265,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/059-%E6%97%A0%E9%9A%9C%E7%A2%8D%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/059-%E6%97%A0%E9%9A%9C%E7%A2%8D%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-059",
+      "functionsUrl": "?document=functions-059"
     },
     {
       "id": 60,
@@ -2303,8 +2303,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/060-%E5%B9%B6%E5%8F%91%E6%95%85%E9%9A%9C%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/06-%E6%B5%8B%E8%AF%95%E4%B8%8E%E8%B4%A8%E9%87%8F/060-%E5%B9%B6%E5%8F%91%E6%95%85%E9%9A%9C%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-060",
+      "functionsUrl": "?document=functions-060"
     },
     {
       "id": 61,
@@ -2339,8 +2339,8 @@
       "moduleCount": 10,
       "featureCount": 46,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/061-%E5%A4%9A%E7%A7%9F%E6%88%B7%E6%9D%83%E9%99%90%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/061-%E5%A4%9A%E7%A7%9F%E6%88%B7%E6%9D%83%E9%99%90%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-061",
+      "functionsUrl": "?document=functions-061"
     },
     {
       "id": 62,
@@ -2377,8 +2377,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/062-%E6%96%87%E6%A1%A3%E8%84%B1%E6%95%8F%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/062-%E6%96%87%E6%A1%A3%E8%84%B1%E6%95%8F%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-062",
+      "functionsUrl": "?document=functions-062"
     },
     {
       "id": 63,
@@ -2414,8 +2414,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/063-%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/063-%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-063",
+      "functionsUrl": "?document=functions-063"
     },
     {
       "id": 64,
@@ -2451,8 +2451,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/064-%E8%BD%AF%E4%BB%B6%E4%BE%9D%E8%B5%96%E4%B8%8E%E8%AE%B8%E5%8F%AF%E8%AF%81%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/064-%E8%BD%AF%E4%BB%B6%E4%BE%9D%E8%B5%96%E4%B8%8E%E8%AE%B8%E5%8F%AF%E8%AF%81%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-064",
+      "functionsUrl": "?document=functions-064"
     },
     {
       "id": 65,
@@ -2488,8 +2488,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/065-%E6%8F%90%E4%BA%A4%E5%AF%86%E9%92%A5%E6%A3%80%E6%B5%8B%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/065-%E6%8F%90%E4%BA%A4%E5%AF%86%E9%92%A5%E6%A3%80%E6%B5%8B%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-065",
+      "functionsUrl": "?document=functions-065"
     },
     {
       "id": 66,
@@ -2526,8 +2526,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/066-%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E4%B8%8E%E5%AE%89%E5%85%A8%E9%A2%84%E8%A7%88%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/066-%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E4%B8%8E%E5%AE%89%E5%85%A8%E9%A2%84%E8%A7%88%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-066",
+      "functionsUrl": "?document=functions-066"
     },
     {
       "id": 67,
@@ -2563,8 +2563,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/067-%E8%B4%A6%E5%8F%B7%E4%BC%9A%E8%AF%9D%E5%AE%89%E5%85%A8%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/067-%E8%B4%A6%E5%8F%B7%E4%BC%9A%E8%AF%9D%E5%AE%89%E5%85%A8%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-067",
+      "functionsUrl": "?document=functions-067"
     },
     {
       "id": 68,
@@ -2601,8 +2601,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/068-%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%87%BA%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/068-%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%87%BA%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-068",
+      "functionsUrl": "?document=functions-068"
     },
     {
       "id": 69,
@@ -2638,8 +2638,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/069-%E5%AE%A1%E8%AE%A1%E6%91%98%E8%A6%81%E4%B8%8E%E7%AF%A1%E6%94%B9%E9%AA%8C%E8%AF%81%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/069-%E5%AE%A1%E8%AE%A1%E6%91%98%E8%A6%81%E4%B8%8E%E7%AF%A1%E6%94%B9%E9%AA%8C%E8%AF%81%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-069",
+      "functionsUrl": "?document=functions-069"
     },
     {
       "id": 70,
@@ -2675,8 +2675,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/070-%E6%8E%A5%E5%8F%A3%E9%85%8D%E9%A2%9D%E4%B8%8E%E9%99%90%E6%B5%81%E7%BD%91%E5%85%B3.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/07-%E5%AE%89%E5%85%A8%E4%B8%8E%E9%9A%90%E7%A7%81/070-%E6%8E%A5%E5%8F%A3%E9%85%8D%E9%A2%9D%E4%B8%8E%E9%99%90%E6%B5%81%E7%BD%91%E5%85%B3.md"
+      "reportUrl": "?document=report-070",
+      "functionsUrl": "?document=functions-070"
     },
     {
       "id": 71,
@@ -2713,8 +2713,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/071-%E5%AE%B9%E5%99%A8%E5%BA%94%E7%94%A8%E5%8F%91%E5%B8%83%E4%B8%8E%E5%9B%9E%E6%BB%9A%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/071-%E5%AE%B9%E5%99%A8%E5%BA%94%E7%94%A8%E5%8F%91%E5%B8%83%E4%B8%8E%E5%9B%9E%E6%BB%9A%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-071",
+      "functionsUrl": "?document=functions-071"
     },
     {
       "id": 72,
@@ -2750,8 +2750,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/072-%E5%BA%94%E7%94%A8%E6%97%A5%E5%BF%97%E6%A3%80%E7%B4%A2%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/072-%E5%BA%94%E7%94%A8%E6%97%A5%E5%BF%97%E6%A3%80%E7%B4%A2%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-072",
+      "functionsUrl": "?document=functions-072"
     },
     {
       "id": 73,
@@ -2787,8 +2787,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/073-%E6%8E%A5%E5%8F%A3%E9%93%BE%E8%B7%AF%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/073-%E6%8E%A5%E5%8F%A3%E9%93%BE%E8%B7%AF%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-073",
+      "functionsUrl": "?document=functions-073"
     },
     {
       "id": 74,
@@ -2824,8 +2824,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/074-%E6%9C%8D%E5%8A%A1%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%91%8A%E8%AD%A6%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/074-%E6%9C%8D%E5%8A%A1%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%91%8A%E8%AD%A6%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-074",
+      "functionsUrl": "?document=functions-074"
     },
     {
       "id": 75,
@@ -2861,8 +2861,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/075-%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%E8%B0%83%E5%BA%A6%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/075-%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%E8%B0%83%E5%BA%A6%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-075",
+      "functionsUrl": "?document=functions-075"
     },
     {
       "id": 76,
@@ -2899,8 +2899,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/076-%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%87%E4%BB%BD%E6%81%A2%E5%A4%8D%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/076-%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%87%E4%BB%BD%E6%81%A2%E5%A4%8D%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-076",
+      "functionsUrl": "?document=functions-076"
     },
     {
       "id": 77,
@@ -2936,8 +2936,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/077-%E9%85%8D%E7%BD%AE%E7%81%B0%E5%BA%A6%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/077-%E9%85%8D%E7%BD%AE%E7%81%B0%E5%BA%A6%E9%AA%8C%E8%AF%81%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-077",
+      "functionsUrl": "?document=functions-077"
     },
     {
       "id": 78,
@@ -2973,8 +2973,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/078-%E7%BC%93%E5%AD%98%E4%B8%80%E8%87%B4%E6%80%A7%E5%AE%9E%E9%AA%8C%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/078-%E7%BC%93%E5%AD%98%E4%B8%80%E8%87%B4%E6%80%A7%E5%AE%9E%E9%AA%8C%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-078",
+      "functionsUrl": "?document=functions-078"
     },
     {
       "id": 79,
@@ -3011,8 +3011,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/079-%E6%96%87%E4%BB%B6%E6%96%AD%E7%82%B9%E7%BB%AD%E4%BC%A0%E6%9C%8D%E5%8A%A1.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/079-%E6%96%87%E4%BB%B6%E6%96%AD%E7%82%B9%E7%BB%AD%E4%BC%A0%E6%9C%8D%E5%8A%A1.md"
+      "reportUrl": "?document=report-079",
+      "functionsUrl": "?document=functions-079"
     },
     {
       "id": 80,
@@ -3049,8 +3049,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/080-%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1%E5%A4%84%E7%90%86%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/08-%E9%83%A8%E7%BD%B2%E4%B8%8E%E8%BF%90%E7%BB%B4/080-%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1%E5%A4%84%E7%90%86%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-080",
+      "functionsUrl": "?document=functions-080"
     },
     {
       "id": 81,
@@ -3086,8 +3086,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": true,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/081-%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%E6%90%9C%E7%B4%A2%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/081-%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%E6%90%9C%E7%B4%A2%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-081",
+      "functionsUrl": "?document=functions-081"
     },
     {
       "id": 82,
@@ -3123,8 +3123,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/082-%E9%87%8D%E5%A4%8D%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/082-%E9%87%8D%E5%A4%8D%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-082",
+      "functionsUrl": "?document=functions-082"
     },
     {
       "id": 83,
@@ -3160,8 +3160,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/083-%E9%A1%B9%E7%9B%AE%E7%8E%AF%E5%A2%83%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/083-%E9%A1%B9%E7%9B%AE%E7%8E%AF%E5%A2%83%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-083",
+      "functionsUrl": "?document=functions-083"
     },
     {
       "id": 84,
@@ -3197,8 +3197,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/084-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%BB%93%E6%9E%84%E6%AF%94%E8%BE%83%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/084-%E6%95%B0%E6%8D%AE%E5%BA%93%E7%BB%93%E6%9E%84%E6%AF%94%E8%BE%83%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-084",
+      "functionsUrl": "?document=functions-084"
     },
     {
       "id": 85,
@@ -3234,8 +3234,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/085-API%E8%B0%83%E8%AF%95%E6%A1%8C%E9%9D%A2%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/085-API%E8%B0%83%E8%AF%95%E6%A1%8C%E9%9D%A2%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-085",
+      "functionsUrl": "?document=functions-085"
     },
     {
       "id": 86,
@@ -3271,8 +3271,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/086-Markdown%E9%93%BE%E6%8E%A5%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/086-Markdown%E9%93%BE%E6%8E%A5%E6%A3%80%E6%9F%A5%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-086",
+      "functionsUrl": "?document=functions-086"
     },
     {
       "id": 87,
@@ -3308,8 +3308,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/087-%E7%A6%BB%E7%BA%BF%E5%9B%BE%E7%89%87%E6%89%B9%E5%A4%84%E7%90%86%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/087-%E7%A6%BB%E7%BA%BF%E5%9B%BE%E7%89%87%E6%89%B9%E5%A4%84%E7%90%86%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-087",
+      "functionsUrl": "?document=functions-087"
     },
     {
       "id": 88,
@@ -3345,8 +3345,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/088-%E6%9C%AC%E5%9C%B0%E5%8A%A0%E5%AF%86%E5%A4%87%E4%BB%BD%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/088-%E6%9C%AC%E5%9C%B0%E5%8A%A0%E5%AF%86%E5%A4%87%E4%BB%BD%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-088",
+      "functionsUrl": "?document=functions-088"
     },
     {
       "id": 89,
@@ -3382,8 +3382,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/089-Git%E6%8F%90%E4%BA%A4%E8%BE%85%E5%8A%A9%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/089-Git%E6%8F%90%E4%BA%A4%E8%BE%85%E5%8A%A9%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-089",
+      "functionsUrl": "?document=functions-089"
     },
     {
       "id": 90,
@@ -3419,8 +3419,8 @@
       "moduleCount": 11,
       "featureCount": 47,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/090-%E6%97%A5%E5%BF%97%E8%84%B1%E6%95%8F%E6%89%93%E5%8C%85%E5%B7%A5%E5%85%B7.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/09-%E6%A1%8C%E9%9D%A2%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/090-%E6%97%A5%E5%BF%97%E8%84%B1%E6%95%8F%E6%89%93%E5%8C%85%E5%B7%A5%E5%85%B7.md"
+      "reportUrl": "?document=report-090",
+      "functionsUrl": "?document=functions-090"
     },
     {
       "id": 91,
@@ -3456,8 +3456,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/091-%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E4%B8%8E%E7%A6%BB%E7%BA%BF%E5%91%8A%E8%AD%A6%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/091-%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E4%B8%8E%E7%A6%BB%E7%BA%BF%E5%91%8A%E8%AD%A6%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-091",
+      "functionsUrl": "?document=functions-091"
     },
     {
       "id": 92,
@@ -3492,8 +3492,8 @@
       "moduleCount": 10,
       "featureCount": 46,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/092-%E5%8D%95%E8%BD%A6%E5%81%9C%E6%94%BE%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/092-%E5%8D%95%E8%BD%A6%E5%81%9C%E6%94%BE%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-092",
+      "functionsUrl": "?document=functions-092"
     },
     {
       "id": 93,
@@ -3530,8 +3530,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/093-%E5%86%B7%E9%93%BE%E6%B8%A9%E5%BA%A6%E7%9B%91%E6%B5%8B%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/093-%E5%86%B7%E9%93%BE%E6%B8%A9%E5%BA%A6%E7%9B%91%E6%B5%8B%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-093",
+      "functionsUrl": "?document=functions-093"
     },
     {
       "id": 94,
@@ -3567,8 +3567,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/094-%E7%81%8C%E6%BA%89%E7%94%A8%E6%B0%B4%E4%BB%BF%E7%9C%9F%E5%B9%B3%E5%8F%B0.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/094-%E7%81%8C%E6%BA%89%E7%94%A8%E6%B0%B4%E4%BB%BF%E7%9C%9F%E5%B9%B3%E5%8F%B0.md"
+      "reportUrl": "?document=report-094",
+      "functionsUrl": "?document=functions-094"
     },
     {
       "id": 95,
@@ -3604,8 +3604,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/095-%E6%95%99%E5%AE%A4%E7%8E%AF%E5%A2%83%E7%9B%91%E6%B5%8B%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/095-%E6%95%99%E5%AE%A4%E7%8E%AF%E5%A2%83%E7%9B%91%E6%B5%8B%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-095",
+      "functionsUrl": "?document=functions-095"
     },
     {
       "id": 96,
@@ -3640,8 +3640,8 @@
       "moduleCount": 10,
       "featureCount": 46,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/096-%E6%A0%A1%E5%9B%AD%E6%97%A0%E9%9A%9C%E7%A2%8D%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/096-%E6%A0%A1%E5%9B%AD%E6%97%A0%E9%9A%9C%E7%A2%8D%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-096",
+      "functionsUrl": "?document=functions-096"
     },
     {
       "id": 97,
@@ -3678,8 +3678,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/097-%E5%BA%94%E6%80%A5%E7%89%A9%E8%B5%84%E8%B0%83%E6%8B%A8%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/097-%E5%BA%94%E6%80%A5%E7%89%A9%E8%B5%84%E8%B0%83%E6%8B%A8%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-097",
+      "functionsUrl": "?document=functions-097"
     },
     {
       "id": 98,
@@ -3716,8 +3716,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/098-%E5%9E%83%E5%9C%BE%E6%94%B6%E8%BF%90%E8%B7%AF%E7%BA%BF%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/098-%E5%9E%83%E5%9C%BE%E6%94%B6%E8%BF%90%E8%B7%AF%E7%BA%BF%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-098",
+      "functionsUrl": "?document=functions-098"
     },
     {
       "id": 99,
@@ -3753,8 +3753,8 @@
       "moduleCount": 11,
       "featureCount": 52,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/099-%E5%B1%95%E9%A6%86%E5%AF%BC%E8%A7%88%E4%B8%8E%E8%B7%AF%E7%BA%BF%E8%A7%84%E5%88%92%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/099-%E5%B1%95%E9%A6%86%E5%AF%BC%E8%A7%88%E4%B8%8E%E8%B7%AF%E7%BA%BF%E8%A7%84%E5%88%92%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-099",
+      "functionsUrl": "?document=functions-099"
     },
     {
       "id": 100,
@@ -3791,8 +3791,8 @@
       "moduleCount": 12,
       "featureCount": 58,
       "recommended": false,
-      "reportUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/100-%E8%AE%BE%E5%A4%87%E7%8A%B6%E6%80%81%E5%9B%9E%E6%94%BE%E4%B8%8E%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F.md",
-      "functionsUrl": "https://github.com/qingyu6688/graduation-project-proposals/blob/main/%E5%8A%9F%E8%83%BD%E6%B8%85%E5%8D%95/10-%E7%89%A9%E8%81%94%E7%BD%91%E4%B8%8E%E6%97%B6%E7%A9%BA%E5%BA%94%E7%94%A8/100-%E8%AE%BE%E5%A4%87%E7%8A%B6%E6%80%81%E5%9B%9E%E6%94%BE%E4%B8%8E%E4%BB%BF%E7%9C%9F%E7%B3%BB%E7%BB%9F.md"
+      "reportUrl": "?document=report-100",
+      "functionsUrl": "?document=functions-100"
     }
   ],
   "moduleCount": 1136,

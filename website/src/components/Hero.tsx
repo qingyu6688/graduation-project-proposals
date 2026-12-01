@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { BookOpenText, Files, Code, Check, MagnifyingGlass } from '@phosphor-icons/react';
-import { projects, repository, stats } from '../utils/catalog';
+import { projects, stats } from '../utils/catalog';
 import { ProjectIcon } from './ProjectIcon';
+import { SiteLink } from './SiteLink';
 
 export function Hero({ onOpen }: { onOpen: (id: number) => void }): JSX.Element {
   const featured = [projects[0], projects[40], projects[80]];
@@ -12,7 +13,7 @@ export function Hero({ onOpen }: { onOpen: (id: number) => void }): JSX.Element 
       <p>100 个具体可做的项目方向，配齐开题报告与完整功能清单。<br className="desktop-break" />从你熟悉的技术出发，找到适合自己的那一个。</p>
       <div className="hero-actions">
         <a className="button button-primary" href="#catalog"><MagnifyingGlass size={19} /> 探索全部选题</a>
-        <a className="button button-outline" href={`${repository}/releases/latest`} target="_blank" rel="noreferrer"><Files size={19} /> 下载资料合集</a>
+        <SiteLink className="button button-outline" href="?view=downloads"><Files size={19} /> 下载资料合集</SiteLink>
       </div>
     </div>
     <div className="showcase shell">
