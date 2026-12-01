@@ -2,6 +2,8 @@
 
 用React、TypeScript和Vite实现的纯前端网站，展示仓库的100个毕业设计选题。
 
+[在线浏览](https://qingyu6688.github.io/graduation-project-proposals/) · [我的收藏](https://qingyu6688.github.io/graduation-project-proposals/?view=favorites) · [项目对比](https://qingyu6688.github.io/graduation-project-proposals/?view=compare)
+
 ## 功能
 
 - 按九种项目类型浏览，组合筛选推荐后端、前端和难度。
@@ -33,6 +35,10 @@ npm run dev
 ```
 
 生产构建：`npm run build`。产物在本目录的`dist/`，可由静态HTTP服务器托管。
+
+## GitHub Pages部署
+
+仓库已使用GitHub Actions作为Pages发布来源。推送到`main`后，现有`.github/workflows/check.yml`先运行资料与前端检查，再将`website/dist/`部署到GitHub Pages；也可在Actions页面选择“选题与报告检查”，使用`main`分支手动运行。标签和PR只检查，不发布网站。配置与排错见[环境与部署说明](docs/环境与部署说明.md)。
 
 ## 维护
 

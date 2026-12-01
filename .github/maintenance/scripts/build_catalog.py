@@ -413,10 +413,13 @@ def topic_table(
 
 def render_readme_intro(topics: list[Topic], config: dict) -> str:
     stats = scope_statistics(topics, config)
+    navigation = "[选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)"
+    if config.get("website_url"):
+        navigation = f"[在线浏览]({config['website_url']}) · " + navigation
     lines = ["# 软件工程毕设：100个选题与开题报告", "",
              "100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。", "",
              f"版本 **{config['version']}** · 更新 **{config['updated_at']}** · [使用许可](LICENSE.md) · [最新版下载]({config['repository_url']}/releases/latest)", "",
-             "[选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)", "",
+             navigation, "",
              f"每题包含{stats['min_modules']}—{stats['max_modules']}个模块、{stats['min_features']}—{stats['max_features']}个功能点，列明角色、页面、输入输出、验收条件及必做或扩展范围。", "",
              "首页按类型列出选题与资料链接；前后端技术栈、难度及预计开发周期可在下方折叠索引的匹配清单和对应报告中查看。", "",
              "> 资料是选题方案与开题报告草案。系统实现、用户调研与实验需本人完成，学校提交版按本校要求及实际研究修改。", ""]
