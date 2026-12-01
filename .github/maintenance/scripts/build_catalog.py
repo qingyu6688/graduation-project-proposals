@@ -436,6 +436,7 @@ def render_readme_extras(topics: list[Topic], config: dict) -> str:
 def render_readme_resources() -> str:
     lines = ["## 补充资料", "", "<details>", "<summary>展开选题指南、模板与维护说明</summary>", "",
              "[补充资料总目录](.github/resources/资料目录.md) · [开题报告模板](.github/resources/templates/开题报告模板.md)", "",
+             "[React选题展示站与运行说明](website/README.md)", "",
              "[选题指南](.github/resources/docs/选题指南.md) · [技术栈选择](.github/resources/docs/技术栈选择指南.md) · [全部功能总览](.github/resources/docs/功能模块总览.md) · [报告修改说明](.github/resources/docs/学术使用与报告修改说明.md)", "",
              "资料正文与模板集中在`.github/resources/`，旧docs和templates路径保留兼容入口及原章节锚点。", "",
              "通用业务管理类采用若依Plus，配套Vue前端使用Vite、React前端使用Umi Max。专项Web题可采用Vue或React及TypeScript，桌面题保留Rust/Tauri、Python/PySide6等路线。详见[若依Plus开发约定](.github/resources/docs/若依Plus开发约定.md)。", "",

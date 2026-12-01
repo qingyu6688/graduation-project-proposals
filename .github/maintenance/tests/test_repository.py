@@ -694,9 +694,13 @@ class LinkTests(unittest.TestCase):
 
     def test_packaging_includes_maintenance_and_excludes_old_root_directories(self) -> None:
         expected = {".github/maintenance/scripts/helper.py", ".github/maintenance/tests/test_helper.py",
-                    ".github/maintenance/catalog/config.json", ".github/workflows/check.yml"}
+                    ".github/maintenance/catalog/config.json", ".github/workflows/check.yml",
+                    "website/src/main.tsx", "website/src/styles/global.css", "website/package-lock.json",
+                    "website/index.html", "website/eslint.config.js"}
         unwanted = {"scripts/old.py", "tests/test_old.py", "catalog/old.json",
-                    ".github/maintenance/scripts/__pycache__/helper.pyc", ".github/maintenance/catalog/.env"}
+                    ".github/maintenance/scripts/__pycache__/helper.pyc", ".github/maintenance/catalog/.env",
+                    "website/node_modules/example/package.json", "website/dist/index.html",
+                    "website/.env", "website/coverage/summary.json"}
         for name in expected | unwanted:
             path = self.root / name
             path.parent.mkdir(parents=True, exist_ok=True)

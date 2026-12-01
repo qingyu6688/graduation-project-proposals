@@ -15,7 +15,7 @@ if str(MAINTENANCE_ROOT) not in sys.path:
 
 from scripts.build_catalog import REQUIRED_SECTIONS, expected_outputs, load_catalog
 
-IGNORED_PARTS = {".git", "dist", ".venv", "__pycache__"}
+IGNORED_PARTS = {".git", "dist", ".venv", "__pycache__", "node_modules", ".playwright-mcp", "coverage"}
 LINK_PATTERN = re.compile(r"\[[^\]\n]*\]\((<[^>]+>|[^)\n]+)\)")
 
 

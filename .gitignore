@@ -14,3 +14,10 @@ __pycache__/
 dist/
 .DS_Store
 Thumbs.db
+node_modules/
+.playwright-mcp/
+playwright-report/
+test-results/
+*.tsbuildinfo
+coverage/
+.openai/.tmp/

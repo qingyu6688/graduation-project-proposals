@@ -2,7 +2,7 @@
 
 100个软件工程本科毕设选题，配套 **100份开题报告、100份完整功能清单**。按管理系统、分析系统、平台、工具、助手等类型浏览，每题提供两份资料的直达链接。
 
-版本 **1.3.10** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
+版本 **1.4.0** · 更新 **2026-12-01** · [使用许可](LICENSE.md) · [最新版下载](https://github.com/qingyu6688/graduation-project-proposals/releases/latest)
 
 [选题目录](#按类型浏览) · [开题报告](开题报告/) · [完整功能清单](功能清单/)
 
@@ -298,6 +298,8 @@
 <summary>展开选题指南、模板与维护说明</summary>
 
 [补充资料总目录](.github/resources/资料目录.md) · [开题报告模板](.github/resources/templates/开题报告模板.md)
+
+[React选题展示站与运行说明](website/README.md)
 
 [选题指南](.github/resources/docs/选题指南.md) · [技术栈选择](.github/resources/docs/技术栈选择指南.md) · [全部功能总览](.github/resources/docs/功能模块总览.md) · [报告修改说明](.github/resources/docs/学术使用与报告修改说明.md)
 

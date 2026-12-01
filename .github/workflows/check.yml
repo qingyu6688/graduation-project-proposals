@@ -27,3 +27,30 @@ jobs:
         run: python -m unittest discover -s .github/maintenance/tests -v
       - name: 检查100份报告与内部链接
         run: python .github/maintenance/scripts/check_repository.py
+      - name: 检查前端资料同步
+        run: python .github/maintenance/scripts/export_website.py --check
+  frontend:
+    name: React展示站检查
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - name: 读取仓库
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: 配置Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - name: 安装锁定依赖
+        run: npm ci
+      - name: 测试选题筛选和资料链接
+        run: npm test
+      - name: 检查代码
+        run: npm run lint
+      - name: 构建静态站点
+        run: npm run build

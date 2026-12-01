@@ -14,9 +14,11 @@ if str(MAINTENANCE_ROOT) not in sys.path:
 from scripts.build_catalog import load_catalog
 from scripts.check_repository import check_repository
 
-ALLOWED_DIRECTORIES = {"开题报告", "功能清单", "docs", "templates", ".github"}
+ALLOWED_DIRECTORIES = {"开题报告", "功能清单", "docs", "templates", ".github", "website"}
 ALLOWED_ROOT_FILES = {"README.md", "LICENSE.md", ".gitignore", ".gitattributes"}
 ALLOWED_SUFFIXES = {".md", ".json", ".py", ".yml"}
+WEBSITE_SUFFIXES = {".md", ".json", ".ts", ".tsx", ".css", ".html", ".js", ".txt"}
+IGNORED_PARTS = {"__pycache__", "node_modules", "dist", ".git", "coverage", ".playwright-mcp"}
 
 
 def package_files(root: Path) -> list[Path]:
@@ -25,12 +27,14 @@ def package_files(root: Path) -> list[Path]:
         relative = path.relative_to(root)
         if not path.is_file() or not path.resolve().is_relative_to(root.resolve()):
             continue
-        if "__pycache__" in relative.parts or path.name.startswith(".env"):
+        if IGNORED_PARTS.intersection(relative.parts) or path.name.startswith(".env"):
             continue
         in_directory = relative.parts[0] in ALLOWED_DIRECTORIES
         if relative.as_posix() in ALLOWED_ROOT_FILES:
             files.append(path)
         elif in_directory and path.suffix in ALLOWED_SUFFIXES:
+            files.append(path)
+        elif relative.parts[0] == "website" and path.suffix in WEBSITE_SUFFIXES:
             files.append(path)
     return files
 
