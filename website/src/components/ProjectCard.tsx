@@ -5,9 +5,9 @@ import { ProjectIcon } from './ProjectIcon';
 import { projectTypes } from '../utils/catalog';
 import { SiteLink } from './SiteLink';
 
-interface Props { project: Project; saved: boolean; onSave: (id: number) => void; onOpen: (id: number) => void }
+interface Props { project: Project; saved: boolean; onSave: (id: number) => void }
 
-export function ProjectCard({ project, saved, onSave, onOpen }: Props): JSX.Element {
+export function ProjectCard({ project, saved, onSave }: Props): JSX.Element {
   const typeLabel = projectTypes.find((type) => type.key === project.type)?.label;
   return <article className="project-card">
     <div className="card-top"><span className="project-symbol"><ProjectIcon type={project.type} /></span>
@@ -15,7 +15,7 @@ export function ProjectCard({ project, saved, onSave, onOpen }: Props): JSX.Elem
       <button className={`icon-button bookmark ${saved ? 'is-saved' : ''}`} aria-label={`${saved ? '取消收藏' : '收藏'}${project.title}`}
         aria-pressed={saved} onClick={(): void => onSave(project.id)}><BookmarkSimple size={21} weight={saved ? 'fill' : 'regular'} /></button>
     </div>
-    <h3><button onClick={(): void => onOpen(project.id)}>{project.title}</button></h3>
+    <h3><SiteLink href={`?project=${project.id}`}>{project.title}</SiteLink></h3>
     <p className="card-description">{project.problem}</p>
     <div className="tags"><span>{project.backend}</span><span>{project.frontend}</span>
       <span className={`difficulty level-${project.level}`}>{project.difficulty}</span></div>

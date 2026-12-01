@@ -37,6 +37,16 @@
   .resource-page form label { display: block; font-weight: 600; margin-bottom: 10px; }
   .resource-page textarea { width: 100%; resize: vertical; background: var(--surface); border: 1px solid var(--line); color: var(--text); border-radius: var(--radius-small); padding: 16px; font: inherit; }
   .resource-page form .button { margin-top: 24px; }
+  .project-overview > section + section { margin-top: 36px; padding-top: 30px; border-top: 1px solid var(--line); }
+  .project-overview h2 { font-size: 23px; margin-bottom: 16px; }
+  .project-overview p { line-height: 1.95; color: var(--text); }
+  .project-overview .detail-hint { color: var(--muted); }
+  .project-overview .project-specs { margin-top: 0; }
+  .project-overview .project-specs dt { font-size: 14px; }
+  .project-overview .project-specs dd { font-size: 16px; overflow-wrap: anywhere; }
+  .project-overview .scope-note { margin-bottom: 0; }
+  .project-overview .module-content p, .project-overview .feature-list li { font-size: 16px; }
+  .reader-actions .is-saved { color: var(--accent-ink); background: var(--accent-soft); border-color: var(--accent); }
 }
 
 @layer components {
@@ -99,5 +109,6 @@
     .markdown-body pre { padding: 14px; }
     .download-inventory { gap: 30px; }
     .resource-page-inner { margin-top: 20px; }
+    .project-overview h2 { font-size: 21px; }
   }
 }

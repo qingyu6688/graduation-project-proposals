@@ -1,0 +1,13 @@
+import type { JSX } from 'react';
+import { BookOpenText, ListChecks, SquaresFour } from '@phosphor-icons/react';
+import type { Project } from '../types/catalog';
+import type { ProjectSection } from '../types/route';
+import { SiteLink } from './SiteLink';
+
+export function ProjectNavigation({ project, current }: { project: Project; current: ProjectSection }): JSX.Element {
+  return <nav className="reader-switch" aria-label="当前项目资料">
+    <SiteLink href={`?project=${project.id}`} aria-current={current === 'overview' ? 'page' : undefined}><SquaresFour size={18} />项目介绍</SiteLink>
+    <SiteLink href={project.reportUrl} aria-current={current === 'report' ? 'page' : undefined}><BookOpenText size={18} />开题报告</SiteLink>
+    <SiteLink href={project.functionsUrl} aria-current={current === 'functions' ? 'page' : undefined}><ListChecks size={19} />完整功能清单</SiteLink>
+  </nav>;
+}

@@ -6,7 +6,7 @@ import { ProjectCard } from './ProjectCard';
 
 interface Props {
   filters: Filters; update: (patch: Partial<Filters>) => void; reset: () => void;
-  favorites: number[]; onSave: (id: number) => void; onOpen: (id: number) => void; temporary: boolean;
+  favorites: number[]; onSave: (id: number) => void; temporary: boolean;
 }
 
 function FilterSelect({ label, value, options, onChange }: {
@@ -27,7 +27,7 @@ function AdvancedFilters({ filters, update }: Pick<Props, 'filters' | 'update'>)
   </div>;
 }
 
-export function Catalog({ filters, update, reset, favorites, onSave, onOpen, temporary }: Props): JSX.Element {
+export function Catalog({ filters, update, reset, favorites, onSave, temporary }: Props): JSX.Element {
   const [advanced, setAdvanced] = useState(Boolean(filters.backend || filters.frontend || filters.difficulty));
   const selected = filterProjects(filters, favorites);
   const pagination = pageProjects(selected, filters.page);
@@ -59,7 +59,7 @@ export function Catalog({ filters, update, reset, favorites, onSave, onOpen, tem
           <option value="id">按编号排序</option><option value="easy">从基础到挑战</option><option value="hard">从挑战到基础</option></select><CaretDown size={14} /></label></div>
     </div>
     {temporary && <p className="storage-notice" role="status">当前浏览器未开放本地存储，收藏仅在本页保留。</p>}
-    {selected.length ? <div className="project-grid">{pagination.items.map((project) => <ProjectCard key={project.id} project={project} saved={favorites.includes(project.id)} onSave={onSave} onOpen={onOpen} />)}</div>
+    {selected.length ? <div className="project-grid">{pagination.items.map((project) => <ProjectCard key={project.id} project={project} saved={favorites.includes(project.id)} onSave={onSave} />)}</div>
       : <div className="empty-state"><FunnelSimple size={38} /><h3>{filters.saved && favorites.length === 0 ? '还没有收藏的选题' : '暂时没有匹配的选题'}</h3>
         <p>{filters.saved && favorites.length === 0 ? '在感兴趣的项目右上角点击收藏，方便之后比较。' : '试试减少筛选条件，或换一个关键词。'}</p><button className="button button-primary" onClick={reset}>浏览全部项目</button></div>}
     {pagination.pages > 1 && <nav className="pagination" aria-label="项目分页"><button className="icon-button" aria-label="上一页" disabled={pagination.page === 1} onClick={(): void => turnPage(pagination.page - 1)}><CaretLeft size={18} /></button>

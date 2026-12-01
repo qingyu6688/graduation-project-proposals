@@ -20,8 +20,8 @@
     --hero-glow: #dce7ff; --grid: rgb(70 113 198 / 6%); --green: #20745e;
     --shadow: 0 12px 48px rgb(31 64 117 / 6%); --header: rgb(255 255 255 / 92%);
     --radius: 16px; --radius-small: 9px;
-    /* 层级：导航10，状态提示20，原生对话框使用浏览器顶层。 */
-    --layer-header: 10; --layer-notice: 20;
+    /* 悬浮导航保持在页面内容上方。 */
+    --layer-header: 10;
     font-family: 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', system-ui, sans-serif;
     font-synthesis: none; text-rendering: optimizeLegibility;
   }
@@ -154,8 +154,8 @@
   .bookmark { width: 26px; height: 32px; margin-right: -4px; }
   .is-saved { color: var(--accent); }
   .project-card h3 { margin-top: 18px; font-size: 18px; line-height: 1.55; }
-  .project-card h3 button { text-align: left; border: 0; padding: 0; background: transparent; font: inherit; color: inherit; }
-  .project-card h3 button:hover { color: var(--accent); }
+  .project-card h3 a { text-align: left; border: 0; padding: 0; background: transparent; font: inherit; color: inherit; }
+  .project-card h3 a:hover { color: var(--accent); }
   .card-description { font-size: 15px; margin-top: 10px; line-height: 1.9; min-height: 50px; }
   .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 19px; }
   .tags span { background: var(--soft); border: 1px solid var(--line); border-radius: 5px; padding: 1px 8px; font-size: 12px; color: var(--muted); }
@@ -215,32 +215,13 @@
   .faq-list p { font-size: 16px; line-height: 1.9; padding-bottom: 22px; }
   .text-action { border: 0; background: transparent; display: inline-flex; align-items: center; gap: 7px; padding: 0; font-size: 14px; color: var(--muted); }
   .text-action:hover { color: var(--accent); }
-  .project-dialog { padding: 0; width: min(820px, calc(100% - 40px)); max-height: calc(100dvh - 64px); border: 1px solid var(--line); border-radius: 22px; color: var(--text); background: var(--surface); box-shadow: 0 25px 90px rgb(0 0 0 / 22%); }
-  .project-dialog::backdrop { background: rgb(14 25 46 / 45%); backdrop-filter: blur(5px); }
-  .dialog-inner { display: flex; flex-direction: column; max-height: calc(100dvh - 66px); }
-  .dialog-top { padding: 15px 23px 0 30px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); }
-  .dialog-top .project-id { margin-left: 8px; }
-  .detail-title-row { padding: 13px 30px; display: flex; align-items: center; gap: 14px; }
-  .detail-title-row h2 { font-size: 25px; }
-  .detail-title-row .project-symbol { width: 46px; height: 46px; }
-  .detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; padding: 3px 30px 20px; }
-  .detail-actions > span { font-size: 13px; color: var(--green); }
-  .detail-tabs { display: flex; gap: 28px; padding-inline: 30px; border-bottom: 1px solid var(--line); }
-  .detail-tabs button { background: transparent; border: 0; border-bottom: 2px solid transparent; padding: 10px 0; font-size: 14px; }
-  .detail-tabs button.active { border-bottom-color: var(--accent); }
-  .detail-tabs span { font-size: 12px; padding-left: 3px; }
-  .detail-body { overflow-y: auto; padding: 26px 30px; overscroll-behavior: contain; }
-  .detail-summary h3, .detail-block h3 { font-size: 16px; margin-bottom: 9px; }
-  .detail-body p { font-size: 14px; line-height: 1.9; }
   .project-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; background: var(--soft); border-radius: 12px; padding: 21px; margin-block: 24px; }
   .project-specs dt { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
   .project-specs dd { font-size: 14px; line-height: 1.8; }
-  .detail-block { margin-block: 23px; }
   .scope-note { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 15px 18px; margin-block: 25px; border-radius: 0 8px 8px 0; }
   .scope-note strong { font-size: 14px; }
   .scope-note p { margin-top: 6px; }
-  .detail-hint { font-size: 13px !important; }
-  .dialog-footer { display: flex; gap: 12px; padding: 18px 30px; border-top: 1px solid var(--line); background: var(--surface); }
+  .detail-hint { font-size: 14px; }
   .module-item { border: 1px solid var(--line); border-radius: 10px; margin-top: 12px; }
   .module-item summary { display: flex; align-items: center; gap: 11px; padding: 15px; cursor: pointer; list-style: none; font-size: 14px; }
   .module-number { color: var(--muted); font-size: 13px; }
@@ -259,7 +240,6 @@
   .module-io > div { display: grid; grid-template-columns: 34px 1fr; gap: 10px; padding-block: 4px; }
   .module-io dt { color: var(--muted); }
   .loading-state { padding: 45px; display: flex; justify-content: center; gap: 12px; color: var(--muted); }
-  .page-notice { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); padding: 12px 24px; border-radius: 10px; z-index: var(--layer-notice); }
   .error-page { max-width: 800px; margin: 10vh auto; }
 }
 
@@ -317,10 +297,7 @@
     .faq-section { grid-template-columns: 1fr; gap: 30px; } .faq-section h2 br { display: none; } .faq-section > div > p { font-size: 14px; margin-bottom: 16px; }
     .faq-list summary { font-size: 14px; } .footer-main { flex-direction: column; align-items: flex-start; gap: 25px; }
     .footer-links { font-size: 14px; } .footer-bottom { flex-wrap: wrap; gap: 5px; font-size: 12px; }
-    .project-dialog { width: calc(100% - 20px); max-height: calc(100dvh - 24px); border-radius: 16px; } .dialog-inner { max-height: calc(100dvh - 26px); }
-    .dialog-top { padding: 10px 12px 0 18px; } .detail-title-row { padding: 12px 18px; gap: 10px; } .detail-title-row h2 { font-size: 20px; } .detail-title-row .project-symbol { width: 38px; height: 38px; }
-    .detail-actions { padding: 4px 18px 14px; gap: 14px; } .detail-tabs { padding-inline: 18px; } .detail-body { padding: 20px 18px; }
-    .project-specs { grid-template-columns: 1fr; gap: 14px; padding: 17px; } .dialog-footer { padding: 14px; gap: 8px; } .dialog-footer .button { flex: 1; padding: 10px 6px; font-size: 13px; }
+    .project-specs { grid-template-columns: 1fr; gap: 14px; padding: 17px; }
     .module-item summary { gap: 7px; padding: 13px 10px; } .module-item summary strong { font-size: 14px; } .module-content { padding: 15px 12px; }
   }
   @media (max-width: 520px) {
@@ -330,5 +307,5 @@
     .card-meta { font-size: 13px; gap: 18px; } .results-toolbar { gap: 14px; } .results-toolbar > p { width: 100%; } .results-toolbar > div { width: 100%; justify-content: space-between; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
-  @media (prefers-reduced-transparency: reduce) { .header { background: var(--surface); backdrop-filter: none; } .project-dialog::backdrop { backdrop-filter: none; } }
+  @media (prefers-reduced-transparency: reduce) { .header { background: var(--surface); backdrop-filter: none; } }
 }

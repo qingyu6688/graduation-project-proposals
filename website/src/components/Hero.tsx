@@ -4,7 +4,7 @@ import { projects, stats } from '../utils/catalog';
 import { ProjectIcon } from './ProjectIcon';
 import { SiteLink } from './SiteLink';
 
-export function Hero({ onOpen }: { onOpen: (id: number) => void }): JSX.Element {
+export function Hero(): JSX.Element {
   const featured = [projects[0], projects[40], projects[80]];
   return <section className="hero" aria-labelledby="hero-title">
     <div className="hero-intro">
@@ -19,12 +19,12 @@ export function Hero({ onOpen }: { onOpen: (id: number) => void }): JSX.Element 
     <div className="showcase shell">
       <div className="showcase-header"><span><Code size={20} /> 从一个真实问题开始</span><span className="showcase-hint">精选方向 · 点击了解项目</span></div>
       <div className="featured-grid">
-        {featured.map((project) => <button key={project.id} className="featured-project" onClick={(): void => onOpen(project.id)}>
+        {featured.map((project) => <SiteLink key={project.id} className="featured-project" href={`?project=${project.id}`}>
           <span className="project-symbol"><ProjectIcon type={project.type} size={25} /></span>
           <span className="featured-meta">{project.category} <span>#{String(project.id).padStart(3, '0')}</span></span>
           <strong>{project.title}</strong><span className="featured-problem">{project.problem}</span>
           <span className="featured-bottom"><span>{project.backend} + {project.frontend}</span><span>{project.difficulty}</span></span>
-        </button>)}
+        </SiteLink>)}
       </div>
       <div className="showcase-footer"><span><Check size={17} /> 每题附开题报告</span><span><Check size={17} /> 完整模块与验收条件</span><span><Check size={17} /> 资料免费阅读</span></div>
     </div>

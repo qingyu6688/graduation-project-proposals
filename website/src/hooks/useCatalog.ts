@@ -4,7 +4,7 @@ import { defaults, parseFavorites, readFilters, writeFilters } from '../utils/ca
 
 export function useCatalog(): {
   filters: Filters; update: (patch: Partial<Filters>) => void;
-  open: (id: number) => void; close: () => void; reset: () => void;
+  reset: () => void;
 } {
   const [filters, setFilters] = useState(() => readFilters(window.location.search));
   useEffect(() => {
@@ -12,15 +12,13 @@ export function useCatalog(): {
     window.addEventListener('popstate', handlePop);
     return (): void => window.removeEventListener('popstate', handlePop);
   }, []);
-  const apply = (next: Filters, push = false): void => {
+  const apply = (next: Filters): void => {
     const url = `${window.location.pathname}${writeFilters(next)}${window.location.hash}`;
-    window.history[push ? 'pushState' : 'replaceState'](null, '', url);
+    window.history.replaceState(window.history.state, '', url);
     setFilters(next);
   };
   return { filters,
     update: (patch): void => apply({ ...filters, page: 1, ...patch }),
-    open: (id): void => apply({ ...filters, project: id }, true),
-    close: (): void => apply({ ...filters, project: null }),
     reset: (): void => apply({ ...defaults }),
   };
 }

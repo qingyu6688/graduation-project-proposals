@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type JSX } from 'react';
-import { BookOpenText, ListChecks, DownloadSimple, LinkSimple, CircleNotch, List, CaretDown } from '@phosphor-icons/react';
+import { BookOpenText, DownloadSimple, LinkSimple, CircleNotch, List, CaretDown } from '@phosphor-icons/react';
 import { loadDocument } from '../api/documents';
 import { documents, documentHeadings } from '../utils/documents';
 import { downloadMarkdown } from '../utils/download';
@@ -8,6 +8,7 @@ import { restorePosition } from '../utils/navigation';
 import type { DocumentContent, DocumentHeading } from '../types/document';
 import { MarkdownDocument } from '../components/MarkdownDocument';
 import { SiteLink } from '../components/SiteLink';
+import { ProjectNavigation } from '../components/ProjectNavigation';
 
 function Contents({ headings }: { headings: DocumentHeading[] }): JSX.Element {
   return <nav className="document-contents" aria-label="文档章节">{headings.map((heading) =>
@@ -39,11 +40,7 @@ function DocumentBody({ content }: { content: DocumentContent }): JSX.Element {
         <button className="button button-quiet" onClick={(): void => { void copyLink(); }}><LinkSimple size={19} /> 复制阅读链接</button>
         <span role="status">{message}</span></div>
     </header>
-    {project && <nav className="reader-switch" aria-label="当前项目资料">
-      <SiteLink href={`?project=${project.id}`}>项目介绍</SiteLink>
-      <SiteLink href={project.reportUrl} aria-current={content.kind === 'report' ? 'page' : undefined}><BookOpenText size={18} />开题报告</SiteLink>
-      <SiteLink href={project.functionsUrl} aria-current={content.kind === 'functions' ? 'page' : undefined}><ListChecks size={19} />完整功能清单</SiteLink>
-    </nav>}
+    {project && <ProjectNavigation project={project} current={content.kind === 'report' ? 'report' : 'functions'} />}
     <div className="reader-layout">
       <aside className="reader-sidebar"><p><List size={19} /> 本篇目录</p><Contents headings={headings} />
         <SiteLink className="reader-back" href="#catalog">返回选题目录</SiteLink></aside>
