@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import type { Filters } from '../types/catalog';
-import { defaults, parseFavorites, readFilters, writeFilters } from '../utils/catalog';
+import { defaults, readFilters, writeFilters } from '../utils/catalog';
+import { FAVORITES_KEY } from '../utils/collections';
+import { useProjectCollection } from './useCollections';
 
 export function useCatalog(): {
   filters: Filters; update: (patch: Partial<Filters>) => void;
@@ -13,7 +15,10 @@ export function useCatalog(): {
     return (): void => window.removeEventListener('popstate', handlePop);
   }, []);
   const apply = (next: Filters): void => {
-    const url = `${window.location.pathname}${writeFilters(next)}${window.location.hash}`;
+    const params = new URLSearchParams(window.location.search);
+    for (const key of ['q', 'type', 'backend', 'frontend', 'difficulty', 'saved', 'sort', 'page', 'project']) params.delete(key);
+    new URLSearchParams(writeFilters(next)).forEach((value, key) => params.set(key, value));
+    const url = `${window.location.pathname}?${params.toString()}${window.location.hash}`;
     window.history.replaceState(window.history.state, '', url);
     setFilters(next);
   };
@@ -23,18 +28,7 @@ export function useCatalog(): {
   };
 }
 
-const FAVORITES_KEY = 'graduation-project-favorites';
-export function useFavorites(): { favorites: number[]; toggle: (id: number) => void; temporary: boolean } {
-  const [temporary, setTemporary] = useState(false);
-  const [favorites, setFavorites] = useState<number[]>(() => {
-    try { return parseFavorites(localStorage.getItem(FAVORITES_KEY)); }
-    catch { return []; }
-  });
-  const toggle = (id: number): void => {
-    const next = favorites.includes(id) ? favorites.filter((value) => value !== id) : [...favorites, id];
-    setFavorites(next);
-    try { localStorage.setItem(FAVORITES_KEY, JSON.stringify(next)); }
-    catch { setTemporary(true); }
-  };
-  return { favorites, toggle, temporary };
+export function useFavorites(): { favorites: number[]; toggle: (id: number) => void; temporary: boolean; replace: (ids: readonly number[]) => void } {
+  const collection = useProjectCollection(FAVORITES_KEY);
+  return { favorites: collection.ids, toggle: collection.toggle, temporary: collection.temporary, replace: collection.replace };
 }

@@ -5,6 +5,7 @@ import { documents, documentHeadings } from '../utils/documents';
 import { downloadMarkdown } from '../utils/download';
 import { projects } from '../utils/catalog';
 import { restorePosition } from '../utils/navigation';
+import { projectListTarget } from '../utils/collections';
 import type { DocumentContent, DocumentHeading } from '../types/document';
 import type { Project } from '../types/catalog';
 import { MarkdownDocument } from '../components/MarkdownDocument';
@@ -20,6 +21,7 @@ function DocumentBody({ content, selection }: { content: DocumentContent; select
   const [message, setMessage] = useState('');
   const heading = useRef<HTMLHeadingElement>(null);
   const project = projects.find((item) => item.id === content.project);
+  const list = projectListTarget(window.location.search);
   const headings = documentHeadings(content.markdown);
   const kind = content.kind === 'report' ? '开题报告' : content.kind === 'functions' ? '完整功能清单' : '选题资料';
   useEffect(() => {
@@ -32,7 +34,7 @@ function DocumentBody({ content, selection }: { content: DocumentContent; select
     catch { setMessage('复制未成功，请复制浏览器地址栏中的链接。'); }
   };
   return <main id="top" className="reader-page shell">
-    <div className="reader-breadcrumb"><SiteLink href="#catalog">选题目录</SiteLink><span>/</span><span>{kind}</span>
+    <div className="reader-breadcrumb"><SiteLink href={list.href}>{list.name}</SiteLink><span>/</span><span>{kind}</span>
       {project && <span className="project-id">#{String(project.id).padStart(3, '0')}</span>}</div>
     <header className="reader-heading"><span className="reader-eyebrow"><BookOpenText size={19} />{kind}</span>
       <h1 ref={heading} tabIndex={-1}>{project?.title ?? content.title}</h1>
@@ -44,7 +46,7 @@ function DocumentBody({ content, selection }: { content: DocumentContent; select
     {project && <ProjectNavigation project={project} current={content.kind === 'report' ? 'report' : 'functions'} selection={selection} />}
     <div className="reader-layout">
       <aside className="reader-sidebar"><p><List size={19} /> 本篇目录</p><Contents headings={headings} />
-        <SiteLink className="reader-back" href="#catalog">返回选题目录</SiteLink></aside>
+        <SiteLink className="reader-back" href={list.href}>{list.label}</SiteLink></aside>
       <div className="reader-content"><details className="reader-mobile-contents"><summary>本篇目录<CaretDown size={18} /></summary><Contents headings={headings} /></details>
         <article className="document-paper" aria-label={`${kind}全文`}><MarkdownDocument markdown={content.markdown} path={content.path} /></article>
         <div className="reader-end"><span>已展示这份资料的全部内容。</span>{!project && <SiteLink href="#catalog">继续选择项目</SiteLink>}</div>

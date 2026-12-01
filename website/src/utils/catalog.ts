@@ -74,12 +74,16 @@ export function getProjectNeighbors(id: number, selected: readonly Project[]): P
   };
 }
 
+export function normalizeProjectIds(value: unknown, limit = projects.length): number[] {
+  if (!Array.isArray(value)) return [];
+  return [...new Set(value.filter((id): id is number => typeof id === 'number'
+    && Number.isInteger(id) && projects.some((project) => project.id === id)))].slice(0, limit);
+}
+
 export function parseFavorites(value: string | null): number[] {
   try {
     const parsed: unknown = JSON.parse(value ?? '[]');
-    if (!Array.isArray(parsed)) return [];
-    return [...new Set(parsed.filter((id): id is number => typeof id === 'number'
-      && Number.isInteger(id) && projects.some((project) => project.id === id)))];
+    return normalizeProjectIds(parsed);
   } catch {
     return [];
   }

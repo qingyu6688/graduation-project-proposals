@@ -1,12 +1,17 @@
 import { useState, type JSX } from 'react';
-import { MagnifyingGlass, SlidersHorizontal, BookmarkSimple, X, FunnelSimple, CaretLeft, CaretRight, CaretDown } from '@phosphor-icons/react';
+import { MagnifyingGlass, SlidersHorizontal, BookmarkSimple, X, FunnelSimple, CaretDown } from '@phosphor-icons/react';
 import type { Filters } from '../types/catalog';
+import type { ProjectCollection } from '../types/collections';
 import { backends, difficulties, filterProjects, frontends, pageProjects, projectTypes, projects } from '../utils/catalog';
 import { ProjectCard } from './ProjectCard';
+import { Pagination } from './Pagination';
+import { SiteLink } from './SiteLink';
+import { comparisonHref, MAX_COMPARISON } from '../utils/collections';
 
 interface Props {
   filters: Filters; update: (patch: Partial<Filters>) => void; reset: () => void;
   favorites: number[]; onSave: (id: number) => void; temporary: boolean;
+  comparison: ProjectCollection;
 }
 
 function FilterSelect({ label, value, options, onChange }: {
@@ -27,7 +32,7 @@ function AdvancedFilters({ filters, update }: Pick<Props, 'filters' | 'update'>)
   </div>;
 }
 
-export function Catalog({ filters, update, reset, favorites, onSave, temporary }: Props): JSX.Element {
+export function Catalog({ filters, update, reset, favorites, onSave, temporary, comparison }: Props): JSX.Element {
   const [advanced, setAdvanced] = useState(Boolean(filters.backend || filters.frontend || filters.difficulty));
   const selected = filterProjects(filters, favorites);
   const pagination = pageProjects(selected, filters.page);
@@ -59,13 +64,13 @@ export function Catalog({ filters, update, reset, favorites, onSave, temporary }
           <option value="id">按编号排序</option><option value="easy">从基础到挑战</option><option value="hard">从挑战到基础</option></select><CaretDown size={14} /></label></div>
     </div>
     {temporary && <p className="storage-notice" role="status">当前浏览器未开放本地存储，收藏仅在本页保留。</p>}
-    {selected.length ? <div className="project-grid">{pagination.items.map((project) => <ProjectCard key={project.id} project={project} saved={favorites.includes(project.id)} onSave={onSave} />)}</div>
+    <div className="collection-shortcuts"><SiteLink href="?view=favorites">管理我的收藏（{favorites.length}）</SiteLink>
+      <SiteLink href={comparisonHref(comparison.ids)}>查看项目对比（{comparison.ids.length} / {MAX_COMPARISON}）</SiteLink></div>
+    {comparison.temporary && <p className="storage-notice" role="status">当前浏览器无法保存对比选择，本次选择仅在当前页面保留。</p>}
+    {selected.length ? <div className="project-grid">{pagination.items.map((project) => <ProjectCard key={project.id} project={project} saved={favorites.includes(project.id)} onSave={onSave} comparison={comparison} />)}</div>
       : <div className="empty-state"><FunnelSimple size={38} /><h3>{filters.saved && favorites.length === 0 ? '还没有收藏的选题' : '暂时没有匹配的选题'}</h3>
         <p>{filters.saved && favorites.length === 0 ? '在感兴趣的项目右上角点击收藏，方便之后比较。' : '试试减少筛选条件，或换一个关键词。'}</p><button className="button button-primary" onClick={reset}>浏览全部项目</button></div>}
-    {pagination.pages > 1 && <nav className="pagination" aria-label="项目分页"><button className="icon-button" aria-label="上一页" disabled={pagination.page === 1} onClick={(): void => turnPage(pagination.page - 1)}><CaretLeft size={18} /></button>
-      {Array.from({ length: pagination.pages }, (_, index) => index + 1).map((page) => <button key={page} aria-label={`第${page}页`} aria-current={page === pagination.page ? 'page' : undefined}
-        className={page === pagination.page ? 'page-button current' : 'page-button'} onClick={(): void => turnPage(page)}>{page}</button>)}
-      <button className="icon-button" aria-label="下一页" disabled={pagination.page === pagination.pages} onClick={(): void => turnPage(pagination.page + 1)}><CaretRight size={18} /></button></nav>}
+    <Pagination page={pagination.page} pages={pagination.pages} onChange={turnPage} />
     <p className="catalog-note">周期为单人完成核心功能的估算，另留测试、论文和答辩时间。完整 14 周计划见开题报告。</p>
   </section>;
 }

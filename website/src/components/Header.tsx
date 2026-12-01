@@ -3,8 +3,9 @@ import { GraduationCap, GithubLogo, List, X, Moon, Sun, Desktop } from '@phospho
 import { repository } from '../utils/catalog';
 import { useTheme } from '../hooks/useTheme';
 import { SiteLink } from './SiteLink';
+import { comparisonHref } from '../utils/collections';
 
-export function Header(): JSX.Element {
+export function Header({ favoriteCount, compared }: { favoriteCount: number; compared: number[] }): JSX.Element {
   const [menu, setMenu] = useState(false);
   const { theme, changeTheme } = useTheme();
   const ThemeIcon = theme === 'system' ? Desktop : theme === 'light' ? Sun : Moon;
@@ -16,7 +17,7 @@ export function Header(): JSX.Element {
         <span>毕设选题库</span><span className="brand-sub">100 个方向</span>
       </SiteLink>
       <nav className={menu ? 'nav nav-open' : 'nav'} aria-label="主导航">
-        {[['#catalog', '项目目录'], ['#resources', '资料说明'], ['#guide', '选题指南']].map(([href, label]) =>
+        {[['#catalog', '项目目录'], ['?view=favorites', `我的收藏（${favoriteCount}）`], [comparisonHref(compared), `项目对比（${compared.length}）`], ['#resources', '资料说明'], ['#guide', '选题指南']].map(([href, label]) =>
           <SiteLink key={href} href={href} onClick={(): void => setMenu(false)}>{label}</SiteLink>)}
       </nav>
       <div className="header-actions">
