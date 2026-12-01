@@ -18,3 +18,28 @@ export interface ComparisonRow {
   values: string[];
   different: boolean;
 }
+
+export interface ComparisonBatchPlan {
+  ids: number[];
+  newIds: number[];
+  overflow: number;
+}
+
+export interface FavoriteRemoval {
+  previous: number[];
+  removed: number[];
+}
+
+export interface FavoriteBatchControls {
+  selectedIds: number[];
+  plan: ComparisonBatchPlan;
+  message: string;
+  undo: (FavoriteRemoval & { mode: 'all' | 'selected' }) | null;
+  toggle: (id: number) => void;
+  selectPage: (ids: readonly number[], checked: boolean) => void;
+  clearSelection: () => void;
+  removeSelected: () => void;
+  clearFavorites: () => void;
+  restore: () => void;
+  addComparison: () => void;
+}

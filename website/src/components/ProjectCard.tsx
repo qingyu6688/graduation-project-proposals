@@ -8,11 +8,16 @@ import { SiteLink } from './SiteLink';
 import { CompareButton } from './CompareButton';
 import { projectSourceHref } from '../utils/collections';
 
-interface Props { project: Project; saved: boolean; onSave: (id: number) => void; comparison: ProjectCollection; source?: ProjectSource }
+interface Props {
+  project: Project; saved: boolean; onSave: (id: number) => void; comparison: ProjectCollection; source?: ProjectSource;
+  selection?: { checked: boolean; onToggle: (id: number) => void };
+}
 
-export function ProjectCard({ project, saved, onSave, comparison, source }: Props): JSX.Element {
+export function ProjectCard({ project, saved, onSave, comparison, source, selection }: Props): JSX.Element {
   const typeLabel = projectTypes.find((type) => type.key === project.type)?.label;
-  return <article className="project-card">
+  return <article className={`project-card${selection?.checked ? ' is-selected' : ''}`}>
+    {selection && <label className="card-selection"><input type="checkbox" checked={selection.checked} aria-label={`选择：${project.title}`}
+      onChange={(): void => selection.onToggle(project.id)} /><span>{selection.checked ? '已选择' : '选择此项目'}</span></label>}
     <div className="card-top"><span className="project-symbol"><ProjectIcon type={project.type} /></span>
       <span className="card-type">{typeLabel}</span><span className="project-id">#{String(project.id).padStart(3, '0')}</span>
       <button className={`icon-button bookmark ${saved ? 'is-saved' : ''}`} aria-label={`${saved ? '取消收藏' : '收藏'}${project.title}`}

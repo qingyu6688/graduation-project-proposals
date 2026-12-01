@@ -7,6 +7,14 @@
   .collection-shortcuts { display: flex; flex-wrap: wrap; gap: 16px 30px; margin-bottom: 22px; color: var(--accent-ink); font-size: 14px; }
   .collection-message { display: flex; align-items: center; gap: 20px; padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--soft); margin-bottom: 22px; font-size: 14px; }
   .collection-status { min-height: 1.7em; font-size: 14px; margin-top: 10px; }
+  .favorite-batch { padding: 18px 20px; margin-bottom: 22px; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--soft); }
+  .favorite-batch-selection, .favorite-batch-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; }
+  .favorite-batch-selection { font-size: 14px; }
+  .favorite-batch-selection label, .card-selection { display: inline-flex; align-items: center; min-height: 32px; gap: 8px; cursor: pointer; }
+  .favorite-batch-actions { margin-block: 16px 12px; }
+  .favorite-batch p { font-size: 14px; }
+  .favorite-batch-note { margin-top: 5px; }
+  .favorite-batch-message { color: var(--accent-ink); margin-top: 10px; }
   .comparison-picker { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(240px, 1.4fr) auto; align-items: center; gap: 14px; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--soft); }
   .comparison-picker .select-wrap { min-width: 0; font-size: 14px; }
   .comparison-picker select { min-height: 50px; text-overflow: ellipsis; }
@@ -18,6 +26,10 @@
   .compare-toggle[aria-pressed='true'] { background: var(--accent-soft); border-color: var(--accent); }
   .compare-toggle:hover:not(:disabled) { color: var(--accent-ink); border-color: var(--accent); }
   .project-card > .compare-toggle { align-self: flex-start; margin-bottom: 16px; }
+  .project-card.is-selected { border-color: var(--accent); }
+  .card-selection { align-self: flex-start; margin-bottom: 16px; color: var(--muted); font-size: 14px; }
+  .card-selection input, .favorite-batch-selection input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); }
+  .project-card.is-selected .card-selection { color: var(--accent-ink); }
   .reader-actions > .compare-toggle { min-height: 46px; }
   .difference-filter { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
   .difference-filter input { width: 16px; height: 16px; accent-color: var(--accent); }
@@ -47,6 +59,10 @@
     .header .nav a { padding: 13px 15px; }
   }
   @media (max-width: 767px) {
+    .favorite-batch { padding: 16px; }
+    .favorite-batch-actions { gap: 10px; }
+    .favorite-batch-actions .button { flex: 1 1 140px; padding-inline: 12px; }
+    .collection-message { flex-wrap: wrap; gap: 10px 18px; }
     .collection-controls { flex-wrap: wrap; gap: 12px; }
     .collection-controls .search-box { flex-basis: 100%; }
     .collection-controls > .select-wrap { width: 100%; }
